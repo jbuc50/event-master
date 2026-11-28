@@ -1,10 +1,10 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "01:10:16 AM 29-11-2026",
+  "last_update_time": "01:20:19 AM 29-11-2026",
   "total_matches": 191,
-  "live_match": 8,
-  "upcoming_match": 133,
+  "live_match": 9,
+  "upcoming_match": 132,
   "ended_match": 50,
   "matches": [
     {
@@ -262,6 +262,36 @@
         }
       ],
       "id": "evt_66a185ee4e61",
+      "isHot": false
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "Osnabrück Vs Hannover Regents",
+      "eventInfo": {
+        "teamA": "Osnabrück",
+        "teamB": "Hannover Regents",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2581/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2541/image",
+        "eventName": "Bundesliga 2",
+        "event_logo": "https://imagecache.365scores.com/image/upload/f_png,w_24,h_24,c_limit,q_auto:eco,dpr_2,d_Countries:Round:4.png/v1/Competitions/light/26",
+        "startTime": "29/11/2026 01:30:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "Server - 1",
+          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel23.flv",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel23/off-tvc?is_off_add=false",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "Server - 2",
+          "stream_url": "https://live2.streamhaulcdn.com/livecdn/channel-23.flv?auth_key=3000001795890332-0-0-0ba2e2983310d51aaa78599bd9ed599c",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-23/off-tvc?is_off_add=false",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        }
+      ],
+      "id": "evt_396ae9ab648b",
       "isHot": false
     },
     {
@@ -2279,23 +2309,6 @@
       },
       "streams": [],
       "id": "evt_965e650a22ee",
-      "isHot": false
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Osnabrück Vs Hannover Regents",
-      "eventInfo": {
-        "teamA": "Osnabrück",
-        "teamB": "Hannover Regents",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2581/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2541/image",
-        "eventName": "Bundesliga 2",
-        "event_logo": "https://imagecache.365scores.com/image/upload/f_png,w_24,h_24,c_limit,q_auto:eco,dpr_2,d_Countries:Round:4.png/v1/Competitions/light/26",
-        "startTime": "29/11/2026 01:30:00 AM"
-      },
-      "streams": [],
-      "id": "evt_396ae9ab648b",
       "isHot": false
     },
     {
