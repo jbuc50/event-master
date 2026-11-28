@@ -1,10 +1,10 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "12:30:20 AM 29-11-2026",
-  "total_matches": 194,
-  "live_match": 5,
-  "upcoming_match": 135,
+  "last_update_time": "12:40:16 AM 29-11-2026",
+  "total_matches": 193,
+  "live_match": 6,
+  "upcoming_match": 133,
   "ended_match": 54,
   "matches": [
     {
@@ -86,20 +86,48 @@
     },
     {
       "status": "LIVE",
-      "Category": "Football",
-      "event_name": "Académico Viseu FC Vs FC Alverca",
+      "Category": "Boxing",
+      "event_name": "KABAYEL Vs HYSA",
       "eventInfo": {
-        "teamA": "Académico Viseu FC",
-        "teamB": "FC Alverca",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3022/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/190328/image",
-        "eventName": "Liga Portugal Betclic",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/238/image/dark",
+        "teamA": "KABAYEL",
+        "teamB": "HYSA",
+        "teamAFlag": "https://yt3.googleusercontent.com/ZDxjZ8h2wr4lmRcY5_BAnGobfigOkms214VijvBGpgp_7Pds3Jf2yPQm5BbuEdczp6woAbsxSA=s900-c-k-c0x00ffffff-no-rj",
+        "teamBFlag": "https://yt3.googleusercontent.com/ZDxjZ8h2wr4lmRcY5_BAnGobfigOkms214VijvBGpgp_7Pds3Jf2yPQm5BbuEdczp6woAbsxSA=s900-c-k-c0x00ffffff-no-rj",
+        "eventName": "QUEENSBERRY",
+        "event_logo": "https://cat-logo.pages.dev/boxing-gloves-1-1.png",
         "startTime": "29/11/2026 12:00:00 AM"
       },
-      "streams": [],
+      "streams": [
+        {
+          "channel_name": "DAZN SPORTS HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/59448/load-playlist-multi?"
+        }
+      ],
       "isHot": false,
-      "id": "evt_5a46e0889395"
+      "id": "evt_02b05a637e1c"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Boxing",
+      "event_name": "Ozcan Vs Afakir",
+      "eventInfo": {
+        "teamA": "Ozcan",
+        "teamB": "Afakir",
+        "teamAFlag": "https://glory.pinkyellow.network/cache/containers/files/news/glory-28-paris-rico-verhoeven-pre-fight-interview/thumbnail.jpg/d205884f70644c9683208c6493347946.webp",
+        "teamBFlag": "https://glory.pinkyellow.network/cache/containers/files/news/glory-28-paris-rico-verhoeven-pre-fight-interview/thumbnail.jpg/d205884f70644c9683208c6493347946.webp",
+        "eventName": "GLORY RIVALS",
+        "event_logo": "https://upload.wikimedia.org/wikipedia/en/3/3a/Glory_Logo.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",
+        "startTime": "29/11/2026 01:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "GLORY",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/7hggjh4lik/out/v1/59001e970ee042d3808eca86ca255310/cenc.mpd",
+          "drm_key": "1647b6ecdbd39db5ad18bbbb2287814e:2c18fd2e15cb13c931600e378ab17aa2"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_58f2ad28ebbc"
     },
     {
       "status": "LIVE",
@@ -213,29 +241,6 @@
       ],
       "id": "evt_c40842530a08",
       "isHot": false
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Boxing",
-      "event_name": "Ozcan Vs Afakir",
-      "eventInfo": {
-        "teamA": "Ozcan",
-        "teamB": "Afakir",
-        "teamAFlag": "https://glory.pinkyellow.network/cache/containers/files/news/glory-28-paris-rico-verhoeven-pre-fight-interview/thumbnail.jpg/d205884f70644c9683208c6493347946.webp",
-        "teamBFlag": "https://glory.pinkyellow.network/cache/containers/files/news/glory-28-paris-rico-verhoeven-pre-fight-interview/thumbnail.jpg/d205884f70644c9683208c6493347946.webp",
-        "eventName": "GLORY RIVALS",
-        "event_logo": "https://upload.wikimedia.org/wikipedia/en/3/3a/Glory_Logo.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",
-        "startTime": "29/11/2026 01:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "GLORY",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/7hggjh4lik/out/v1/59001e970ee042d3808eca86ca255310/cenc.mpd",
-          "drm_key": "1647b6ecdbd39db5ad18bbbb2287814e:2c18fd2e15cb13c931600e378ab17aa2"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_58f2ad28ebbc"
     },
     {
       "status": "UPCOMING",
@@ -395,6 +400,11 @@
           "drm_key": "0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8"
         },
         {
+          "channel_name": "FANCODE - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/b3b3fkmrbl/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
+          "drm_key": "82dfca238e8c4b430a3269db71965db9:a00b28caf4ac628e77a553d440c0ddca"
+        },
+        {
           "channel_name": "D SPORTS - AQ",
           "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd",
           "drm_key": "f836853d8eac19446ed9535f5fc568b1:b3bc5ef00602b29abac7e482d3d9fbf3"
@@ -468,8 +478,14 @@
       },
       "streams": [
         {
-          "channel_name": "LiveZoneTV Live",
-          "stream_url": "Ok"
+          "channel_name": "TSN SPORTS - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cjglydxghe/out/v1/8977baf175da4b94873194613dd3fe55/cenc.mpd",
+          "drm_key": "85b277daf5aae05833fe43a68f587968:d52d7e9bc0bcd98787efd547ac91eca0"
+        },
+        {
+          "channel_name": "Sky Sport Mix - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd",
+          "drm_key": "fa23a7c0d9c82f0c7b113506e202af8c:a883237ef30932b731f71aa59a0805c0"
         }
       ],
       "isHot": false,
@@ -662,37 +678,6 @@
       ],
       "isHot": false,
       "id": "evt_4ae959eba447"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Boxing",
-      "event_name": "KABAYEL Vs HYSA",
-      "eventInfo": {
-        "teamA": "KABAYEL",
-        "teamB": "HYSA",
-        "teamAFlag": "https://yt3.googleusercontent.com/ZDxjZ8h2wr4lmRcY5_BAnGobfigOkms214VijvBGpgp_7Pds3Jf2yPQm5BbuEdczp6woAbsxSA=s900-c-k-c0x00ffffff-no-rj",
-        "teamBFlag": "https://yt3.googleusercontent.com/ZDxjZ8h2wr4lmRcY5_BAnGobfigOkms214VijvBGpgp_7Pds3Jf2yPQm5BbuEdczp6woAbsxSA=s900-c-k-c0x00ffffff-no-rj",
-        "eventName": "QUEENSBERRY",
-        "event_logo": "https://cat-logo.pages.dev/boxing-gloves-1-1.png",
-        "startTime": "29/11/2026 04:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "DAZN SPORTS HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/59448/load-playlist-multi?"
-        },
-        {
-          "channel_name": "SD STREAM",
-          "stream_url": "http://193.47.62.41/hls/HLLLAAA.m3u8"
-        },
-        {
-          "channel_name": "DAZN AQ",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/w8w8dsk18o/out/v1/5b80a7c32b38459d9042d06347c07706/cenc.mpd?",
-          "drm_key": "d2acec7255df9907e1578e94183ed352:4391cf6824b5a556a7571cee7f238649"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_02b05a637e1c"
     },
     {
       "status": "UPCOMING",
