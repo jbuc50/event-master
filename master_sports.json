@@ -1,10 +1,10 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "05:30:20 AM 29-11-2026",
+  "last_update_time": "05:40:20 AM 29-11-2026",
   "total_matches": 175,
-  "live_match": 14,
-  "upcoming_match": 125,
+  "live_match": 21,
+  "upcoming_match": 118,
   "ended_match": 36,
   "matches": [
     {
@@ -665,36 +665,6 @@
     {
       "status": "LIVE",
       "Category": "Football",
-      "event_name": "Velez Sarsfield Vs Independiente",
-      "eventInfo": {
-        "teamA": "Velez Sarsfield",
-        "teamB": "Independiente",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3208/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3209/image",
-        "eventName": "Liga Profesional (Argentina)",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/155/image",
-        "startTime": "29/11/2026 05:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "Server - 1",
-          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel17.flv",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel17/off-tvc?is_off_add=false",
-          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-        },
-        {
-          "channel_name": "Server - 2",
-          "stream_url": "https://live2.streamhaulcdn.com/livecdn/channel-17.flv?auth_key=3000001795897541-0-0-f61a22d5123aa69ff61371e03721c23c",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-17/off-tvc?is_off_add=false",
-          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-        }
-      ],
-      "id": "evt_08af63509080",
-      "isHot": false
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
       "event_name": "Botafogo Vs Bahia",
       "eventInfo": {
         "teamA": "Botafogo",
@@ -734,7 +704,7 @@
       "id": "evt_4b6a355c6ff6"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Hockey",
       "event_name": "New York Rangers Vs Calgary Flames",
       "eventInfo": {
@@ -766,7 +736,7 @@
       "id": "evt_c45d1a9dca9e"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Hockey",
       "event_name": "St. Louis Blues Vs Washington Capitals",
       "eventInfo": {
@@ -788,7 +758,7 @@
       "id": "evt_3f7fa695fa1b"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Hockey",
       "event_name": "New Jersey Devils Vs Winnipeg Jets",
       "eventInfo": {
@@ -810,7 +780,7 @@
       "id": "evt_d8924e3d495a"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Hockey",
       "event_name": "Carolina Hurricanes Vs Ottawa Senators",
       "eventInfo": {
@@ -832,7 +802,7 @@
       "id": "evt_484bca60ffbe"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Hockey",
       "event_name": "Detroit Red Wings Vs Nashville Predators",
       "eventInfo": {
@@ -854,7 +824,7 @@
       "id": "evt_b5474a4ee4d5"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Hockey",
       "event_name": "Pittsburgh Penguins Vs Toronto Maple Leafs",
       "eventInfo": {
@@ -874,6 +844,36 @@
       ],
       "isHot": false,
       "id": "evt_081841ac7d29"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "Velez Sarsfield Vs Independiente",
+      "eventInfo": {
+        "teamA": "Velez Sarsfield",
+        "teamB": "Independiente",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3208/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3209/image",
+        "eventName": "Liga Profesional (Argentina)",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/155/image",
+        "startTime": "29/11/2026 05:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "Server - 1",
+          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel17.flv",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel17/off-tvc?is_off_add=false",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "Server - 2",
+          "stream_url": "https://live2.streamhaulcdn.com/livecdn/channel-17.flv?auth_key=3000001795897541-0-0-f61a22d5123aa69ff61371e03721c23c",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-17/off-tvc?is_off_add=false",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        }
+      ],
+      "id": "evt_08af63509080",
+      "isHot": false
     },
     {
       "status": "UPCOMING",
