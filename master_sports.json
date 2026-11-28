@@ -1,129 +1,12 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "05:00:34 AM 29-11-2026",
-  "total_matches": 176,
-  "live_match": 17,
-  "upcoming_match": 126,
-  "ended_match": 33,
+  "last_update_time": "05:10:20 AM 29-11-2026",
+  "total_matches": 175,
+  "live_match": 14,
+  "upcoming_match": 125,
+  "ended_match": 36,
   "matches": [
-    {
-      "status": "LIVE",
-      "Category": "Snooker",
-      "event_name": "SNOOKER Vs SNOOKER",
-      "eventInfo": {
-        "teamA": "SNOOKER",
-        "teamB": "SNOOKER",
-        "teamAFlag": "https://img.magnific.com/premium-vector/pool-billiards-human-red-table-with-snooker-cues-balls-logo-design-billiards-sport-ga_1151527-7157.jpg?semt=ais_test_b&w=740&q=80",
-        "teamBFlag": "https://img.magnific.com/premium-vector/pool-billiards-human-red-table-with-snooker-cues-balls-logo-design-billiards-sport-ga_1151527-7157.jpg?semt=ais_test_b&w=740&q=80",
-        "eventName": "UK Championship",
-        "event_logo": "https://img.magnific.com/premium-vector/pool-billiards-human-red-table-with-snooker-cues-balls-logo-design-billiards-sport-ga_1151527-7157.jpg?semt=ais_test_b&w=740&q=80",
-        "startTime": "29/11/2026 01:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "SD STREAM",
-          "stream_url": "http://193.47.62.41/hls/SASASAAQQ.m3u8"
-        },
-        {
-          "channel_name": "SD STREAM",
-          "stream_url": "http://193.47.62.41/hls/SASASAAQ.m3u8"
-        },
-        {
-          "channel_name": "TNT SPORTS - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd",
-          "drm_key": "f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b"
-        },
-        {
-          "channel_name": "EUROSPORT EN - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/kbjpsludyv/out/v1/a2cf27ad758a47449c083e3166f1c3a5/cenc.mpd",
-          "drm_key": "9ada9d51e521ee51230960ef875b6f42:a8d895925ccabb044a2c9fa636a764f3"
-        },
-        {
-          "channel_name": "EUROSPORT CZ - AQ",
-          "stream_url": "https://dash2.antik.sk/stream/nvidia_eurosport2/playlist_cenc.mpd",
-          "drm_key": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
-        },
-        {
-          "channel_name": "EUROSPORT RU - AQ",
-          "stream_url": "https://spovt.ru/bpk-tv/000002478/tve/index.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_ed50518306cb"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Darts",
-      "event_name": "Darts Vs Darts",
-      "eventInfo": {
-        "teamA": "Darts",
-        "teamB": "Darts",
-        "teamAFlag": "https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",
-        "teamBFlag": "https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",
-        "eventName": "Player Championship FINAL",
-        "event_logo": "https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",
-        "startTime": "29/11/2026 01:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "SD STREAM",
-          "stream_url": "http://193.47.62.55/hls/TFFF.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_b46ddcc46ec5"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Boxing",
-      "event_name": "Ozcan Vs Afakir",
-      "eventInfo": {
-        "teamA": "Ozcan",
-        "teamB": "Afakir",
-        "teamAFlag": "https://glory.pinkyellow.network/cache/containers/files/news/glory-28-paris-rico-verhoeven-pre-fight-interview/thumbnail.jpg/d205884f70644c9683208c6493347946.webp",
-        "teamBFlag": "https://glory.pinkyellow.network/cache/containers/files/news/glory-28-paris-rico-verhoeven-pre-fight-interview/thumbnail.jpg/d205884f70644c9683208c6493347946.webp",
-        "eventName": "GLORY RIVALS",
-        "event_logo": "https://upload.wikimedia.org/wikipedia/en/3/3a/Glory_Logo.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",
-        "startTime": "29/11/2026 01:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "GLORY",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/7hggjh4lik/out/v1/59001e970ee042d3808eca86ca255310/cenc.mpd",
-          "drm_key": "1647b6ecdbd39db5ad18bbbb2287814e:2c18fd2e15cb13c931600e378ab17aa2"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_58f2ad28ebbc"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Football",
-      "event_name": "VfL Osnabrück Vs Hannover 96",
-      "eventInfo": {
-        "teamA": "VfL Osnabrück",
-        "teamB": "Hannover 96",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2581/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2541/image",
-        "eventName": "2. Bundesliga",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/44/image/dark",
-        "startTime": "29/11/2026 01:30:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "SKY BUNDESLIGA - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/w1ad3vckry/out/v1/33ce68a8d21949da84e49f2695e51980/cenc.mpd",
-          "drm_key": "5e0ee93e86d783f011561f18ff8f34e6:b570eceee332c7e50f87fca1f51e0966"
-        },
-        {
-          "channel_name": "LOW SERVER",
-          "stream_url": "http://193.47.62.50/hls/F888AAAQQQQaa.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_870e32523561"
-    },
     {
       "status": "LIVE",
       "Category": "Football",
@@ -657,9 +540,29 @@
       },
       "streams": [
         {
+          "channel_name": "FHD STREAM",
+          "stream_url": "https://www.rtmpcdn.com/live/381d9e69-dfab-4c0e-9ef4-ce5ed5735e28.m3u8"
+        },
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/61322/load-playlist"
+        },
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://pl.playlist6.space/playlist/61322/simplefuturetower92/caxi"
+        },
+        {
+          "channel_name": "SD STREAM",
+          "stream_url": "http://193.47.62.50/hls/vrvrvr.m3u8"
+        },
+        {
           "channel_name": "Sky Top Event- AQ",
           "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd",
           "drm_key": "368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901"
+        },
+        {
+          "channel_name": "LiveZoneTV Live",
+          "stream_url": "https:\\/\\/chatgpt.hereisman.net\\/playlist\\/61323\\/load-playlist"
         }
       ],
       "isHot": false,
@@ -680,8 +583,16 @@
       },
       "streams": [
         {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/61327/load-playlist"
+        },
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://pl.playlist6.space/playlist/61327/simplefuturetower92/caxi"
+        },
+        {
           "channel_name": "LiveZoneTV Live",
-          "stream_url": "Ok"
+          "stream_url": "https:\\/\\/chatgpt.hereisman.net\\/playlist\\/61329\\/load-playlist"
         }
       ],
       "isHot": false,
@@ -702,6 +613,14 @@
       },
       "streams": [
         {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/61328/load-playlist"
+        },
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://pl.playlist6.space/playlist/61328/simplefuturetower92/caxi"
+        },
+        {
           "channel_name": "LiveZoneTV Live",
           "stream_url": "Ok"
         }
@@ -711,36 +630,6 @@
     },
     {
       "status": "LIVE",
-      "Category": "Football",
-      "event_name": "Velez Sarsfield Vs Independiente",
-      "eventInfo": {
-        "teamA": "Velez Sarsfield",
-        "teamB": "Independiente",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3208/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3209/image",
-        "eventName": "Liga Profesional (Argentina)",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/155/image",
-        "startTime": "29/11/2026 05:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "Server - 1",
-          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel17.flv",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel17/off-tvc?is_off_add=false",
-          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-        },
-        {
-          "channel_name": "Server - 2",
-          "stream_url": "https://live2.streamhaulcdn.com/livecdn/channel-17.flv?auth_key=3000001795897541-0-0-f61a22d5123aa69ff61371e03721c23c",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-17/off-tvc?is_off_add=false",
-          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-        }
-      ],
-      "id": "evt_08af63509080",
-      "isHot": false
-    },
-    {
-      "status": "UPCOMING",
       "Category": "Football",
       "event_name": "FC Cincinnati Vs Nashville SC",
       "eventInfo": {
@@ -772,6 +661,36 @@
       ],
       "isHot": false,
       "id": "evt_b53c1f887e78"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "Velez Sarsfield Vs Independiente",
+      "eventInfo": {
+        "teamA": "Velez Sarsfield",
+        "teamB": "Independiente",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3208/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3209/image",
+        "eventName": "Liga Profesional (Argentina)",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/155/image",
+        "startTime": "29/11/2026 05:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "Server - 1",
+          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel17.flv",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel17/off-tvc?is_off_add=false",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "Server - 2",
+          "stream_url": "https://live2.streamhaulcdn.com/livecdn/channel-17.flv?auth_key=3000001795897541-0-0-f61a22d5123aa69ff61371e03721c23c",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-17/off-tvc?is_off_add=false",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        }
+      ],
+      "id": "evt_08af63509080",
+      "isHot": false
     },
     {
       "status": "UPCOMING",
@@ -4937,6 +4856,96 @@
       ],
       "isHot": false,
       "id": "evt_02b05a637e1c"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Snooker",
+      "event_name": "SNOOKER Vs SNOOKER",
+      "eventInfo": {
+        "teamA": "SNOOKER",
+        "teamB": "SNOOKER",
+        "teamAFlag": "https://img.magnific.com/premium-vector/pool-billiards-human-red-table-with-snooker-cues-balls-logo-design-billiards-sport-ga_1151527-7157.jpg?semt=ais_test_b&w=740&q=80",
+        "teamBFlag": "https://img.magnific.com/premium-vector/pool-billiards-human-red-table-with-snooker-cues-balls-logo-design-billiards-sport-ga_1151527-7157.jpg?semt=ais_test_b&w=740&q=80",
+        "eventName": "UK Championship",
+        "event_logo": "https://img.magnific.com/premium-vector/pool-billiards-human-red-table-with-snooker-cues-balls-logo-design-billiards-sport-ga_1151527-7157.jpg?semt=ais_test_b&w=740&q=80",
+        "startTime": "29/11/2026 01:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SD STREAM",
+          "stream_url": "http://193.47.62.41/hls/SASASAAQQ.m3u8"
+        },
+        {
+          "channel_name": "SD STREAM",
+          "stream_url": "http://193.47.62.41/hls/SASASAAQ.m3u8"
+        },
+        {
+          "channel_name": "TNT SPORTS - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd",
+          "drm_key": "f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b"
+        },
+        {
+          "channel_name": "EUROSPORT EN - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/kbjpsludyv/out/v1/a2cf27ad758a47449c083e3166f1c3a5/cenc.mpd",
+          "drm_key": "9ada9d51e521ee51230960ef875b6f42:a8d895925ccabb044a2c9fa636a764f3"
+        },
+        {
+          "channel_name": "EUROSPORT CZ - AQ",
+          "stream_url": "https://dash2.antik.sk/stream/nvidia_eurosport2/playlist_cenc.mpd",
+          "drm_key": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
+        },
+        {
+          "channel_name": "EUROSPORT RU - AQ",
+          "stream_url": "https://spovt.ru/bpk-tv/000002478/tve/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_ed50518306cb"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Darts",
+      "event_name": "Darts Vs Darts",
+      "eventInfo": {
+        "teamA": "Darts",
+        "teamB": "Darts",
+        "teamAFlag": "https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",
+        "teamBFlag": "https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",
+        "eventName": "Player Championship FINAL",
+        "event_logo": "https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",
+        "startTime": "29/11/2026 01:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SD STREAM",
+          "stream_url": "http://193.47.62.55/hls/TFFF.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_b46ddcc46ec5"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Boxing",
+      "event_name": "Ozcan Vs Afakir",
+      "eventInfo": {
+        "teamA": "Ozcan",
+        "teamB": "Afakir",
+        "teamAFlag": "https://glory.pinkyellow.network/cache/containers/files/news/glory-28-paris-rico-verhoeven-pre-fight-interview/thumbnail.jpg/d205884f70644c9683208c6493347946.webp",
+        "teamBFlag": "https://glory.pinkyellow.network/cache/containers/files/news/glory-28-paris-rico-verhoeven-pre-fight-interview/thumbnail.jpg/d205884f70644c9683208c6493347946.webp",
+        "eventName": "GLORY RIVALS",
+        "event_logo": "https://upload.wikimedia.org/wikipedia/en/3/3a/Glory_Logo.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",
+        "startTime": "29/11/2026 01:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "GLORY",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/7hggjh4lik/out/v1/59001e970ee042d3808eca86ca255310/cenc.mpd",
+          "drm_key": "1647b6ecdbd39db5ad18bbbb2287814e:2c18fd2e15cb13c931600e378ab17aa2"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_58f2ad28ebbc"
     }
   ]
 }
