@@ -1,10 +1,10 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "06:30:20 AM 29-11-2026",
+  "last_update_time": "06:40:27 AM 29-11-2026",
   "total_matches": 175,
-  "live_match": 16,
-  "upcoming_match": 117,
+  "live_match": 22,
+  "upcoming_match": 111,
   "ended_match": 42,
   "matches": [
     {
@@ -615,36 +615,6 @@
     },
     {
       "status": "LIVE",
-      "Category": "Football",
-      "event_name": "Velez Sarsfield Vs Independiente",
-      "eventInfo": {
-        "teamA": "Velez Sarsfield",
-        "teamB": "Independiente",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3208/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3209/image",
-        "eventName": "Liga Profesional (Argentina)",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/155/image",
-        "startTime": "29/11/2026 05:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "Server - 1",
-          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel17.flv",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel17/off-tvc?is_off_add=false",
-          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-        },
-        {
-          "channel_name": "Server - 2",
-          "stream_url": "https://live2.streamhaulcdn.com/livecdn/channel-17.flv?auth_key=3000001795897541-0-0-f61a22d5123aa69ff61371e03721c23c",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-17/off-tvc?is_off_add=false",
-          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-        }
-      ],
-      "id": "evt_08af63509080",
-      "isHot": false
-    },
-    {
-      "status": "UPCOMING",
       "Category": "Mixed Martial Arts",
       "event_name": "Henry Cejudo Vs Song Yadong",
       "eventInfo": {
@@ -675,7 +645,7 @@
       "id": "evt_58e36571529d"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Football",
       "event_name": "Atlas FC Vs CD Toluca",
       "eventInfo": {
@@ -697,7 +667,7 @@
       "id": "evt_edf914415722"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Basketball",
       "event_name": "Chicago Bulls Vs Indiana Pacers",
       "eventInfo": {
@@ -719,7 +689,7 @@
       "id": "evt_ccb02c43d870"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Basketball",
       "event_name": "Milwaukee Bucks Vs Oklahoma City Thunder",
       "eventInfo": {
@@ -741,7 +711,7 @@
       "id": "evt_3a91f9e7c4ca"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Hockey",
       "event_name": "Dallas Stars Vs Utah Mammoth",
       "eventInfo": {
@@ -768,7 +738,7 @@
       "id": "evt_3baaba13156b"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Cricket",
       "event_name": "Brisbane Heat Women Vs Perth Scorchers Women",
       "eventInfo": {
@@ -802,6 +772,36 @@
       ],
       "isHot": false,
       "id": "evt_d5a4c896ae91"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "Velez Sarsfield Vs Independiente",
+      "eventInfo": {
+        "teamA": "Velez Sarsfield",
+        "teamB": "Independiente",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3208/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3209/image",
+        "eventName": "Liga Profesional (Argentina)",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/155/image",
+        "startTime": "29/11/2026 05:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "Server - 1",
+          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel17.flv",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel17/off-tvc?is_off_add=false",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "Server - 2",
+          "stream_url": "https://live2.streamhaulcdn.com/livecdn/channel-17.flv?auth_key=3000001795897541-0-0-f61a22d5123aa69ff61371e03721c23c",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-17/off-tvc?is_off_add=false",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        }
+      ],
+      "id": "evt_08af63509080",
+      "isHot": false
     },
     {
       "status": "UPCOMING",
