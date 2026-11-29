@@ -1,7 +1,7 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "07:20:18 PM 29-11-2026",
+  "last_update_time": "07:30:21 PM 29-11-2026",
   "total_matches": 350,
   "live_match": 25,
   "upcoming_match": 284,
@@ -693,12 +693,15 @@
         },
         {
           "channel_name": "SD STREAM",
-          "stream_url": "http://193.47.62.41/hls/D555.m3u8"
+          "stream_url": "http://193.47.62.41/hls/D555.m3u8",
+          "referer": "http://www.fawanews.sc/",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
         },
         {
           "channel_name": "DAZN SPORTS - AQ",
           "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/kreoeg9mf7/out/v1/7fd3a3b670d5488e918c73d544bb6055/cenc.mpd",
-          "drm_key": "8cddadb4e55c35aee3a7014639665834:7349dc83ca998c9f2917599a72f16a5f"
+          "drm_key": "8cddadb4e55c35aee3a7014639665834:7349dc83ca998c9f2917599a72f16a5f",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
         },
         {
           "channel_name": "PREMIER SPORTS AQ",
@@ -713,7 +716,8 @@
         {
           "channel_name": "D SPORTS - AQ",
           "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd",
-          "drm_key": "f836853d8eac19446ed9535f5fc568b1:b3bc5ef00602b29abac7e482d3d9fbf3"
+          "drm_key": "f836853d8eac19446ed9535f5fc568b1:b3bc5ef00602b29abac7e482d3d9fbf3",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
         },
         {
           "channel_name": "TAPMAD - AQ",
