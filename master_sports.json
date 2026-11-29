@@ -1,72 +1,12 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "09:00:28 AM 29-11-2026",
+  "last_update_time": "09:10:16 AM 29-11-2026",
   "total_matches": 175,
-  "live_match": 25,
-  "upcoming_match": 104,
-  "ended_match": 46,
+  "live_match": 24,
+  "upcoming_match": 103,
+  "ended_match": 48,
   "matches": [
-    {
-      "status": "LIVE",
-      "Category": "Basketball",
-      "event_name": "Charlotte Hornets Vs Brooklyn Nets",
-      "eventInfo": {
-        "teamA": "Charlotte Hornets",
-        "teamB": "Brooklyn Nets",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3430/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3436/image",
-        "eventName": "NBA",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "29/11/2026 05:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "HD SERVER",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/61327/load-playlist"
-        },
-        {
-          "channel_name": "HD SERVER",
-          "stream_url": "https://pl.playlist6.space/playlist/61327/simplefuturetower92/caxi"
-        },
-        {
-          "channel_name": "LiveZoneTV Live",
-          "stream_url": "https:\\/\\/chatgpt.hereisman.net\\/playlist\\/61329\\/load-playlist"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_27e812aa3100"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Hockey",
-      "event_name": "Florida Panthers Vs Tampa Bay Lightning",
-      "eventInfo": {
-        "teamA": "Florida Panthers",
-        "teamB": "Tampa Bay Lightning",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3687/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3694/image",
-        "eventName": "NHL",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
-        "startTime": "29/11/2026 05:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "HD SERVER",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/61328/load-playlist"
-        },
-        {
-          "channel_name": "HD SERVER",
-          "stream_url": "https://pl.playlist6.space/playlist/61328/simplefuturetower92/caxi"
-        },
-        {
-          "channel_name": "LiveZoneTV Live",
-          "stream_url": "Ok"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_7c5bee3f9b20"
-    },
     {
       "status": "LIVE",
       "Category": "Football",
@@ -619,6 +559,33 @@
     {
       "status": "LIVE",
       "Category": "Football",
+      "event_name": "Portland Timbers Vs FC Dallas",
+      "eventInfo": {
+        "teamA": "Portland Timbers",
+        "teamB": "FC Dallas",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/22007/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2512/image",
+        "eventName": "MLS",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/242/image/dark",
+        "startTime": "29/11/2026 09:30:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "TSN SPORTS - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd",
+          "drm_key": "385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8"
+        },
+        {
+          "channel_name": "LiveZoneTV Live",
+          "stream_url": "Ok"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_1cd152d07542"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
       "event_name": "Velez Sarsfield Vs Independiente",
       "eventInfo": {
         "teamA": "Velez Sarsfield",
@@ -681,33 +648,6 @@
       ],
       "id": "evt_094a53c6796f",
       "isHot": false
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Portland Timbers Vs FC Dallas",
-      "eventInfo": {
-        "teamA": "Portland Timbers",
-        "teamB": "FC Dallas",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/22007/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2512/image",
-        "eventName": "MLS",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/242/image/dark",
-        "startTime": "29/11/2026 09:30:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "TSN SPORTS - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd",
-          "drm_key": "385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8"
-        },
-        {
-          "channel_name": "LiveZoneTV Live",
-          "stream_url": "Ok"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_1cd152d07542"
     },
     {
       "status": "UPCOMING",
@@ -4946,6 +4886,66 @@
       ],
       "isHot": false,
       "id": "evt_ea549df17c74"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Basketball",
+      "event_name": "Charlotte Hornets Vs Brooklyn Nets",
+      "eventInfo": {
+        "teamA": "Charlotte Hornets",
+        "teamB": "Brooklyn Nets",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3430/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3436/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "29/11/2026 05:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/61327/load-playlist"
+        },
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://pl.playlist6.space/playlist/61327/simplefuturetower92/caxi"
+        },
+        {
+          "channel_name": "LiveZoneTV Live",
+          "stream_url": "https:\\/\\/chatgpt.hereisman.net\\/playlist\\/61329\\/load-playlist"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_27e812aa3100"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Hockey",
+      "event_name": "Florida Panthers Vs Tampa Bay Lightning",
+      "eventInfo": {
+        "teamA": "Florida Panthers",
+        "teamB": "Tampa Bay Lightning",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3687/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3694/image",
+        "eventName": "NHL",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
+        "startTime": "29/11/2026 05:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/61328/load-playlist"
+        },
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://pl.playlist6.space/playlist/61328/simplefuturetower92/caxi"
+        },
+        {
+          "channel_name": "LiveZoneTV Live",
+          "stream_url": "Ok"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_7c5bee3f9b20"
     }
   ]
 }
