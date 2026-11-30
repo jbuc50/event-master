@@ -1,11 +1,11 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "03:30:22 AM 01-12-2026",
+  "last_update_time": "03:40:17 AM 01-12-2026",
   "total_matches": 353,
-  "live_match": 19,
+  "live_match": 18,
   "upcoming_match": 284,
-  "ended_match": 50,
+  "ended_match": 51,
   "matches": [
     {
       "status": "LIVE",
@@ -330,35 +330,6 @@
       ],
       "isHot": false,
       "id": "evt_5524169c48fc"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Basketball",
-      "event_name": "Germany Vs Poland",
-      "eventInfo": {
-        "teamA": "Germany",
-        "teamB": "Poland",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/6249/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/7496/image",
-        "eventName": "FIBA World Cup Qualification, Europe",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/10437/image/dark",
-        "startTime": "01/12/2026 12:30:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/61519/load-playlist-multi?&.m3u8",
-          "referer": "https://gooz.aapmains.net"
-        },
-        {
-          "channel_name": "LOW QUALITY (USE VPN)",
-          "stream_url": "http://193.47.62.41/hls/ksss.m3u8",
-          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
-          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_30729b9c4483"
     },
     {
       "status": "LIVE",
@@ -9187,6 +9158,35 @@
       ],
       "isHot": false,
       "id": "evt_d7a4a8f6f53e"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Basketball",
+      "event_name": "Germany Vs Poland",
+      "eventInfo": {
+        "teamA": "Germany",
+        "teamB": "Poland",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/6249/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/7496/image",
+        "eventName": "FIBA World Cup Qualification, Europe",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/10437/image/dark",
+        "startTime": "01/12/2026 12:30:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/61519/load-playlist-multi?&.m3u8",
+          "referer": "https://gooz.aapmains.net"
+        },
+        {
+          "channel_name": "LOW QUALITY (USE VPN)",
+          "stream_url": "http://193.47.62.41/hls/ksss.m3u8",
+          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
+          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_30729b9c4483"
     }
   ]
 }
