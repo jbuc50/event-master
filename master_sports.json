@@ -1,11 +1,11 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "02:00:28 AM 01-12-2026",
-  "total_matches": 364,
+  "last_update_time": "02:10:20 AM 01-12-2026",
+  "total_matches": 353,
   "live_match": 22,
-  "upcoming_match": 286,
-  "ended_match": 56,
+  "upcoming_match": 285,
+  "ended_match": 46,
   "matches": [
     {
       "status": "LIVE",
@@ -170,184 +170,6 @@
       ],
       "isHot": false,
       "id": "evt_8164e402a2e1"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Basketball",
-      "event_name": "Hungary Vs Slovenia",
-      "eventInfo": {
-        "teamA": "Hungary",
-        "teamB": "Slovenia",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/25376/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/6140/image",
-        "eventName": "FIBA World Cup Qualification, Europe",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/10437/image/dark",
-        "startTime": "30/11/2026 11:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/61516/load-playlist-multi?&.m3u8",
-          "referer": "https://gooz.aapmains.net"
-        },
-        {
-          "channel_name": "LOW QUALITY (USE VPN)",
-          "stream_url": "http://193.47.62.50/hls/E222.m3u8",
-          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
-          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_defb97690856"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Football",
-      "event_name": "Lecce Vs Atalanta",
-      "eventInfo": {
-        "teamA": "Lecce",
-        "teamB": "Atalanta",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2689/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2686/image",
-        "eventName": "Serie A",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/23/image/dark",
-        "startTime": "30/11/2026 11:30:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "DAZN SPORTS FHD",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/r1sx9ernbc/out/v1/2953869322f4430e8d75d128c2b1e5cc/cenc.mpd",
-          "drm_key": "005745feb151803e3f373622d2c38095:2356f7cf4bf9f9fb6f626cbc9a7f4f64",
-          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-        },
-        {
-          "channel_name": "PARAMOUNT+ FHD",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lnxwopjvgy/out/v1/193366453907480384374d04a9960562/cenc.mpd",
-          "drm_key": "1492ad31c48297f3b7bad9f0df76e30f:a773e62920eceeeaf23ba9471ed75f5b",
-          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-        },
-        {
-          "channel_name": "FUBO SPORTS FHD",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yukpgzjukf/out/v1/e9584c6de0d145a9ac1b36ddf7795081/cenc.mpd",
-          "drm_key": "e09a0900100e5ac77d4adb45a602a86b:7da511a38053d3e150d38f47ac7d8298",
-          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-        },
-        {
-          "channel_name": "beIN3 ENGLISH FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "drm_key": "7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e"
-        },
-        {
-          "channel_name": "DAZN ITALIA FHD",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xq6xhojksn/out/v1/2e29694062574fea9f9cad0e745f3883/cenc.mpd",
-          "drm_key": "273fed049ac760849c82f0fd277e93f2:e4d7a6e4c725aa1375da154e90a94e9a",
-          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-        },
-        {
-          "channel_name": "CBS SPORTS FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd",
-          "referer": "https://amazon.com",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0",
-          "drm_key": "d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861"
-        },
-        {
-          "channel_name": "SPORT1 CZ FHD",
-          "stream_url": "https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd",
-          "drm_key": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d",
-          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-        },
-        {
-          "channel_name": "HD SERVER",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/61517/load-playlist"
-        },
-        {
-          "channel_name": "HD SERVER",
-          "stream_url": "https://pl.playlist6.space/playlist/61517/simplefuturetower92/caxi"
-        },
-        {
-          "channel_name": "HD SERVER",
-          "stream_url": "https://www.rtmpcdn.com/live/4bc7b4f4-28ba-4184-9e9f-00e9a6fdfdf1.m3u8",
-          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-        },
-        {
-          "channel_name": "LOW QUALITY (USE VPN)",
-          "stream_url": "http://193.47.62.50/hls/E222AAA.m3u8",
-          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
-          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
-        },
-        {
-          "channel_name": "low quality",
-          "stream_url": "http://193.47.62.44/hls/OOOOqqqqqa.m3u8",
-          "referer": "http://www.fawanews.sc/",
-          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-        },
-        {
-          "channel_name": "DAZN SPORTS - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/r1sx9ernbc/out/v1/2953869322f4430e8d75d128c2b1e5cc/cenc.mpd",
-          "drm_key": "005745feb151803e3f373622d2c38095:2356f7cf4bf9f9fb6f626cbc9a7f4f64"
-        },
-        {
-          "channel_name": "PARAMOUNT+ - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lnxwopjvgy/out/v1/193366453907480384374d04a9960562/cenc.mpd",
-          "drm_key": "1492ad31c48297f3b7bad9f0df76e30f:a773e62920eceeeaf23ba9471ed75f5b"
-        },
-        {
-          "channel_name": "FUBO SPORTS - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yukpgzjukf/out/v1/e9584c6de0d145a9ac1b36ddf7795081/cenc.mpd",
-          "drm_key": "e09a0900100e5ac77d4adb45a602a86b:7da511a38053d3e150d38f47ac7d8298"
-        },
-        {
-          "channel_name": "PEACOCK ES - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ipmsik7y9r/out/v1/2b94d495372c40a6bb32515f18cf3365/cenc.mpd",
-          "drm_key": "73dbd872f97962b5a1959ae2bf3d4831:af208a9c5cc7b92e734f5c9678b0d179"
-        },
-        {
-          "channel_name": "DAZN ITALIA - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xq6xhojksn/out/v1/2e29694062574fea9f9cad0e745f3883/cenc.mpd",
-          "drm_key": "273fed049ac760849c82f0fd277e93f2:e4d7a6e4c725aa1375da154e90a94e9a"
-        },
-        {
-          "channel_name": "CBS SPORTS AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd",
-          "drm_key": "d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861"
-        },
-        {
-          "channel_name": "Server - 1",
-          "stream_url": "https://live1.quickscoreboardz.com/live/channel2.flv?wsSecret=5aef838aa97e0a665760d806c2eb01b8&wsABSTime=1796088099",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel2/off-tvc?is_off_add=false",
-          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-        },
-        {
-          "channel_name": "Server - 2",
-          "stream_url": "https://live2.streamhaulcdn.com/livecdn/channel-24.flv?auth_key=3000001796044905-0-0-e547ae624ffd4b9a00de71b3800cdd1c",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-24/off-tvc?is_off_add=false",
-          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-        },
-        {
-          "channel_name": "Server - 3",
-          "stream_url": "https://live2.streamhaulcdn.com/livecdn/channel-2.flv?auth_key=3000001796044905-0-0-d41aa176364953ec5ac88d7074bd8a56",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-2/off-tvc?is_off_add=false",
-          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-        },
-        {
-          "channel_name": "Server - 4",
-          "stream_url": "https://pull.niues.live/live/stream-356042_lhd.m3u8?auth_key=1796043129-0-0-a8782e0cc604e6d3be20b3ce0ac5d12d",
-          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-        },
-        {
-          "channel_name": "Server - 5",
-          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel24.m3u8",
-          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-        },
-        {
-          "channel_name": "Server - 6",
-          "stream_url": "https://playback.livetl002.com/live/69aa9525f5ec459ae275b43f.m3u8",
-          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_f2bc07526409"
     },
     {
       "status": "LIVE",
@@ -691,6 +513,12 @@
       },
       "streams": [
         {
+          "channel_name": "HD QUALITY",
+          "stream_url": "https://www.rtmpcdn.com/live/94dcdec7-4aca-4fc6-8ac2-3385c8fcfc50.m3u8",
+          "referer": "http://www.fawanews.sc/",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+        },
+        {
           "channel_name": "LOW QUALITY (USE VPN)",
           "stream_url": "http://193.47.62.41/hls/jjjj.m3u8",
           "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
@@ -744,6 +572,10 @@
       "streams": [
         {
           "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://www.rtmpcdn.com/live/2373ab05-7bf9-49a6-afd8-30703ea887cd.m3u8"
+        },
+        {
+          "channel_name": "LOW QUALITY (USE VPN)",
           "stream_url": "http://193.47.62.41/hls/ksssaaa.m3u8",
           "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
           "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
@@ -768,6 +600,11 @@
       "streams": [
         {
           "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/61523/load-playlist-multi?&.m3u8",
+          "referer": "https://gooz.aapmains.net"
+        },
+        {
+          "channel_name": "LOW QUALITY (USE VPN)",
           "stream_url": "http://193.47.62.41/hls/ksssaa.m3u8",
           "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
           "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
@@ -791,6 +628,21 @@
       },
       "streams": [
         {
+          "channel_name": "PARAMOUNT+ FHD",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/tvbxq9i4al/out/v1/18eb9fabb688493989f83d0e651d7e33/cenc.mpd",
+          "drm_key": "779d3d8e2be460a24283f7860bf12927:cbe4a1505e1738eaaf031451b7c792f4"
+        },
+        {
+          "channel_name": "DAZN ITALIAN FHD",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/og2yomzelo/out/v1/849f4fde64a24a9aaa16ce52cf5d358a/cenc.mpd",
+          "drm_key": "cd7d3c9d9f241226b487deba3b8cfc62:da2338e0be342eff92a54efd2ea9f1c5"
+        },
+        {
+          "channel_name": "PEACOCK ES FHD",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lv0jnfvs6l/out/v1/8aa1948089804bd788284b4acd8be119/cenc.mpd",
+          "drm_key": "ee80295af60388c3078e9c4a9f94ffd9:908f9988792e4bc942b43259d4076091"
+        },
+        {
           "channel_name": "TNT1UK SPORTS FHD",
           "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
@@ -801,12 +653,6 @@
           "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd",
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
           "drm_key": "7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e"
-        },
-        {
-          "channel_name": "FUBO SPORTS FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xndkh2g9up/out/v1/65981ddb85a7494ca4d49accea19fcdd/cenc.mpd",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "drm_key": "629029ca41dadcd0d3aa081a21f360d5:296533561cb71f9bd730b617d6e98a33"
         },
         {
           "channel_name": "SPORT1 CZ FHD",
@@ -820,10 +666,29 @@
           "referer": "https://gooz.aapmains.net"
         },
         {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://pl.playlist6.space/playlist/61521/simplefuturetower92/caxi"
+        },
+        {
           "channel_name": "LOW QUALITY (USE VPN)",
           "stream_url": "http://193.47.62.55/hls/jjjjAAAAA.m3u8",
           "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
           "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "DAZN Multi Commentary",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/nnchxb7xpa/out/v1/c3b6a470c6c74fb48f1baaa46ae9cd72/cenc.mpd",
+          "drm_key": "cd2f86a5a9e246033088f82278f33600:d656c615005426638707e7b6c0c0baa2"
+        },
+        {
+          "channel_name": "FUBO SPORTS - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xndkh2g9up/out/v1/65981ddb85a7494ca4d49accea19fcdd/cenc.mpd",
+          "drm_key": "629029ca41dadcd0d3aa081a21f360d5:296533561cb71f9bd730b617d6e98a33",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "LiveZoneTV Live",
+          "stream_url": "https:\\/\\/chatgpt.hereisman.net\\/playlist\\/61521\\/load-playlist-multi"
         },
         {
           "channel_name": "Server - 1",
@@ -931,15 +796,38 @@
           "referer": "https://gooz.aapmains.net"
         },
         {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/61522/load-playlist"
+        },
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://pl.playlist6.space/playlist/61522/simplefuturetower92/caxi"
+        },
+        {
           "channel_name": "LOW QUALITY (USE VPN)",
           "stream_url": "http://193.47.62.41/hls/jjjjAA.m3u8",
           "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
           "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
         },
         {
+          "channel_name": "DAZN Multi Commentary",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/fhkiqlrpxh/out/v1/72ff611b69e8402facc81f4c21c2324e/cenc.mpd",
+          "drm_key": "8ebadff0bc63d7e51d52d15cdd4eef0d:a7b7652cc7ba584220ecbf7a9c95763b"
+        },
+        {
           "channel_name": "PREMIER SPORTS - AQ",
           "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd",
           "drm_key": "1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f"
+        },
+        {
+          "channel_name": "TAPMAD - AQ",
+          "stream_url": "https://tencent-cdn.tapmad.com/v1/01a1456f124d15fc600b1e3e9683d7/01a145990eba15fc60e91e1786b054/main.m3u8",
+          "referer": "https://www.tapmad.com/",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "TAPMAD - AQ",
+          "stream_url": "https://tencent-cdn.tapmad.com/v1/01a145abfb3a1ea540a81c2b41b751/01a145ae0ac115fc600b1e3e9683da/main.m3u8"
         },
         {
           "channel_name": "Server - 1",
@@ -1040,6 +928,10 @@
         {
           "channel_name": "SERVER TV+ HD",
           "stream_url": "http://162.251.160.53:8089/16442/index.m3u8"
+        },
+        {
+          "channel_name": "SD STREAM",
+          "stream_url": "http://193.47.62.59/hls/jjjjAAAAAQQ.m3u8"
         },
         {
           "channel_name": "SPORTDIGITAL FUSSBALL",
@@ -1143,6 +1035,30 @@
     {
       "status": "LIVE",
       "Category": "Football",
+      "event_name": "Mushuc Runa SC Vs Tecnico U",
+      "eventInfo": {
+        "teamA": "Mushuc Runa SC",
+        "teamB": "Tecnico U",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/134976/image",
+        "teamBFlag": "u",
+        "eventName": "LigaPro Serie A",
+        "event_logo": "http://api.sofascore.com/api/v1/unique-tournament/240/image/dark",
+        "startTime": "01/12/2026 02:30:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "http://193.47.62.41/hls/jjjjAAA.m3u8",
+          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
+          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_2c348f9ee3fa"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
       "event_name": "Besiktas Vs Galatasaray",
       "eventInfo": {
         "teamA": "Besiktas",
@@ -1192,6 +1108,41 @@
         }
       ],
       "id": "evt_a22820eed449",
+      "isHot": false
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "Casa Pia Vs SC Braga",
+      "eventInfo": {
+        "teamA": "Casa Pia",
+        "teamB": "SC Braga",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/36365/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2999/image",
+        "eventName": "Liga Portugal",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/238/image",
+        "startTime": "01/12/2026 02:15:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SPORTDIGITAL FUSSBALL 2 AQ",
+          "stream_url": "https://sdn-global-live-streaming-packager-cache.3qsdn.com/77693/77693_264_live.m3u8",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "Server - 1",
+          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel12.flv",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel12/off-tvc?is_off_add=false",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "Server - 2",
+          "stream_url": "https://live2.streamhaulcdn.com/livecdn/channel-12.flv?auth_key=3000001796052011-0-0-e850f1406f71db638d2ceb55bf77df9a",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-12/off-tvc?is_off_add=false",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        }
+      ],
+      "id": "evt_5058871fd6fb",
       "isHot": false
     },
     {
@@ -1275,20 +1226,6 @@
           "drm_key": "bc9a3702a01b3be164436b8954a2fbbb:2416a00c47bd045286c8592295865bd7"
         },
         {
-          "channel_name": "WILLOW - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lh8ttkfw9o/out/v1/541944e02297413c8df5241fadc939ec/cenc.mpd",
-          "drm_key": "bc9a3702a01b3be164436b8954a2fbbb:2416a00c47bd045286c8592295865bd7",
-          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-        },
-        {
-          "channel_name": "SONYLIV ENG - AQ",
-          "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2119931/cricodi_2911/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796030985~acl=/*~id=17417006822285409128635005486235~hmac=877dfc0ef47b9ebace13dddb648bcd0da2d822b4ba51388d8379b97884acf71a"
-        },
-        {
-          "channel_name": "SONYLIV HIN - AQ",
-          "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2119921/cricodi_2911/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796030985~acl=/*~id=17417006822285409128635005486235~hmac=877dfc0ef47b9ebace13dddb648bcd0da2d822b4ba51388d8379b97884acf71a"
-        },
-        {
           "channel_name": "WILLOW S2 - AQ",
           "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/lh8ttkfw9o/out/v1/541944e02297413c8df5241fadc939ec/cenc.mpd",
           "drm_key": "bc9a3702a01b3be164436b8954a2fbbb:2416a00c47bd045286c8592295865bd7"
@@ -1296,18 +1233,6 @@
         {
           "channel_name": "TAPMAD - AQ",
           "stream_url": "https://tencent-cdn.tapmad.com/v1/01a145b15ce115fc600b1e3e9683db/01a145b24db11ea557841e1612cf4c/main.m3u8"
-        },
-        {
-          "channel_name": "SONYLIV TAM - AQ",
-          "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2119951/cricodi_2911/TAM/std_lrh-800300010.m3u8?hdnea=exp=1796030985~acl=/*~id=17417006822285409128635005486235~hmac=877dfc0ef47b9ebace13dddb648bcd0da2d822b4ba51388d8379b97884acf71a"
-        },
-        {
-          "channel_name": "SONYLIV TEL - AQ",
-          "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2119941/cricodi_2911/TEL/std_lrh-800300010.m3u8?hdnea=exp=1796030985~acl=/*~id=17417006822285409128635005486235~hmac=877dfc0ef47b9ebace13dddb648bcd0da2d822b4ba51388d8379b97884acf71a"
-        },
-        {
-          "channel_name": "SONYLIV KAN - AQ",
-          "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2119782/cricodi_2911/KAN/std_lrh-800300010.m3u8?hdnea=exp=1796030985~acl=/*~id=17417006822285409128635005486235~hmac=877dfc0ef47b9ebace13dddb648bcd0da2d822b4ba51388d8379b97884acf71a"
         },
         {
           "channel_name": "TEN SPORTS - aq",
@@ -1444,6 +1369,12 @@
           "drm_key": "bc9a3702a01b3be164436b8954a2fbbb:2416a00c47bd045286c8592295865bd7"
         },
         {
+          "channel_name": "willow - alt",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lh8ttkfw9o/out/v1/541944e02297413c8df5241fadc939ec/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm_key": "bc9a3702a01b3be164436b8954a2fbbb:2416a00c47bd045286c8592295865bd7"
+        },
+        {
           "channel_name": "sonyliv - eng",
           "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2119931/cricodi_2911/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796039492~acl=/*~id=94815688539485539773214270953570~hmac=7c4c7136d91f29d60b4f71a89ece5122a658b548c22b6822812f1093add272ab",
           "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
@@ -1488,7 +1419,9 @@
       "streams": [
         {
           "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://file.genoads.com/ch1.m3u8"
+          "stream_url": "http://193.47.62.41/hls/jjjjAAAA.m3u8",
+          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
+          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
         }
       ],
       "isHot": false,
@@ -1509,8 +1442,16 @@
       },
       "streams": [
         {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://file.genoads.com/ch1.m3u8"
+          "channel_name": "SPORTV BR+ FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w8kwdfmlgs/out/v1/3aa321e477504937a439b602e078eb18/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "drm_key": "51c0ef23b17297e5c01cd7f36dd0a6ce:8823f713ba6fdb9bbe0a2ad82d309a4b"
+        },
+        {
+          "channel_name": "LOW QUALITY (USE VPN)",
+          "stream_url": "http://193.47.62.41/hls/jjjjAAAA.m3u8",
+          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
+          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
         }
       ],
       "isHot": false,
@@ -1937,7 +1878,9 @@
       "streams": [
         {
           "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://file.genoads.com/ch1.m3u8"
+          "stream_url": "http://193.47.62.41/hls/jjjjAAAA.m3u8",
+          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
+          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
         }
       ],
       "isHot": false,
@@ -4370,41 +4313,6 @@
       ],
       "isHot": false,
       "id": "evt_cf1a3ad985ad"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Casa Pia Vs SC Braga",
-      "eventInfo": {
-        "teamA": "Casa Pia",
-        "teamB": "SC Braga",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/36365/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2999/image",
-        "eventName": "Liga Portugal",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/238/image",
-        "startTime": "01/12/2026 02:15:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "SPORTDIGITAL FUSSBALL 2 AQ",
-          "stream_url": "https://sdn-global-live-streaming-packager-cache.3qsdn.com/77693/77693_264_live.m3u8",
-          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-        },
-        {
-          "channel_name": "Server - 1",
-          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel12.flv",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel12/off-tvc?is_off_add=false",
-          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-        },
-        {
-          "channel_name": "Server - 2",
-          "stream_url": "https://live2.streamhaulcdn.com/livecdn/channel-12.flv?auth_key=3000001796052011-0-0-e850f1406f71db638d2ceb55bf77df9a",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-12/off-tvc?is_off_add=false",
-          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-        }
-      ],
-      "id": "evt_5058871fd6fb",
-      "isHot": false
     },
     {
       "status": "UPCOMING",
@@ -9048,87 +8956,21 @@
         "teamAFlag": "https://img.sofascore.com/api/v1/team/22616/image",
         "teamBFlag": "https://img.sofascore.com/api/v1/team/229664/image",
         "eventName": "U17 World Championship",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/279/image/dark",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/279/image/dark",
         "startTime": "30/11/2026 06:30:00 PM"
       },
       "streams": [
-        {
-          "channel_name": "HD QUALITY",
-          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel24.m3u8?",
-          "referer": "https://xlz.domainkqt.cc/"
-        },
         {
           "channel_name": "HD STREAM",
           "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel24.m3u8"
         },
         {
-          "channel_name": "LOW QUALITY (USE VPN)",
-          "stream_url": "http://193.47.62.41/hls/ZJJJJAAAQ.m3u8",
-          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
-          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
+          "channel_name": "SD STREAM",
+          "stream_url": "http://193.47.62.41/hls/ZJJJJAAAQ.m3u8"
         }
       ],
       "isHot": false,
       "id": "evt_d8ab9cc5d4bb"
-    },
-    {
-      "status": "ENDED",
-      "Category": "Football",
-      "event_name": "Croatia U17 Vs Uruguay U17",
-      "eventInfo": {
-        "teamA": "Croatia U17",
-        "teamB": "Uruguay U17",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/22594/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/37322/image",
-        "eventName": "U17 World Championship",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/279/image/dark",
-        "startTime": "30/11/2026 06:30:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "D SPORTS + FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "drm_key": "f836853d8eac19446ed9535f5fc568b1:b3bc5ef00602b29abac7e482d3d9fbf3"
-        },
-        {
-          "channel_name": "HD QUALITY 2",
-          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel8.m3u8?",
-          "referer": "https://xlz.domainkqt.cc/"
-        },
-        {
-          "channel_name": "LOW QUALITY (USE VPN)",
-          "stream_url": "http://193.47.62.41/hls/ZJJJJAAA.m3u8",
-          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
-          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_fac64f8b0f7f"
-    },
-    {
-      "status": "ENDED",
-      "Category": "Football",
-      "event_name": "Kenya Police Vs Muranga Seal",
-      "eventInfo": {
-        "teamA": "Kenya Police",
-        "teamB": "Muranga Seal",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/291904/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/332427/image",
-        "eventName": "Kenyan Premier League",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/1644/image/dark",
-        "startTime": "30/11/2026 06:30:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "http://193.47.62.41/hls/ZJJJJ.m3u8",
-          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
-          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_cd814c638534"
     },
     {
       "status": "ENDED",
@@ -9140,44 +8982,22 @@
         "teamAFlag": "https://img.sofascore.com/api/v1/team/22586/image",
         "teamBFlag": "https://img.sofascore.com/api/v1/team/1126751/image",
         "eventName": "U17 World Championship",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/279/image/dark",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/279/image/dark",
         "startTime": "30/11/2026 07:00:00 PM"
       },
       "streams": [
-        {
-          "channel_name": "DSports 2 ARG+ FHD",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/rgilyeubta/out/v1/09a67027b18f4fd78aaa3794a2aacfe8/cenc.mpd",
-          "drm_key": "03f12d6a3dbfd3a6fa7dd7f6417e0c11:ea07b87acdf2e45be824cde4a1cf3504"
-        },
-        {
-          "channel_name": "FOX2 SPORTS FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/awxnrqkbo5/out/v1/716529a4091947b0877e6cb80dbd6ccb/cenc.mpd",
-          "drm_key": "09453ce820d65fbc675de3185f9e454c:98cff9600995fa381c76fdacf3c7edae"
-        },
-        {
-          "channel_name": "SPORTV2 BR FHD",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/4yiko4it8k/out/v1/b77dd424c745443aba2f3f88d418f797/cenc-sd.mpd",
-          "drm_key": "9009b7189e3e68cc09d17811f2beb55a:dd3f96a94c909da48ff40c92aabf8cf3"
-        },
-        {
-          "channel_name": "FOX1 SPORTS FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/fsu3wl2rwb/out/v1/be61206c04e643349d53fb22301f3b50/cenc.mpd",
-          "drm_key": "5466ebd70704bdeb657f0abf3c5ca4ef:bdd79b72d8e48ed483aa623cc38a8a16"
-        },
-        {
-          "channel_name": "HD STREAMING",
-          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel2.m3u8?",
-          "referer": "https://xlz.domainkqt.cc/"
-        },
         {
           "channel_name": "HD STREAM",
           "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel2.m3u8"
         },
         {
-          "channel_name": "LOW QUALITY (USE VPN)",
-          "stream_url": "http://193.47.62.41/hls/ZJJJJAAAQQ.m3u8",
-          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
-          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
+          "channel_name": "SD STREAM",
+          "stream_url": "http://193.47.62.41/hls/ZJJJJAAAQQ.m3u8"
+        },
+        {
+          "channel_name": "FOX SPORTS - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/awxnrqkbo5/out/v1/716529a4091947b0877e6cb80dbd6ccb/cenc.mpd",
+          "drm_key": "09453ce820d65fbc675de3185f9e454c:98cff9600995fa381c76fdacf3c7edae"
         },
         {
           "channel_name": "SPORTV BR - AQ",
@@ -9191,29 +9011,6 @@
     {
       "status": "ENDED",
       "Category": "Football",
-      "event_name": "FK Zemun Vs FK Radnički 1923",
-      "eventInfo": {
-        "teamA": "FK Zemun",
-        "teamB": "FK Radnički 1923",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/5157/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/43981/image",
-        "eventName": "Mozzart Bet Superliga",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/210/image/dark",
-        "startTime": "30/11/2026 07:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel23.m3u8?",
-          "referer": "https://xlz.domainkqt.cc/"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_30906e07d562"
-    },
-    {
-      "status": "ENDED",
-      "Category": "Football",
       "event_name": "Belgium U17 Vs Saudi Arabia U17",
       "eventInfo": {
         "teamA": "Belgium U17",
@@ -9221,20 +9018,17 @@
         "teamAFlag": "https://img.sofascore.com/api/v1/team/22583/image",
         "teamBFlag": "https://img.sofascore.com/api/v1/team/468403/image",
         "eventName": "U17 World Championship",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/279/image/dark",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/279/image/dark",
         "startTime": "30/11/2026 07:30:00 PM"
       },
       "streams": [
         {
-          "channel_name": "LOW QUALITY (USE VPN)",
-          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel17.m3u8?",
-          "referer": "https://xlz.domainkqt.cc/"
+          "channel_name": "HD SERVER",
+          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel17.m3u8?"
         },
         {
-          "channel_name": "LOW QUALITY (USE VPN)",
-          "stream_url": "http://193.47.62.41/hls/ZJJJJAAAQQQQ.m3u8",
-          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
-          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
+          "channel_name": "SD STREAM",
+          "stream_url": "http://193.47.62.41/hls/ZJJJJAAAQQQQ.m3u8"
         },
         {
           "channel_name": "AUVIO SPORTS AQ",
@@ -9259,19 +9053,13 @@
         "teamAFlag": "https://img.sofascore.com/api/v1/team/174602/image",
         "teamBFlag": "https://img.sofascore.com/api/v1/team/230661/image",
         "eventName": "Indian Super League",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/1900/image/dark",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/1900/image/dark",
         "startTime": "30/11/2026 08:00:00 PM"
       },
       "streams": [
         {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "http://162.251.160.53:8089/985/index.m3u8"
-        },
-        {
-          "channel_name": "LOW QUALITY (USE VPN)",
-          "stream_url": "http://193.47.62.41/hls/GTTTT.m3u8",
-          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
-          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
+          "channel_name": "SD STREAM",
+          "stream_url": "http://193.47.62.41/hls/GTTTT.m3u8"
         },
         {
           "channel_name": "SONYLIV PPV - AQ",
@@ -9355,24 +9143,17 @@
         "teamAFlag": "https://img.sofascore.com/api/v1/team/22476/image",
         "teamBFlag": "https://img.sofascore.com/api/v1/team/48857/image",
         "eventName": "U17 World Championship",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/279/image/dark",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/279/image/dark",
         "startTime": "30/11/2026 08:30:00 PM"
       },
       "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel13.m3u8?",
-          "referer": "https://xlz.domainkqt.cc/"
-        },
         {
           "channel_name": "HD STREAM",
           "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel13.m3u8"
         },
         {
-          "channel_name": "LOW QUALITY (USE VPN)",
-          "stream_url": "http://193.47.62.41/hls/GTTTTQQ.m3u8",
-          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
-          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
+          "channel_name": "SD STREAM",
+          "stream_url": "http://193.47.62.41/hls/GTTTTQQ.m3u8"
         }
       ],
       "isHot": false,
@@ -9380,272 +9161,32 @@
     },
     {
       "status": "ENDED",
-      "Category": "Football",
-      "event_name": "Mexico U17 Vs Argentina U17",
-      "eventInfo": {
-        "teamA": "Mexico U17",
-        "teamB": "Argentina U17",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/22629/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/22576/image",
-        "eventName": "U17 World Championship",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/279/image/dark",
-        "startTime": "30/11/2026 09:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "FOX2 SPORTS FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/awxnrqkbo5/out/v1/716529a4091947b0877e6cb80dbd6ccb/cenc.mpd",
-          "drm_key": "09453ce820d65fbc675de3185f9e454c:98cff9600995fa381c76fdacf3c7edae"
-        },
-        {
-          "channel_name": "DSPORTS+ ARG+ FHD",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/ud6bnhthpj/out/v1/2639a2f4480f4269953de466d5f46463/cenc.mpd",
-          "drm_key": "83f81c4cc1443991543de4e22eea7586:ddfd7ca653d6f35543d8edb3c688e20f"
-        },
-        {
-          "channel_name": "D SPORTS + FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "drm_key": "f836853d8eac19446ed9535f5fc568b1:b3bc5ef00602b29abac7e482d3d9fbf3"
-        },
-        {
-          "channel_name": "FOX1 SPORTS FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/fsu3wl2rwb/out/v1/be61206c04e643349d53fb22301f3b50/cenc.mpd",
-          "drm_key": "5466ebd70704bdeb657f0abf3c5ca4ef:bdd79b72d8e48ed483aa623cc38a8a16"
-        },
-        {
-          "channel_name": "HD STREAMING",
-          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel11.m3u8?",
-          "referer": "https://xlz.domainkqt.cc/"
-        },
-        {
-          "channel_name": "LOW QUALITY (USE VPN)",
-          "stream_url": "http://193.47.62.41/hls/ZJJJJAAAQQ.m3u8",
-          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
-          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_d72dae48d866"
-    },
-    {
-      "status": "ENDED",
-      "Category": "Football",
-      "event_name": "Chile U17 Vs Morocco U17",
-      "eventInfo": {
-        "teamA": "Chile U17",
-        "teamB": "Morocco U17",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/48830/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/48862/image",
-        "eventName": "U17 World Championship",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/279/image/dark",
-        "startTime": "30/11/2026 09:30:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "DSPORTS 2 ARG+ FHD",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/rgilyeubta/out/v1/09a67027b18f4fd78aaa3794a2aacfe8/cenc.mpd",
-          "drm_key": "03f12d6a3dbfd3a6fa7dd7f6417e0c11:ea07b87acdf2e45be824cde4a1cf3504"
-        },
-        {
-          "channel_name": "D SPORTS + FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "drm_key": "f836853d8eac19446ed9535f5fc568b1:b3bc5ef00602b29abac7e482d3d9fbf3"
-        },
-        {
-          "channel_name": "LOW QUALITY (USE VPN)",
-          "stream_url": "http://193.47.62.41/hls/ZJJJJAAA.m3u8",
-          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
-          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_4178670a17ac"
-    },
-    {
-      "status": "ENDED",
-      "Category": "Football",
-      "event_name": "Spain U17 Vs Uzbekistan U17",
-      "eventInfo": {
-        "teamA": "Spain U17",
-        "teamB": "Uzbekistan U17",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/22479/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/22662/image",
-        "eventName": "U17 World Championship",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/279/image/dark",
-        "startTime": "30/11/2026 09:30:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "HD STREAMING 2",
-          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel6.m3u8?",
-          "referer": "https://xlz.domainkqt.cc/"
-        },
-        {
-          "channel_name": "LOW QUALITY (USE VPN)",
-          "stream_url": "http://193.47.62.41/hls/ZJJJJAAAQQQQ.m3u8",
-          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
-          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_022029cdb48c"
-    },
-    {
-      "status": "ENDED",
-      "Category": "Football",
-      "event_name": "Göztepe Vs Trabzonspor",
-      "eventInfo": {
-        "teamA": "Göztepe",
-        "teamB": "Trabzonspor",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3054/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3051/image",
-        "eventName": "Trendyol Süper Lig",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/52/image/dark",
-        "startTime": "30/11/2026 10:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "beIN SPORTS FHDz",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/n7hbpksb18/out/v1/be5403be4a674a7da8b3c81b1fe79692/cenc.mpd",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "drm_key": "4fce30c060b7b0464ab765e24fee5ecc:65d612238736eec3794c7e75a6fd362c"
-        },
-        {
-          "channel_name": "beIN ESPNAOL FHD",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd?",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "drm_key": "74cbe15488783fab07ff8c702fabafcd:bb607803a49c2d6104f845e7886c971c"
-        },
-        {
-          "channel_name": "HD TV",
-          "stream_url": "https://www.rtmpcdn.com/live/fc17c449-b6d2-4118-805c-3aca57e50c7f.m3u8"
-        },
-        {
-          "channel_name": "LOW QUALITY (USE VPN)",
-          "stream_url": "http://193.47.62.55/hls/IIIIA.m3u8",
-          "referer": "http://www.fawanews.sc/",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
-        },
-        {
-          "channel_name": "TV QUALITY",
-          "stream_url": "http://162.251.160.53:8089/13569/index.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_af3ccc0e013f"
-    },
-    {
-      "status": "ENDED",
-      "Category": "Other",
-      "event_name": "DARTS PDC Vs DARTS PDC",
-      "eventInfo": {
-        "teamA": "DARTS PDC",
-        "teamB": "DARTS PDC",
-        "teamAFlag": "https://img.sofascore.com/api/v1/unique-tournament/751/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/unique-tournament/751/image",
-        "eventName": "DARTS PDC",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/751/image",
-        "startTime": "30/11/2026 10:30:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "NOVA2 SPORTS FHD",
-          "stream_url": "https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd",
-          "drm_key": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
-        },
-        {
-          "channel_name": "SPORT 1 DE - FHD",
-          "stream_url": "https://ac-009.live.p7s1video.net/181aa0bf/t_009/sport1-de/cenc-default.mpd",
-          "drm_key": "98f2ab49605f0469a4b97de40277fca0:7ed06b6908edc372f2cb8ef2df2615d0"
-        },
-        {
-          "channel_name": "LOW QUALITY (USE VPN)",
-          "stream_url": "http://193.47.62.55/hls/TFFF.m3u8",
-          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
-          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_bc2beb8eb4e5"
-    },
-    {
-      "status": "ENDED",
       "Category": "Basketball",
-      "event_name": "Finland Vs Estonia",
+      "event_name": "Hungary Vs Slovenia",
       "eventInfo": {
-        "teamA": "Finland",
-        "teamB": "Estonia",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/25374/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/25373/image",
+        "teamA": "Hungary",
+        "teamB": "Slovenia",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/25376/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/6140/image",
         "eventName": "FIBA World Cup Qualification, Europe",
         "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/10437/image/dark",
-        "startTime": "30/11/2026 10:30:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/61514/load-playlist-multi?&.m3u8",
-          "referer": "https://gooz.aapmains.net"
-        },
-        {
-          "channel_name": "LOW QUALITY (USE VPN)",
-          "stream_url": "http://193.47.62.55/hls/IIIIAAA.m3u8",
-          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
-          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_fdb68a602618"
-    },
-    {
-      "status": "ENDED",
-      "Category": "Football",
-      "event_name": "Fakel Voronezh Vs FC Spartak Moscow",
-      "eventInfo": {
-        "teamA": "Fakel Voronezh",
-        "teamB": "FC Spartak Moscow",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2317/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2323/image",
-        "eventName": "Russian Premier League",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/203/image/dark",
-        "startTime": "30/11/2026 10:30:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "LOW QUALITY (USE VPN)",
-          "stream_url": "http://193.47.62.55/hls/IIIIAAAQ.m3u8",
-          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
-          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_26b7e3feacff"
-    },
-    {
-      "status": "ENDED",
-      "Category": "Football",
-      "event_name": "Algeria W Vs Nigeria W",
-      "eventInfo": {
-        "teamA": "Algeria W",
-        "teamB": "Nigeria W",
-        "teamAFlag": "http://api.sofascore.com/api/v1/unique-tournament/841/image/dark",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/190344/image",
-        "eventName": "Friendly Match",
-        "event_logo": "https://pbs.twimg.com/profile_images/683411718987476993/lZKQkOal_400x400.jpg",
         "startTime": "30/11/2026 11:00:00 PM"
       },
       "streams": [
         {
-          "channel_name": "Link 1",
-          "stream_url": "http://193.47.62.50/hls/E222AAAQ.m3u8",
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/61516/load-playlist-multi?&.m3u8",
+          "referer": "https://gooz.aapmains.net"
+        },
+        {
+          "channel_name": "LOW QUALITY (USE VPN)",
+          "stream_url": "http://193.47.62.50/hls/E222.m3u8",
           "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
           "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
         }
       ],
       "isHot": false,
-      "id": "evt_3a6e9451c74e"
+      "id": "evt_defb97690856"
     }
   ]
 }
