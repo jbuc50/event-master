@@ -1,11 +1,11 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "07:00:25 AM 30-11-2026",
+  "last_update_time": "07:10:16 AM 30-11-2026",
   "total_matches": 339,
-  "live_match": 34,
-  "upcoming_match": 250,
-  "ended_match": 55,
+  "live_match": 33,
+  "upcoming_match": 249,
+  "ended_match": 57,
   "matches": [
     {
       "status": "LIVE",
@@ -434,96 +434,6 @@
       ],
       "isHot": false,
       "id": "evt_30293d2ce2a4"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Basketball",
-      "event_name": "Memphis Grizzlies Vs Los Angeles Lakers",
-      "eventInfo": {
-        "teamA": "Memphis Grizzlies",
-        "teamB": "Los Angeles Lakers",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3415/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3427/image",
-        "eventName": "NBA",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "30/11/2026 03:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
-          "referer": "https://gooz.aapmains.net"
-        },
-        {
-          "channel_name": "HD QUALITY",
-          "stream_url": "https://www.rtmpcdn.com/live/89bfc288-c0cc-455a-b431-4d7a456567e6.m3u8",
-          "referer": "http://www.fawanews.sc/",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
-        },
-        {
-          "channel_name": "HD SERVER",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/61475/load-playlist"
-        },
-        {
-          "channel_name": "LOW QUALITY (USE VPN)",
-          "stream_url": "http://193.47.62.41/hls/zooo.m3u8",
-          "referer": "http://www.fawanews.sc/",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
-        },
-        {
-          "channel_name": "LiveZoneTV Live",
-          "stream_url": "https:\\/\\/chatgpt.hereisman.net\\/playlist\\/61475\\/load-playlist"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_1c107d137463"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Basketball",
-      "event_name": "San Antonio Spurs Vs Boston Celtics",
-      "eventInfo": {
-        "teamA": "San Antonio Spurs",
-        "teamB": "Boston Celtics",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3429/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3422/image",
-        "eventName": "NBA",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "30/11/2026 03:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
-          "referer": "https://gooz.aapmains.net"
-        },
-        {
-          "channel_name": "SERVER+ HD",
-          "stream_url": "https://www.rtmpcdn.com/live/479caf4c-8b0b-482e-83cb-c1f4ed9900c9.m3u8",
-          "referer": "http://www.fawanews.sc/",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
-        },
-        {
-          "channel_name": "HD SERVER",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/61476/load-playlist"
-        },
-        {
-          "channel_name": "HD SERVER",
-          "stream_url": "https://pl.playlist6.space/playlist/61476/simplefuturetower92/caxi"
-        },
-        {
-          "channel_name": "LOW QUALITY (USE VPN)",
-          "stream_url": "http://193.47.62.41/hls/zoooA.m3u8",
-          "referer": "http://www.fawanews.sc/",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
-        },
-        {
-          "channel_name": "LiveZoneTV Live",
-          "stream_url": "https:\\/\\/chatgpt.hereisman.net\\/playlist\\/61476\\/load-playlist"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_f81c1114e744"
     },
     {
       "status": "LIVE",
@@ -980,6 +890,29 @@
     },
     {
       "status": "LIVE",
+      "Category": "Basketball",
+      "event_name": "Ohio State Buckeyes Vs Lipscomb Bisons",
+      "eventInfo": {
+        "teamA": "Ohio State Buckeyes",
+        "teamB": "Lipscomb Bisons",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/34650/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/101903/image",
+        "eventName": "NCAA Men's Division I",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/33651/image/dark",
+        "startTime": "30/11/2026 04:30:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/61486/load-playlist-multi?&.m3u8",
+          "referer": "https://gooz.aapmains.net"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_38bd17c7ec53"
+    },
+    {
+      "status": "LIVE",
       "Category": "Football",
       "event_name": "Atlético Mineiro Vs Vasco da Gama",
       "eventInfo": {
@@ -1010,29 +943,6 @@
       ],
       "isHot": false,
       "id": "evt_71cdbcc048e3"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Basketball",
-      "event_name": "Ohio State Buckeyes Vs Lipscomb Bisons",
-      "eventInfo": {
-        "teamA": "Ohio State Buckeyes",
-        "teamB": "Lipscomb Bisons",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/34650/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/101903/image",
-        "eventName": "NCAA Men's Division I",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/33651/image/dark",
-        "startTime": "30/11/2026 04:30:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/61486/load-playlist-multi?&.m3u8",
-          "referer": "https://gooz.aapmains.net"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_38bd17c7ec53"
     },
     {
       "status": "LIVE",
@@ -1544,6 +1454,33 @@
     },
     {
       "status": "LIVE",
+      "Category": "Basketball",
+      "event_name": "Sacramento Kings Vs Minnesota Timberwolves",
+      "eventInfo": {
+        "teamA": "Sacramento Kings",
+        "teamB": "Minnesota Timberwolves",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3413/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3426/image",
+        "eventName": "NBA",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "30/11/2026 08:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
+          "referer": "https://gooz.aapmains.net"
+        },
+        {
+          "channel_name": "LiveZoneTV Live",
+          "stream_url": "Ok"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_5a3cc36059e8"
+    },
+    {
+      "status": "LIVE",
       "Category": "Football",
       "event_name": "Boca Jrs. Vs Gimnasia Y Esgrima La Plata",
       "eventInfo": {
@@ -1625,33 +1562,6 @@
       ],
       "id": "evt_7914b608070e",
       "isHot": false
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Basketball",
-      "event_name": "Sacramento Kings Vs Minnesota Timberwolves",
-      "eventInfo": {
-        "teamA": "Sacramento Kings",
-        "teamB": "Minnesota Timberwolves",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3413/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3426/image",
-        "eventName": "NBA",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "30/11/2026 08:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
-          "referer": "https://gooz.aapmains.net"
-        },
-        {
-          "channel_name": "LiveZoneTV Live",
-          "stream_url": "Ok"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_5a3cc36059e8"
     },
     {
       "status": "UPCOMING",
@@ -8988,6 +8898,96 @@
       ],
       "isHot": false,
       "id": "evt_ca2ef93ebf6a"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Basketball",
+      "event_name": "Memphis Grizzlies Vs Los Angeles Lakers",
+      "eventInfo": {
+        "teamA": "Memphis Grizzlies",
+        "teamB": "Los Angeles Lakers",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3415/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3427/image",
+        "eventName": "NBA",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "30/11/2026 03:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
+          "referer": "https://gooz.aapmains.net"
+        },
+        {
+          "channel_name": "HD QUALITY",
+          "stream_url": "https://www.rtmpcdn.com/live/89bfc288-c0cc-455a-b431-4d7a456567e6.m3u8",
+          "referer": "http://www.fawanews.sc/",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+        },
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/61475/load-playlist"
+        },
+        {
+          "channel_name": "LOW QUALITY (USE VPN)",
+          "stream_url": "http://193.47.62.41/hls/zooo.m3u8",
+          "referer": "http://www.fawanews.sc/",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+        },
+        {
+          "channel_name": "LiveZoneTV Live",
+          "stream_url": "https:\\/\\/chatgpt.hereisman.net\\/playlist\\/61475\\/load-playlist"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_1c107d137463"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Basketball",
+      "event_name": "San Antonio Spurs Vs Boston Celtics",
+      "eventInfo": {
+        "teamA": "San Antonio Spurs",
+        "teamB": "Boston Celtics",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3429/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3422/image",
+        "eventName": "NBA",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "30/11/2026 03:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
+          "referer": "https://gooz.aapmains.net"
+        },
+        {
+          "channel_name": "SERVER+ HD",
+          "stream_url": "https://www.rtmpcdn.com/live/479caf4c-8b0b-482e-83cb-c1f4ed9900c9.m3u8",
+          "referer": "http://www.fawanews.sc/",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+        },
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/61476/load-playlist"
+        },
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://pl.playlist6.space/playlist/61476/simplefuturetower92/caxi"
+        },
+        {
+          "channel_name": "LOW QUALITY (USE VPN)",
+          "stream_url": "http://193.47.62.41/hls/zoooA.m3u8",
+          "referer": "http://www.fawanews.sc/",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+        },
+        {
+          "channel_name": "LiveZoneTV Live",
+          "stream_url": "https:\\/\\/chatgpt.hereisman.net\\/playlist\\/61476\\/load-playlist"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_f81c1114e744"
     },
     {
       "status": "ENDED",
