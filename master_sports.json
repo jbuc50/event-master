@@ -1,11 +1,11 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "05:00:28 AM 02-12-2026",
+  "last_update_time": "05:10:19 AM 02-12-2026",
   "total_matches": 352,
-  "live_match": 29,
-  "upcoming_match": 254,
-  "ended_match": 69,
+  "live_match": 36,
+  "upcoming_match": 245,
+  "ended_match": 71,
   "matches": [
     {
       "status": "LIVE",
@@ -288,58 +288,6 @@
       ],
       "isHot": false,
       "id": "evt_2c79185d4d8b"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Football",
-      "event_name": "SD Ponferradina Vs FC Andorra",
-      "eventInfo": {
-        "teamA": "SD Ponferradina",
-        "teamB": "FC Andorra",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/6195/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/324871/image",
-        "eventName": "Copa del Rey",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
-        "startTime": "02/12/2026 01:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://file.genoads.com/ch1.m3u8"
-        },
-        {
-          "channel_name": "LiveZoneTV LIVE",
-          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel9.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_4a983175626c"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Football",
-      "event_name": "Albacete Balompié Vs UD Las Palmas",
-      "eventInfo": {
-        "teamA": "Albacete Balompié",
-        "teamB": "UD Las Palmas",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2848/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/6577/image",
-        "eventName": "Copa del Rey",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
-        "startTime": "02/12/2026 01:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://file.genoads.com/ch1.m3u8"
-        },
-        {
-          "channel_name": "LiveZoneTV Live",
-          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel8.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_d7ce77f7f362"
     },
     {
       "status": "LIVE",
@@ -1023,7 +971,7 @@
       "id": "evt_62a69e32c3a3"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Football",
       "event_name": "Boca Juniors Vs Platense",
       "eventInfo": {
@@ -1040,7 +988,7 @@
       "id": "evt_83426ab23445"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Boxing",
       "event_name": "WWE NXT Vs WWE NXT",
       "eventInfo": {
@@ -1082,7 +1030,7 @@
       "id": "evt_41c37aa9edfb"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Hockey",
       "event_name": "Washington Capitals Vs Vancouver Canucks",
       "eventInfo": {
@@ -1109,7 +1057,7 @@
       "id": "evt_ffe0ae3586c0"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Hockey",
       "event_name": "Detroit Red Wings Vs Calgary Flames",
       "eventInfo": {
@@ -1136,7 +1084,7 @@
       "id": "evt_fdc826eaf90c"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Hockey",
       "event_name": "New York Islanders Vs Florida Panthers",
       "eventInfo": {
@@ -1173,7 +1121,7 @@
       "id": "evt_e60759cf30fd"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Basketball",
       "event_name": "Cleveland Cavaliers Vs Indiana Pacers",
       "eventInfo": {
@@ -1200,7 +1148,7 @@
       "id": "evt_4739c2aacc1f"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Basketball",
       "event_name": "Philadelphia 76ers Vs Memphis Grizzlies",
       "eventInfo": {
@@ -1227,7 +1175,7 @@
       "id": "evt_bb721bef5f8d"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Basketball",
       "event_name": "Tennessee Volunteers Vs Florida State Seminoles",
       "eventInfo": {
@@ -1250,7 +1198,7 @@
       "id": "evt_7a4e13c8c501"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Basketball",
       "event_name": "Missouri Tigers Vs Pittsburgh Panthers",
       "eventInfo": {
@@ -9149,6 +9097,58 @@
       ],
       "isHot": false,
       "id": "evt_71cf3157a5c2"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Football",
+      "event_name": "SD Ponferradina Vs FC Andorra",
+      "eventInfo": {
+        "teamA": "SD Ponferradina",
+        "teamB": "FC Andorra",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/6195/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/324871/image",
+        "eventName": "Copa del Rey",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
+        "startTime": "02/12/2026 01:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://file.genoads.com/ch1.m3u8"
+        },
+        {
+          "channel_name": "LiveZoneTV LIVE",
+          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel9.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_4a983175626c"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Football",
+      "event_name": "Albacete Balompié Vs UD Las Palmas",
+      "eventInfo": {
+        "teamA": "Albacete Balompié",
+        "teamB": "UD Las Palmas",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2848/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/6577/image",
+        "eventName": "Copa del Rey",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
+        "startTime": "02/12/2026 01:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://file.genoads.com/ch1.m3u8"
+        },
+        {
+          "channel_name": "LiveZoneTV Live",
+          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel8.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_d7ce77f7f362"
     }
   ]
 }
