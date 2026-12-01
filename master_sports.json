@@ -1,10 +1,10 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "06:00:28 AM 01-12-2026",
+  "last_update_time": "06:10:22 AM 01-12-2026",
   "total_matches": 345,
-  "live_match": 15,
-  "upcoming_match": 270,
+  "live_match": 17,
+  "upcoming_match": 268,
   "ended_match": 60,
   "matches": [
     {
@@ -586,8 +586,12 @@
           "referer": "https://gooz.aapmains.net"
         },
         {
+          "channel_name": "SD STREAM",
+          "stream_url": "http://193.47.62.59/hls/JJIIIA.m3u8"
+        },
+        {
           "channel_name": "LiveZoneTV Live",
-          "stream_url": "Ok"
+          "stream_url": "https:\\/\\/chatgpt.hereisman.net\\/playlist\\/61540\\/load-playlist"
         },
         {
           "channel_name": "LiveZoneTV Live",
@@ -617,8 +621,12 @@
           "referer": "https://gooz.aapmains.net"
         },
         {
+          "channel_name": "SD STREAM",
+          "stream_url": "http://193.47.62.44/hls/JJIII.m3u8"
+        },
+        {
           "channel_name": "LiveZoneTV Live",
-          "stream_url": "Ok"
+          "stream_url": "https:\\/\\/chatgpt.hereisman.net\\/playlist\\/61538\\/load-playlist"
         }
       ],
       "isHot": false,
@@ -651,6 +659,10 @@
         },
         {
           "channel_name": "LiveZoneTV Live",
+          "stream_url": "https:\\/\\/chatgpt.hereisman.net\\/playlist\\/61541\\/load-playlist"
+        },
+        {
+          "channel_name": "LiveZoneTV Live",
           "stream_url": "Ok"
         }
       ],
@@ -678,7 +690,7 @@
         },
         {
           "channel_name": "LiveZoneTV Live",
-          "stream_url": "Ok"
+          "stream_url": "https:\\/\\/chatgpt.hereisman.net\\/playlist\\/61539\\/load-playlist"
         }
       ],
       "isHot": false,
@@ -849,7 +861,7 @@
       "id": "evt_359abb8e5f8e"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Basketball",
       "event_name": "Dallas Mavericks Vs Boston Celtics",
       "eventInfo": {
@@ -876,7 +888,7 @@
       "id": "evt_aae0bec5e134"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Basketball",
       "event_name": "Milwaukee Bucks Vs San Antonio Spurs",
       "eventInfo": {
