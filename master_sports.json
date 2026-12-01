@@ -1,11 +1,11 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "08:30:22 AM 01-12-2026",
+  "last_update_time": "08:40:17 AM 01-12-2026",
   "total_matches": 345,
-  "live_match": 20,
+  "live_match": 18,
   "upcoming_match": 264,
-  "ended_match": 61,
+  "ended_match": 63,
   "matches": [
     {
       "status": "LIVE",
@@ -441,59 +441,6 @@
     },
     {
       "status": "LIVE",
-      "Category": "Basketball",
-      "event_name": "Brazil Vs Mexico",
-      "eventInfo": {
-        "teamA": "Brazil",
-        "teamB": "Mexico",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/6126/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/36224/image",
-        "eventName": "FIBA World Cup Qualification, Americas",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/10461/image/dark",
-        "startTime": "01/12/2026 05:10:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "SPORTV BR+ FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w8kwdfmlgs/out/v1/3aa321e477504937a439b602e078eb18/cenc.mpd",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "drm_key": "51c0ef23b17297e5c01cd7f36dd0a6ce:8823f713ba6fdb9bbe0a2ad82d309a4b"
-        },
-        {
-          "channel_name": "LOW QUALITY (USE VPN)",
-          "stream_url": "http://193.47.62.41/hls/jjjjAAAA.m3u8",
-          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
-          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_e5a377836db8"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Basketball",
-      "event_name": "Connecticut Huskies Vs Rider Broncs",
-      "eventInfo": {
-        "teamA": "Connecticut Huskies",
-        "teamB": "Rider Broncs",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/34598/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/86830/image",
-        "eventName": "NCAA Men's Division I",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/33651/image/dark",
-        "startTime": "01/12/2026 05:30:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "FOX1 SPORTS FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/fsu3wl2rwb/out/v1/be61206c04e643349d53fb22301f3b50/cenc.mpd",
-          "drm_key": "5466ebd70704bdeb657f0abf3c5ca4ef:bdd79b72d8e48ed483aa623cc38a8a16"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_73a6d9d8223d"
-    },
-    {
-      "status": "LIVE",
       "Category": "Boxing",
       "event_name": "Monday Night RAW Vs Monday Night RAW",
       "eventInfo": {
@@ -558,12 +505,14 @@
       "streams": [
         {
           "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/61544/load-playlist?&.m3u8",
           "referer": "https://gooz.aapmains.net"
         },
         {
-          "channel_name": "SD STREAM",
-          "stream_url": "http://193.47.62.59/hls/JJIIIA.m3u8"
+          "channel_name": "LOW QUALITY (USE VPN)",
+          "stream_url": "http://193.47.62.59/hls/JJIIIA.m3u8",
+          "referer": "http://www.fawanews.sc/",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
         },
         {
           "channel_name": "LiveZoneTV Live",
@@ -593,12 +542,20 @@
       "streams": [
         {
           "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/61538/load-playlist?&.m3u8",
           "referer": "https://gooz.aapmains.net"
         },
         {
-          "channel_name": "SD STREAM",
-          "stream_url": "http://193.47.62.44/hls/JJIII.m3u8"
+          "channel_name": "SERVER+ HD",
+          "stream_url": "https://www.rtmpcdn.com/live/5c379cc6-6165-4373-be82-6a90265bc436.m3u8",
+          "referer": "http://www.fawanews.sc/",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+        },
+        {
+          "channel_name": "LOW QUALITY (USE VPN)",
+          "stream_url": "http://193.47.62.44/hls/JJIII.m3u8",
+          "referer": "http://www.fawanews.sc/",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
         },
         {
           "channel_name": "LiveZoneTV Live",
@@ -739,8 +696,14 @@
         },
         {
           "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/61550/load-playlist?&.m3u8",
           "referer": "https://gooz.aapmains.net"
+        },
+        {
+          "channel_name": "LOW QUALITY (USE VPN)",
+          "stream_url": "http://193.47.62.55/hls/JJIIIAAA.m3u8",
+          "referer": "http://www.fawanews.sc/",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
         },
         {
           "channel_name": "LiveZoneTV Live",
@@ -766,8 +729,14 @@
       "streams": [
         {
           "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/61552/load-playlist?&.m3u8",
           "referer": "https://gooz.aapmains.net"
+        },
+        {
+          "channel_name": "LOW QUALITY (USE VPN)",
+          "stream_url": "http://193.47.62.50/hls/JJIIIAA.m3u8",
+          "referer": "http://www.fawanews.sc/",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
         },
         {
           "channel_name": "LiveZoneTV Live",
@@ -852,8 +821,15 @@
       "streams": [
         {
           "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
-          "referer": "https://gooz.aapmains.net"
+          "stream_url": "https://chatgpt.hereisman.net/playlist/61558/load-playlist?&.m3u8",
+          "referer": "https://gooz.aapmains.net/new-stream-embed/61558?ad=111",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+        },
+        {
+          "channel_name": "LOW QUALITY (USE VPN)",
+          "stream_url": "http://193.47.62.44/hls/JJIIIAAAQ.m3u8",
+          "referer": "http://www.fawanews.sc/",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
         },
         {
           "channel_name": "LiveZoneTV Live",
@@ -879,8 +855,15 @@
       "streams": [
         {
           "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
-          "referer": "https://gooz.aapmains.net"
+          "stream_url": "https://chatgpt.hereisman.net/playlist/61555/load-playlist?&.m3u8",
+          "referer": "https://gooz.aapmains.net/new-stream-embed/61555?ad=111",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+        },
+        {
+          "channel_name": "LOW QUALITY (USE VPN)",
+          "stream_url": "http://193.47.62.59/hls/JJIIIAAAQQ.m3u8",
+          "referer": "http://www.fawanews.sc/",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
         },
         {
           "channel_name": "LiveZoneTV Live",
@@ -904,6 +887,11 @@
         "startTime": "01/12/2026 07:10:00 AM"
       },
       "streams": [
+        {
+          "channel_name": "HD QUALITY",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/61525/load-playlist-multi?&.m3u8",
+          "referer": "https://gooz.aapmains.net"
+        },
         {
           "channel_name": "SERVER TV+ HD",
           "stream_url": "http://193.47.62.41/hls/jjjjAAAA.m3u8",
@@ -948,38 +936,38 @@
         },
         {
           "channel_name": "NFL SERVER+ HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/61512/load-playlist-multi?&.m3u8",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/61532/load-playlist-multi?&.m3u8",
           "referer": "https://gooz.aapmains.net"
         },
         {
           "channel_name": "NFL SERVER+ HD 2",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/61505/load-playlist-multi?&.m3u8",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/61531/load-playlist-multi?&.m3u8",
           "referer": "https://gooz.aapmains.net"
         },
         {
           "channel_name": "NFL SERVER+ HD 3",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/61506/load-playlist-multi?&.m3u8",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/61530/load-playlist-multi?&.m3u8",
           "referer": "https://gooz.aapmains.net"
         },
         {
           "channel_name": "NFL SERVER+ HD 4",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/61507/load-playlist-multi?&.m3u8",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/61529/load-playlist-multi?&.m3u8",
           "referer": "https://gooz.aapmains.net"
         },
         {
           "channel_name": "NFL SERVER+ HD 5",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/61508/load-playlist-multi?&.m3u8",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/61528/load-playlist-multi?&.m3u8",
           "referer": "https://gooz.aapmains.net"
         },
         {
           "channel_name": "LOW QUALITY (USE VPN)",
-          "stream_url": "http://193.47.62.59/hls/JJ888.m3u8",
+          "stream_url": "http://193.47.62.55/hls/3FFFX.m3u8",
           "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
           "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
         },
         {
           "channel_name": "QUALITY (USE VPN)",
-          "stream_url": "http://193.47.62.50/hls/JJ888Q.m3u8",
+          "stream_url": "http://193.47.62.59/hls/3FFF.m3u8",
           "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
           "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
         },
@@ -8799,6 +8787,59 @@
       ],
       "isHot": false,
       "id": "evt_17b1daf71047"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Basketball",
+      "event_name": "Brazil Vs Mexico",
+      "eventInfo": {
+        "teamA": "Brazil",
+        "teamB": "Mexico",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/6126/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/36224/image",
+        "eventName": "FIBA World Cup Qualification, Americas",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/10461/image/dark",
+        "startTime": "01/12/2026 05:10:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SPORTV BR+ FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w8kwdfmlgs/out/v1/3aa321e477504937a439b602e078eb18/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "drm_key": "51c0ef23b17297e5c01cd7f36dd0a6ce:8823f713ba6fdb9bbe0a2ad82d309a4b"
+        },
+        {
+          "channel_name": "LOW QUALITY (USE VPN)",
+          "stream_url": "http://193.47.62.41/hls/jjjjAAAA.m3u8",
+          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
+          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_e5a377836db8"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Basketball",
+      "event_name": "Connecticut Huskies Vs Rider Broncs",
+      "eventInfo": {
+        "teamA": "Connecticut Huskies",
+        "teamB": "Rider Broncs",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/34598/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/86830/image",
+        "eventName": "NCAA Men's Division I",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/33651/image/dark",
+        "startTime": "01/12/2026 05:30:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "FOX1 SPORTS FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/fsu3wl2rwb/out/v1/be61206c04e643349d53fb22301f3b50/cenc.mpd",
+          "drm_key": "5466ebd70704bdeb657f0abf3c5ca4ef:bdd79b72d8e48ed483aa623cc38a8a16"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_73a6d9d8223d"
     }
   ]
 }
