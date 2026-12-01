@@ -1,11 +1,11 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "09:30:27 PM 01-12-2026",
-  "total_matches": 343,
+  "last_update_time": "09:40:18 PM 01-12-2026",
+  "total_matches": 345,
   "live_match": 20,
-  "upcoming_match": 276,
-  "ended_match": 47,
+  "upcoming_match": 283,
+  "ended_match": 42,
   "matches": [
     {
       "status": "LIVE",
@@ -282,47 +282,6 @@
     {
       "status": "LIVE",
       "Category": "Football",
-      "event_name": "Beijing Guoan Vs Ratchaburi",
-      "eventInfo": {
-        "teamA": "Beijing Guoan",
-        "teamB": "Ratchaburi",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3376/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/85743/image",
-        "eventName": "AFC Champions League Elite",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/463/image/dark",
-        "startTime": "01/12/2026 06:15:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "SERVER+ HD",
-          "stream_url": "https://www.rtmpcdn.com/live/067bedc3-5789-4557-af74-fdc191870f66.m3u8"
-        },
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel2.m3u8?",
-          "referer": "https://xlz.domainkqt.cc/"
-        },
-        {
-          "channel_name": "LOW QUALITY (USE VPN)",
-          "stream_url": "http://193.47.62.55/hls/G555AA.m3u8",
-          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
-          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
-        },
-        {
-          "channel_name": "TAPMAD - AQ",
-          "stream_url": "https://multiregion-asia-cdn.tapmad.com/v1/01a1548c4faf15fc600b1e3e968408/01a1548c7fde1ea557841e1612cf76/main.m3u8"
-        },
-        {
-          "channel_name": "FANCODE [IND]",
-          "stream_url": "https://in-mc-vod.fancode.com/mumbai/4248772_english_hls_cb206aebcb49308_1ta-di_h264/index.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_080539e882e8"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Football",
       "event_name": "Buriram United Vs Kyoto Sanga FC",
       "eventInfo": {
         "teamA": "Buriram United",
@@ -330,24 +289,17 @@
         "teamAFlag": "https://img.sofascore.com/api/v1/team/34218/image",
         "teamBFlag": "https://img.sofascore.com/api/v1/team/3149/image",
         "eventName": "AFC Champions League Elite",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/463/image/dark",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/463/image/dark",
         "startTime": "01/12/2026 06:15:00 PM"
       },
       "streams": [
         {
-          "channel_name": "SERVER+ HD",
-          "stream_url": "https://www.rtmpcdn.com/live/98f42424-bf15-4ac0-8055-1d51100c0196.m3u8"
+          "channel_name": "HD SERVER",
+          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel11.m3u8?"
         },
         {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel11.m3u8?",
-          "referer": "https://xlz.domainkqt.cc/"
-        },
-        {
-          "channel_name": "LOW QUALITY (USE VPN)",
-          "stream_url": "http://193.47.62.55/hls/G555AAA.m3u8",
-          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
-          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
+          "channel_name": "SD STREAM",
+          "stream_url": "http://193.47.62.55/hls/G555AAA.m3u8"
         },
         {
           "channel_name": "TAPMAD - AQ",
@@ -371,28 +323,21 @@
         "teamAFlag": "https://img.sofascore.com/api/v1/team/3327/image",
         "teamBFlag": "https://img.sofascore.com/api/v1/team/7645/image",
         "eventName": "AFC Champions League Elite",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/463/image/dark",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/463/image/dark",
         "startTime": "01/12/2026 06:15:00 PM"
       },
       "streams": [
         {
-          "channel_name": "SERVER+ HD",
-          "stream_url": "https://www.rtmpcdn.com/live/0c0c0650-6124-4edd-bf4f-c00033183206.m3u8"
-        },
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel6.m3u8?",
-          "referer": "https://xlz.domainkqt.cc/"
-        },
-        {
-          "channel_name": "LOW QUALITY (USE VPN)",
-          "stream_url": "http://193.47.62.55/hls/G555AAAA.m3u8",
-          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
-          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
+          "channel_name": "HD SERVER",
+          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel6.m3u8?"
         },
         {
           "channel_name": "TAPMAD - AQ",
           "stream_url": "https://multiregion-asia-cdn.tapmad.com/v1/01a154a641d51567ee931e109fa59f/01a154a676281ea557841e1612cf77/main.m3u8"
+        },
+        {
+          "channel_name": "LOW SERVER",
+          "stream_url": "http://193.47.62.55/hls/G555AAAA.m3u8"
         },
         {
           "channel_name": "FANCODE [IND]",
@@ -405,31 +350,36 @@
     {
       "status": "LIVE",
       "Category": "Football",
-      "event_name": "Mali U17 Vs Dominican Republic U17",
+      "event_name": "Beijing Guoan Vs Ratchaburi",
       "eventInfo": {
-        "teamA": "Mali U17",
-        "teamB": "Dominican Republic U17",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/203876/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/316489/image",
-        "eventName": "U17 World Championship",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/279/image/dark",
-        "startTime": "01/12/2026 06:30:00 PM"
+        "teamA": "Beijing Guoan",
+        "teamB": "Ratchaburi",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3376/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/85743/image",
+        "eventName": "AFC Champions League Elite",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/463/image/dark",
+        "startTime": "01/12/2026 06:15:00 PM"
       },
       "streams": [
         {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel22.m3u8?",
-          "referer": "https://xlz.domainkqt.cc/"
+          "channel_name": "HD SERVER",
+          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel2.m3u8?"
         },
         {
-          "channel_name": "LOW QUALITY (USE VPN)",
-          "stream_url": "http://193.47.62.55/hls/G555AAAAQQ.m3u8",
-          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
-          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
+          "channel_name": "SD STREAM",
+          "stream_url": "http://193.47.62.55/hls/G555AA.m3u8"
+        },
+        {
+          "channel_name": "TAPMAD - AQ",
+          "stream_url": "https://multiregion-asia-cdn.tapmad.com/v1/01a1548c4faf15fc600b1e3e968408/01a1548c7fde1ea557841e1612cf76/main.m3u8"
+        },
+        {
+          "channel_name": "FANCODE [IND]",
+          "stream_url": "https://in-mc-vod.fancode.com/mumbai/4248772_english_hls_cb206aebcb49308_1ta-di_h264/index.m3u8"
         }
       ],
       "isHot": false,
-      "id": "evt_627ae8af4c5c"
+      "id": "evt_080539e882e8"
     },
     {
       "status": "LIVE",
@@ -441,24 +391,47 @@
         "teamAFlag": "https://img.sofascore.com/api/v1/team/22578/image",
         "teamBFlag": "https://img.sofascore.com/api/v1/team/323076/image",
         "eventName": "U17 World Championship",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/279/image/dark",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/279/image/dark",
         "startTime": "01/12/2026 06:30:00 PM"
       },
       "streams": [
         {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel13.m3u8?",
-          "referer": "https://xlz.domainkqt.cc/"
+          "channel_name": "HD SERVER",
+          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel13.m3u8?"
         },
         {
-          "channel_name": "LOW QUALITY (USE VPN)",
-          "stream_url": "http://193.47.62.55/hls/G555AAAAQ.m3u8",
-          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
-          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
+          "channel_name": "LOW SERVER",
+          "stream_url": "http://193.47.62.55/hls/G555AAAAQ.m3u8"
         }
       ],
       "isHot": false,
       "id": "evt_d7966be23b08"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "Mali U17 Vs Dominican Republic U17",
+      "eventInfo": {
+        "teamA": "Mali U17",
+        "teamB": "Dominican Republic U17",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/203876/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/316489/image",
+        "eventName": "U17 World Championship",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/279/image/dark",
+        "startTime": "01/12/2026 06:30:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel22.m3u8?"
+        },
+        {
+          "channel_name": "LOW SERVER",
+          "stream_url": "http://193.47.62.55/hls/G555AAAAQQ.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_627ae8af4c5c"
     },
     {
       "status": "LIVE",
@@ -536,20 +509,17 @@
         "teamAFlag": "https://img.sofascore.com/api/v1/team/22652/image",
         "teamBFlag": "https://img.sofascore.com/api/v1/team/22618/image",
         "eventName": "U17 World Championship",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/279/image/dark",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/279/image/dark",
         "startTime": "01/12/2026 07:00:00 PM"
       },
       "streams": [
         {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel19.m3u8?",
-          "referer": "https://xlz.domainkqt.cc/"
+          "channel_name": "HD SERVER",
+          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel19.m3u8?"
         },
         {
-          "channel_name": "LOW QUALITY (USE VPN)",
-          "stream_url": "http://193.47.62.55/hls/G555AAAAQQQ.m3u8",
-          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
-          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
+          "channel_name": "LOW SERVER",
+          "stream_url": "http://193.47.62.55/hls/G555AAAAQQQ.m3u8"
         }
       ],
       "isHot": false,
@@ -605,28 +575,6 @@
       ],
       "isHot": false,
       "id": "evt_5a299ac3a06a"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Football",
-      "event_name": "Al-Taawoun Vs Al Wehda",
-      "eventInfo": {
-        "teamA": "Al-Taawoun",
-        "teamB": "Al Wehda",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/56021/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/32994/image",
-        "eventName": "King's Cup",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/2058/image/dark",
-        "startTime": "01/12/2026 07:20:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "LiveZoneTV Live",
-          "stream_url": "Ok"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_da348e72b98d"
     },
     {
       "status": "LIVE",
@@ -882,6 +830,10 @@
           "referer": "https://xlz.domainkqt.cc/"
         },
         {
+          "channel_name": "LOW SERVER",
+          "stream_url": "http://193.47.62.55/hls/G555AAAAQ.m3u8"
+        },
+        {
           "channel_name": "Server - 1",
           "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel4.flv",
           "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel4/off-tvc?is_off_add=false",
@@ -915,6 +867,28 @@
     {
       "status": "LIVE",
       "Category": "Football",
+      "event_name": "Isparta 32 Spor Vs Alanyaspor",
+      "eventInfo": {
+        "teamA": "Isparta 32 Spor",
+        "teamB": "Alanyaspor",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/327662/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/6362/image",
+        "eventName": "Türkiye Kupası",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/96/image/dark",
+        "startTime": "01/12/2026 09:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://file.genoads.com/ch1.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_8c7fcb05587d"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
       "event_name": "Venezuela U17 Vs Algeria U17",
       "eventInfo": {
         "teamA": "Venezuela U17",
@@ -931,6 +905,10 @@
           "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel11.m3u8?",
           "referer": "https://xlz.domainkqt.cc/",
           "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "LOW SERVER",
+          "stream_url": "http://193.47.62.55/hls/G555AAAAQQQ.m3u8"
         },
         {
           "channel_name": "Server - 1",
@@ -982,6 +960,10 @@
           "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/awxnrqkbo5/out/v1/716529a4091947b0877e6cb80dbd6ccb/cenc.mpd",
           "drm_key": "09453ce820d65fbc675de3185f9e454c:98cff9600995fa381c76fdacf3c7edae",
           "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "LOW SERVER",
+          "stream_url": "http://193.47.62.55/hls/G555AAAAQQQQ.m3u8"
         },
         {
           "channel_name": "Server - 1",
@@ -1124,10 +1106,6 @@
           "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd",
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
           "drm_key": "368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901"
-        },
-        {
-          "channel_name": "LiveZoneTV Live",
-          "stream_url": "Ok"
         }
       ],
       "isHot": false,
@@ -1166,6 +1144,28 @@
       "streams": [],
       "isHot": false,
       "id": "evt_cb060b4a71e0"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Karabük İdman Yurdu FK Vs Konyaspor",
+      "eventInfo": {
+        "teamA": "Karabük İdman Yurdu FK",
+        "teamB": "Konyaspor",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/448817/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3085/image",
+        "eventName": "Türkiye Kupası",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/96/image/dark",
+        "startTime": "01/12/2026 11:30:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://file.genoads.com/ch1.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_c84d7ae1f989"
     },
     {
       "status": "UPCOMING",
@@ -1251,6 +1251,28 @@
       ],
       "isHot": false,
       "id": "evt_71cf3157a5c2"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "CR Belouizdad Vs AS Douanes",
+      "eventInfo": {
+        "teamA": "CR Belouizdad",
+        "teamB": "AS Douanes",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/42207/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/339159/image",
+        "eventName": "CAF Confederations Cup",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/1115/image/dark",
+        "startTime": "02/12/2026 01:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://file.genoads.com/ch1.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_95aa41ee3fb2"
     },
     {
       "status": "UPCOMING",
@@ -2824,23 +2846,6 @@
     {
       "status": "UPCOMING",
       "Category": "Football",
-      "event_name": "Thể Công - Viettel Vs Persib Bandung",
-      "eventInfo": {
-        "teamA": "Thể Công - Viettel",
-        "teamB": "Persib Bandung",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/231270/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/64289/image",
-        "eventName": "AFC Champions League Two",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/668/image/dark",
-        "startTime": "02/12/2026 04:00:00 PM"
-      },
-      "streams": [],
-      "isHot": false,
-      "id": "evt_2b29a23eead1"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
       "event_name": "Jeonbuk Hyundai Motors Vs Gamba Osaka",
       "eventInfo": {
         "teamA": "Jeonbuk Hyundai Motors",
@@ -2848,10 +2853,14 @@
         "teamAFlag": "https://img.sofascore.com/api/v1/team/6908/image",
         "teamBFlag": "https://img.sofascore.com/api/v1/team/3138/image",
         "eventName": "AFC Champions League Elite",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/463/image/dark",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/463/image/dark",
         "startTime": "02/12/2026 04:00:00 PM"
       },
       "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://file.genoads.com/ch1.m3u8"
+        },
         {
           "channel_name": "LiveZoneTV Live",
           "stream_url": "Ok"
@@ -2863,6 +2872,28 @@
     {
       "status": "UPCOMING",
       "Category": "Football",
+      "event_name": "Thể Công - Viettel Vs Persib Bandung",
+      "eventInfo": {
+        "teamA": "Thể Công - Viettel",
+        "teamB": "Persib Bandung",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/231270/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/64289/image",
+        "eventName": "AFC Champions League Two",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/668/image/dark",
+        "startTime": "02/12/2026 04:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://file.genoads.com/ch1.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_2b29a23eead1"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
       "event_name": "FC Seoul Vs Melbourne Victory",
       "eventInfo": {
         "teamA": "FC Seoul",
@@ -2870,10 +2901,14 @@
         "teamAFlag": "https://img.sofascore.com/api/v1/team/7646/image",
         "teamBFlag": "https://img.sofascore.com/api/v1/team/5970/image",
         "eventName": "AFC Champions League Two",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/668/image/dark",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/668/image/dark",
         "startTime": "02/12/2026 04:00:00 PM"
       },
       "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://file.genoads.com/ch1.m3u8"
+        },
         {
           "channel_name": "LiveZoneTV Live",
           "stream_url": "Ok"
@@ -2885,6 +2920,72 @@
     {
       "status": "UPCOMING",
       "Category": "Football",
+      "event_name": "Port FC Vs Kashima Antlers",
+      "eventInfo": {
+        "teamA": "Port FC",
+        "teamB": "Kashima Antlers",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/40661/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3134/image",
+        "eventName": "AFC Champions League Elite",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/463/image/dark",
+        "startTime": "02/12/2026 06:15:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://file.genoads.com/ch1.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_387bd7c719e6"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Bayer 04 Leverkusen Vs RB Leipzig",
+      "eventInfo": {
+        "teamA": "Bayer 04 Leverkusen",
+        "teamB": "RB Leipzig",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2681/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/36360/image",
+        "eventName": "DFB Pokal",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/217/image/dark",
+        "startTime": "02/12/2026 11:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://file.genoads.com/ch1.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_bd3bd4f0cb9f"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "1. FC Kaiserslautern Vs SC Freiburg",
+      "eventInfo": {
+        "teamA": "1. FC Kaiserslautern",
+        "teamB": "SC Freiburg",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2675/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2538/image",
+        "eventName": "DFB Pokal",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/217/image/dark",
+        "startTime": "02/12/2026 11:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://file.genoads.com/ch1.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_67ea9588043e"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
       "event_name": "Real Sociedad Vs Real Madrid",
       "eventInfo": {
         "teamA": "Real Sociedad",
@@ -2892,10 +2993,14 @@
         "teamAFlag": "https://img.sofascore.com/api/v1/team/2824/image",
         "teamBFlag": "https://img.sofascore.com/api/v1/team/2829/image",
         "eventName": "LaLiga",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/8/image/dark",
         "startTime": "03/12/2026 12:00:00 AM"
       },
       "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://file.genoads.com/ch1.m3u8"
+        },
         {
           "channel_name": "LiveZoneTV Live",
           "stream_url": "Ok"
@@ -2914,10 +3019,14 @@
         "teamAFlag": "https://img.sofascore.com/api/v1/team/17/image",
         "teamBFlag": "https://img.sofascore.com/api/v1/team/34/image",
         "eventName": "Premier League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
         "startTime": "03/12/2026 01:30:00 AM"
       },
       "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://file.genoads.com/ch1.m3u8"
+        },
         {
           "channel_name": "LiveZoneTV Live",
           "stream_url": "Ok"
@@ -2929,50 +3038,6 @@
     {
       "status": "UPCOMING",
       "Category": "Football",
-      "event_name": "Liverpool FC Vs Sunderland",
-      "eventInfo": {
-        "teamA": "Liverpool FC",
-        "teamB": "Sunderland",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/44/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/41/image",
-        "eventName": "Premier League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
-        "startTime": "03/12/2026 01:30:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "LiveZoneTV Live",
-          "stream_url": "Ok"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_5d93db91b188"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Chelsea Vs Crystal Palace",
-      "eventInfo": {
-        "teamA": "Chelsea",
-        "teamB": "Crystal Palace",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/38/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/7/image",
-        "eventName": "Premier League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
-        "startTime": "03/12/2026 01:30:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "LiveZoneTV Live",
-          "stream_url": "Ok"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_26c20cb032cb"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
       "event_name": "Hull City Vs Nottingham Forest",
       "eventInfo": {
         "teamA": "Hull City",
@@ -2980,10 +3045,14 @@
         "teamAFlag": "https://img.sofascore.com/api/v1/team/96/image",
         "teamBFlag": "https://img.sofascore.com/api/v1/team/14/image",
         "eventName": "Premier League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
         "startTime": "03/12/2026 01:30:00 AM"
       },
       "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://file.genoads.com/ch1.m3u8"
+        },
         {
           "channel_name": "LiveZoneTV Live",
           "stream_url": "Ok"
@@ -2995,6 +3064,102 @@
     {
       "status": "UPCOMING",
       "Category": "Football",
+      "event_name": "Chelsea Vs Crystal Palace",
+      "eventInfo": {
+        "teamA": "Chelsea",
+        "teamB": "Crystal Palace",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/38/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/7/image",
+        "eventName": "Premier League",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
+        "startTime": "03/12/2026 01:30:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://file.genoads.com/ch1.m3u8"
+        },
+        {
+          "channel_name": "LiveZoneTV Live",
+          "stream_url": "Ok"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_26c20cb032cb"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Liverpool FC Vs Sunderland",
+      "eventInfo": {
+        "teamA": "Liverpool FC",
+        "teamB": "Sunderland",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/44/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/41/image",
+        "eventName": "Premier League",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
+        "startTime": "03/12/2026 01:30:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://file.genoads.com/ch1.m3u8"
+        },
+        {
+          "channel_name": "LiveZoneTV Live",
+          "stream_url": "Ok"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_5d93db91b188"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Eintracht Frankfurt Vs Borussia Dortmund",
+      "eventInfo": {
+        "teamA": "Eintracht Frankfurt",
+        "teamB": "Borussia Dortmund",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2674/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2673/image",
+        "eventName": "DFB Pokal",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/217/image/dark",
+        "startTime": "03/12/2026 01:45:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://file.genoads.com/ch1.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_ee76e28d44be"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "VfL Bochum 1848 Vs FC Augsburg",
+      "eventInfo": {
+        "teamA": "VfL Bochum 1848",
+        "teamB": "FC Augsburg",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2542/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2600/image",
+        "eventName": "DFB Pokal",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/217/image/dark",
+        "startTime": "03/12/2026 01:45:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://file.genoads.com/ch1.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_bef0aa83600c"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
       "event_name": "Como Vs Cremonese",
       "eventInfo": {
         "teamA": "Como",
@@ -3002,10 +3167,14 @@
         "teamAFlag": "https://img.sofascore.com/api/v1/team/2704/image",
         "teamBFlag": "https://img.sofascore.com/api/v1/team/2761/image",
         "eventName": "Coppa Italia",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/328/image/dark",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/328/image/dark",
         "startTime": "03/12/2026 02:00:00 AM"
       },
       "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://file.genoads.com/ch1.m3u8"
+        },
         {
           "channel_name": "LiveZoneTV Live",
           "stream_url": "Ok"
@@ -3017,72 +3186,6 @@
     {
       "status": "UPCOMING",
       "Category": "Football",
-      "event_name": "Aston Villa Vs Everton",
-      "eventInfo": {
-        "teamA": "Aston Villa",
-        "teamB": "Everton",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/40/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/48/image",
-        "eventName": "Premier League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
-        "startTime": "03/12/2026 02:15:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "LiveZoneTV Live",
-          "stream_url": "Ok"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_00bbc1524c6d"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Bournemouth Vs Brighton & Hove Albion",
-      "eventInfo": {
-        "teamA": "Bournemouth",
-        "teamB": "Brighton & Hove Albion",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/60/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/30/image",
-        "eventName": "Premier League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
-        "startTime": "03/12/2026 02:15:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "LiveZoneTV Live",
-          "stream_url": "Ok"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_5b1c6c2cce4b"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Newcastle United Vs Manchester United",
-      "eventInfo": {
-        "teamA": "Newcastle United",
-        "teamB": "Manchester United",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/39/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/35/image",
-        "eventName": "Premier League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
-        "startTime": "03/12/2026 02:15:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "LiveZoneTV Live",
-          "stream_url": "Ok"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_27d2cb5551a3"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
       "event_name": "Brentford Vs Arsenal",
       "eventInfo": {
         "teamA": "Brentford",
@@ -3090,10 +3193,14 @@
         "teamAFlag": "https://img.sofascore.com/api/v1/team/50/image",
         "teamBFlag": "https://img.sofascore.com/api/v1/team/42/image",
         "eventName": "Premier League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
         "startTime": "03/12/2026 02:15:00 AM"
       },
       "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://file.genoads.com/ch1.m3u8"
+        },
         {
           "channel_name": "LiveZoneTV Live",
           "stream_url": "Ok"
@@ -3105,6 +3212,84 @@
     {
       "status": "UPCOMING",
       "Category": "Football",
+      "event_name": "Aston Villa Vs Everton",
+      "eventInfo": {
+        "teamA": "Aston Villa",
+        "teamB": "Everton",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/40/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/48/image",
+        "eventName": "Premier League",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
+        "startTime": "03/12/2026 02:15:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://file.genoads.com/ch1.m3u8"
+        },
+        {
+          "channel_name": "LiveZoneTV Live",
+          "stream_url": "Ok"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_00bbc1524c6d"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Newcastle United Vs Manchester United",
+      "eventInfo": {
+        "teamA": "Newcastle United",
+        "teamB": "Manchester United",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/39/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/35/image",
+        "eventName": "Premier League",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
+        "startTime": "03/12/2026 02:15:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://file.genoads.com/ch1.m3u8"
+        },
+        {
+          "channel_name": "LiveZoneTV Live",
+          "stream_url": "Ok"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_27d2cb5551a3"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Bournemouth Vs Brighton & Hove Albion",
+      "eventInfo": {
+        "teamA": "Bournemouth",
+        "teamB": "Brighton & Hove Albion",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/60/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/30/image",
+        "eventName": "Premier League",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
+        "startTime": "03/12/2026 02:15:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://file.genoads.com/ch1.m3u8"
+        },
+        {
+          "channel_name": "LiveZoneTV Live",
+          "stream_url": "Ok"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_5b1c6c2cce4b"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
       "event_name": "FC Barcelona Vs Atlético Madrid",
       "eventInfo": {
         "teamA": "FC Barcelona",
@@ -3112,10 +3297,14 @@
         "teamAFlag": "https://img.sofascore.com/api/v1/team/2817/image",
         "teamBFlag": "https://img.sofascore.com/api/v1/team/2836/image",
         "eventName": "LaLiga",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/8/image/dark",
         "startTime": "03/12/2026 02:30:00 AM"
       },
       "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://file.genoads.com/ch1.m3u8"
+        },
         {
           "channel_name": "LiveZoneTV Live",
           "stream_url": "Ok"
@@ -3123,6 +3312,28 @@
       ],
       "isHot": false,
       "id": "evt_8d557c4ad740"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Recoleta FC Vs Sportivo Luqueño",
+      "eventInfo": {
+        "teamA": "Recoleta FC",
+        "teamB": "Sportivo Luqueño",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/292595/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/5998/image",
+        "eventName": "Primera División",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/11541/image/dark",
+        "startTime": "03/12/2026 04:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://file.genoads.com/ch1.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_213ebf77011b"
     },
     {
       "status": "UPCOMING",
@@ -4054,23 +4265,6 @@
       },
       "streams": [],
       "id": "evt_cf35b2ee66fb",
-      "isHot": false
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Port FC Vs Kashima Antlers",
-      "eventInfo": {
-        "teamA": "Port FC",
-        "teamB": "Kashima Antlers",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/40661/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3134/image",
-        "eventName": "AFC Champions League Elite",
-        "event_logo": "https://imagecache.365scores.com/image/upload/f_png,w_24,h_24,c_limit,q_auto:eco,dpr_2,d_Countries:Round:171.png/v7/Competitions/light/623",
-        "startTime": "02/12/2026 06:15:00 PM"
-      },
-      "streams": [],
-      "id": "evt_387bd7c719e6",
       "isHot": false
     },
     {
@@ -8624,146 +8818,6 @@
       ],
       "isHot": false,
       "id": "evt_b56c7c0b7399"
-    },
-    {
-      "status": "ENDED",
-      "Category": "Football",
-      "event_name": "Kashiwa Reysol Vs Công An Hà Nội",
-      "eventInfo": {
-        "teamA": "Kashiwa Reysol",
-        "teamB": "Công An Hà Nội",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3140/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/193616/image",
-        "eventName": "AFC Champions League Elite",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/463/image/dark",
-        "startTime": "01/12/2026 04:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel1.m3u8?",
-          "referer": "https://xlz.domainkqt.cc/"
-        },
-        {
-          "channel_name": "LOW QUALITY (USE VPN)",
-          "stream_url": "http://193.47.62.55/hls/GMMM.m3u8",
-          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
-          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
-        },
-        {
-          "channel_name": "FAST SERVER",
-          "stream_url": "https://www.rtmpcdn.com/live/d106d59a-1181-4bf2-98ec-a507525222a0.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_0063bfe875c2"
-    },
-    {
-      "status": "ENDED",
-      "Category": "Football",
-      "event_name": "Vissel Kobe Vs Newcastle Jets",
-      "eventInfo": {
-        "teamA": "Vissel Kobe",
-        "teamB": "Newcastle Jets",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3146/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2934/image",
-        "eventName": "AFC Champions League Elite",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/463/image/dark",
-        "startTime": "01/12/2026 04:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel5.m3u8?",
-          "referer": "https://xlz.domainkqt.cc/"
-        },
-        {
-          "channel_name": "LOW QUALITY (USE VPN)",
-          "stream_url": "http://193.47.62.55/hls/GMMMAA.m3u8",
-          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
-          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
-        },
-        {
-          "channel_name": "FAST SERVER",
-          "stream_url": "https://www.rtmpcdn.com/live/4fc3ea04-fab4-4424-9870-24131febed95.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_d9031b9fae29"
-    },
-    {
-      "status": "ENDED",
-      "Category": "Football",
-      "event_name": "Pohang Steelers Vs Shanghai Port",
-      "eventInfo": {
-        "teamA": "Pohang Steelers",
-        "teamB": "Shanghai Port",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/7650/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/41537/image",
-        "eventName": "AFC Champions League Elite",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/463/image/dark",
-        "startTime": "01/12/2026 04:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "HD QUALITY",
-          "stream_url": "https://www.rtmpcdn.com/live/870853d6-7745-4f4f-a89b-edcb25525311.m3u8"
-        },
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel15.m3u8?",
-          "referer": "https://xlz.domainkqt.cc/"
-        },
-        {
-          "channel_name": "LOW QUALITY (USE VPN)",
-          "stream_url": "http://193.47.62.55/hls/GMMMA.m3u8",
-          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
-          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_6550e10bb98d"
-    },
-    {
-      "status": "ENDED",
-      "Category": "Football",
-      "event_name": "Gemlik Sümerbey Futbol Vs Çaykur Rizespor",
-      "eventInfo": {
-        "teamA": "Gemlik Sümerbey Futbol",
-        "teamB": "Çaykur Rizespor",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/800178/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3064/image",
-        "eventName": "Türkiye Kupası",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/96/image/dark",
-        "startTime": "01/12/2026 04:00:00 PM"
-      },
-      "streams": [],
-      "isHot": false,
-      "id": "evt_535f4210f754"
-    },
-    {
-      "status": "ENDED",
-      "Category": "Football",
-      "event_name": "Tanzania W Vs Kenya W",
-      "eventInfo": {
-        "teamA": "Tanzania W",
-        "teamB": "Kenya W",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/370295/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/237894/image",
-        "eventName": "Friendly Match Women's",
-        "event_logo": "https://pbs.twimg.com/profile_images/683411718987476993/lZKQkOal_400x400.jpg",
-        "startTime": "01/12/2026 06:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "http://193.47.62.55/hls/G555A.m3u8",
-          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
-          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_183fe0d24a2b"
     }
   ]
 }
