@@ -1,11 +1,11 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "12:30:34 AM 02-12-2026",
+  "last_update_time": "12:40:19 AM 02-12-2026",
   "total_matches": 349,
   "live_match": 30,
-  "upcoming_match": 270,
-  "ended_match": 49,
+  "upcoming_match": 269,
+  "ended_match": 50,
   "matches": [
     {
       "status": "LIVE",
@@ -368,30 +368,6 @@
     },
     {
       "status": "LIVE",
-      "Category": "Football",
-      "event_name": "Slovenia Vs Netherlands",
-      "eventInfo": {
-        "teamA": "Slovenia",
-        "teamB": "Netherlands",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/37373/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/32484/image",
-        "eventName": "World Championship Women Qual.",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/780/image/dark",
-        "startTime": "01/12/2026 10:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "HD QUALITY",
-          "stream_url": "https://fhlsport954.cdq805neth.xyz/token-J0dzyuOUKv-G6jYsxfY5nmuBlMCA0HvjayH-wqJLRjSj5-WWHUFbA5QtqRJWWkgGTnrBwzNplf51fJhOVhMK_JFkT0yyN4I.b/cfall/s2001/v3b/q91qq74onUE0pQbiY3OfLKxhZGO4p3EgZv50o3N%3D/hedy/sx_993347/index.m3u8",
-          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
-          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_c093f374a6e8"
-    },
-    {
-      "status": "LIVE",
       "Category": "Hockey",
       "event_name": "Ak Bars Kazan Vs Salavat Yulaev Ufa",
       "eventInfo": {
@@ -403,7 +379,12 @@
         "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/268/image/dark",
         "startTime": "01/12/2026 10:00:00 PM"
       },
-      "streams": [],
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://file.genoads.com/ch1.m3u8"
+        }
+      ],
       "isHot": false,
       "id": "evt_6f4608f7f5d6"
     },
@@ -788,9 +769,30 @@
       "streams": [
         {
           "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://fhlsport954.cdq805neth.xyz/token-cxR9mOTGe6SG6WAglvY5n2vVlMPV0CrjPSf_k6cYEDj077ieHUFbA5QtqRJWWkgGTnrBwzNplf51dJFHVhMK_JFkT0yyN4I.b/cfall/s2001/v3b/so044014nUE0pQbiY3OfLKxhZGO4p3EgZv50o3N%3D/hedy/sx_991261/index.m3u8",
+          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
+          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "HD STREAM",
+          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel10.m3u8"
+        },
+        {
+          "channel_name": "LOW QUALITY (USE VPN)",
           "stream_url": "http://193.47.62.50/hls/ruuuAAA.m3u8",
           "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
           "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "DAZN SPORTS",
+          "stream_url": "https://fhlsport954.cdq805neth.xyz/token-d0BzyriWKfWGv2R8l_Y5nG7WlJqG0yzjaXP8zqhJQmOg57OWHUFbA5QtqRJWWkgGTnrBwzNplf51dJFIVRMK_JFkT0yyN4I.b/cfall/s2001/v3b/sr9q71q5nUE0pQbiY3OfLKxhZGO4p3EgZv50o3N%3D/hedy/sx_993759/index.m3u8",
+          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
+          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "SHAHID SPORTS AR AQ",
+          "stream_url": "https://shahid-sports-1-enc.edgenextcdn.net/out/v1/0169cfa282614ebe97ef0201da87bb04/index.mpd",
+          "drm_key": "ab081a704aad41829b1123b09b6ecafd:dd51609092fff15e68b91debf5d591f9"
         },
         {
           "channel_name": "Server - 1",
@@ -823,14 +825,26 @@
       },
       "streams": [
         {
+          "channel_name": "HD QUALITY",
+          "stream_url": "https://fhlsport954.cdq805neth.xyz/token-cBR8zracLPSGuWcqkPY5zWiHlJrShHzjOS38k_JMFjTz4OacHUFbA5QtqRJWWkgGTnrBwzNplf51dJNJVhMK_JFkT0yyN4I.b/cfall/s2001/v3b/14845o30nUE0pQbiY3OfLKxhZGO4p3EgZv50o3N%3D/hedy/sx_993758/index.m3u8",
+          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
+          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "HD STREAM CHARGED",
+          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel22.m3u8"
+        },
+        {
           "channel_name": "LOW QUALITY (USE VPN)",
           "stream_url": "http://193.47.62.50/hls/ruuuAA.m3u8",
           "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
           "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
         },
         {
-          "channel_name": "LiveZoneTV Live",
-          "stream_url": "Ok"
+          "channel_name": "MOVISTAR",
+          "stream_url": "https://fhlsport954.cdq805neth.xyz/token-IRNyybCVIPaGvGUgw_Y5yD-ElMDbhCHjOHGtwqkcQTij4LfNHUFbA5QtqRJWWkgGTnrBwzNplf51dJNIVRMK_JFkT0yyN4I.b/cfall/s2001/v3b/5r7n0317nUE0pQbiY3OfLKxhZGO4p3EgZv50o3N%3D/hedy/sx_991263/index.m3u8",
+          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
+          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
         }
       ],
       "isHot": false,
@@ -920,8 +934,8 @@
           "stream_url": "https://file.genoads.com/ch1.m3u8"
         },
         {
-          "channel_name": "LiveZoneTV Live",
-          "stream_url": "Ok"
+          "channel_name": "HD STREAM",
+          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel21.m3u8"
         },
         {
           "channel_name": "Server - 1",
@@ -990,6 +1004,28 @@
       ],
       "isHot": false,
       "id": "evt_d7ce77f7f362"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "Leyton Orient Vs Peterborough United",
+      "eventInfo": {
+        "teamA": "Leyton Orient",
+        "teamB": "Peterborough United",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/83/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/54/image",
+        "eventName": "League One",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/24/image/dark",
+        "startTime": "02/12/2026 01:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "LiveZoneTV Live",
+          "stream_url": "Ok"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_a39d32c6f21e"
     },
     {
       "status": "LIVE",
@@ -1150,28 +1186,6 @@
       ],
       "id": "evt_1cc9f64ae334",
       "isHot": false
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Leyton Orient Vs Peterborough United",
-      "eventInfo": {
-        "teamA": "Leyton Orient",
-        "teamB": "Peterborough United",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/83/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/54/image",
-        "eventName": "League One",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/24/image/dark",
-        "startTime": "02/12/2026 01:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "LiveZoneTV Live",
-          "stream_url": "Ok"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_a39d32c6f21e"
     },
     {
       "status": "UPCOMING",
@@ -1548,6 +1562,11 @@
           "drm_key": "368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901"
         },
         {
+          "channel_name": "SETANTA SPORTS1 FHD",
+          "stream_url": "https://t5.ultrastream.vip/Setanta1_La_Liga/index.m3u8?",
+          "referer": "https://foottime.top/"
+        },
+        {
           "channel_name": "FUBO SPORTS ALT",
           "stream_url": "https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1/632322be5f1047acb2472f90f8857182/cenc.mpd",
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
@@ -1679,12 +1698,7 @@
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/24/image/dark",
         "startTime": "02/12/2026 02:00:00 AM"
       },
-      "streams": [
-        {
-          "channel_name": "LiveZoneTV Live",
-          "stream_url": "Ok"
-        }
-      ],
+      "streams": [],
       "isHot": false,
       "id": "evt_65f4bba0723c"
     },
@@ -8949,6 +8963,30 @@
       ],
       "isHot": false,
       "id": "evt_8484831a104e"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Football",
+      "event_name": "Slovenia Vs Netherlands",
+      "eventInfo": {
+        "teamA": "Slovenia",
+        "teamB": "Netherlands",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/37373/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/32484/image",
+        "eventName": "World Championship Women Qual.",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/780/image/dark",
+        "startTime": "01/12/2026 10:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "HD QUALITY",
+          "stream_url": "https://fhlsport954.cdq805neth.xyz/token-J0dzyuOUKv-G6jYsxfY5nmuBlMCA0HvjayH-wqJLRjSj5-WWHUFbA5QtqRJWWkgGTnrBwzNplf51fJhOVhMK_JFkT0yyN4I.b/cfall/s2001/v3b/q91qq74onUE0pQbiY3OfLKxhZGO4p3EgZv50o3N%3D/hedy/sx_993347/index.m3u8",
+          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
+          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_c093f374a6e8"
     }
   ]
 }
