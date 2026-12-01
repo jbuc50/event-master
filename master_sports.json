@@ -1,10 +1,10 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "03:00:29 AM 02-12-2026",
+  "last_update_time": "03:10:26 AM 02-12-2026",
   "total_matches": 347,
-  "live_match": 39,
-  "upcoming_match": 240,
+  "live_match": 40,
+  "upcoming_match": 239,
   "ended_match": 68,
   "matches": [
     {
@@ -893,6 +893,11 @@
           "stream_url": "https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=eXsDq9RXXLqUQkamaHEreA&e=2075749056&scheme=https"
         },
         {
+          "channel_name": "STAN SPORTS 4K (AUS)",
+          "stream_url": "https://fastlylive.stan.video/out/v1/live/live-8606970B/CENCxHD/timeline.mpd",
+          "drm_key": "8e95fd54b69f330bb8b6413b158613ad:b7100583bef75dc1a6604a0200aeb163"
+        },
+        {
           "channel_name": "HD SERVER",
           "stream_url": "https://play.aarray.cn/rrty/hd-zh-1-4558559_gqzm.m3u8?auth_key=1796158746-0-0-88a0239d6ddc93d5ef0bb0f768447d55&token=61053f07f5183a93&device=4&platform=rrty"
         },
@@ -906,10 +911,6 @@
           "channel_name": "FUBO SPORTS - AQ",
           "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/mibl1kagx8/out/v1/38d1a6a0ee4e4ff2aa8b760d07cabb9e/cenc.mpd",
           "drm_key": "e09a0900100e5ac77d4adb45a602a86b:7da511a38053d3e150d38f47ac7d8298"
-        },
-        {
-          "channel_name": "SETANTA SPORTS RU AQ",
-          "stream_url": "https://hoast-plm.shop/playztv/links.php?id=setanta1.m3u8"
         },
         {
           "channel_name": "STAN SPORTS AQ (AUS)",
@@ -1151,6 +1152,37 @@
       ],
       "isHot": false,
       "id": "evt_65f4bba0723c"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "MEXICO W Vs CANADA W",
+      "eventInfo": {
+        "teamA": "MEXICO W",
+        "teamB": "CANADA W",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/35317/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/7412/image",
+        "eventName": "CONCACAF W Championship",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/1954/image/dark",
+        "startTime": "02/12/2026 04:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "TSN1 SPORTS FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "drm_key": "14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d"
+        },
+        {
+          "channel_name": "CBS SPORTS FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd",
+          "referer": "https://amazon.com",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0",
+          "drm_key": "d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_6680de781b28"
     },
     {
       "status": "LIVE",
@@ -1635,37 +1667,6 @@
     },
     {
       "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "MEXICO W Vs CANADA W",
-      "eventInfo": {
-        "teamA": "MEXICO W",
-        "teamB": "CANADA W",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/35317/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/7412/image",
-        "eventName": "CONCACAF W Championship",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/1954/image/dark",
-        "startTime": "02/12/2026 04:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "TSN1 SPORTS FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "drm_key": "14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d"
-        },
-        {
-          "channel_name": "CBS SPORTS FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd",
-          "referer": "https://amazon.com",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0",
-          "drm_key": "d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_6680de781b28"
-    },
-    {
-      "status": "UPCOMING",
       "Category": "Basketball",
       "event_name": "St. John's Red Storm Vs Columbia Lions",
       "eventInfo": {
@@ -1823,6 +1824,11 @@
           "channel_name": "SERVER TV+ HD",
           "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
           "referer": "https://gooz.aapmains.net"
+        },
+        {
+          "channel_name": "PREMIER SPORTS - AQ",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd",
+          "drm_key": "1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f"
         },
         {
           "channel_name": "LiveZoneTV Live",
@@ -2044,6 +2050,11 @@
           "referer": "https://gooz.aapmains.net"
         },
         {
+          "channel_name": "Sky Sport Mix - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd",
+          "drm_key": "fa23a7c0d9c82f0c7b113506e202af8c:a883237ef30932b731f71aa59a0805c0"
+        },
+        {
           "channel_name": "LiveZoneTV Live",
           "stream_url": "Ok"
         }
@@ -2074,6 +2085,11 @@
           "channel_name": "SERVER TV+ HD",
           "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
           "referer": "https://gooz.aapmains.net"
+        },
+        {
+          "channel_name": "Sky Top Event- AQ",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd",
+          "drm_key": "368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901"
         },
         {
           "channel_name": "LiveZoneTV Live",
@@ -2716,28 +2732,6 @@
     },
     {
       "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Port FC Vs Kashima Antlers",
-      "eventInfo": {
-        "teamA": "Port FC",
-        "teamB": "Kashima Antlers",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/40661/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3134/image",
-        "eventName": "AFC Champions League Elite",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/463/image/dark",
-        "startTime": "02/12/2026 06:15:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://file.genoads.com/ch1.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_387bd7c719e6"
-    },
-    {
-      "status": "UPCOMING",
       "Category": "Cricket",
       "event_name": "ILT T20 Vs ILT T20",
       "eventInfo": {
@@ -2747,7 +2741,7 @@
         "teamBFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLPb2DPj3zNmfruRqU6BXsmrMIYosxxZA0efvdkBZ_4Q&s=10",
         "eventName": "International League T20",
         "event_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLPb2DPj3zNmfruRqU6BXsmrMIYosxxZA0efvdkBZ_4Q&s=10",
-        "startTime": "02/12/2026 08:30:00 PM"
+        "startTime": "02/12/2026 04:00:00 PM"
       },
       "streams": [
         {
@@ -2785,6 +2779,28 @@
       ],
       "isHot": false,
       "id": "evt_60143c17cc46"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Port FC Vs Kashima Antlers",
+      "eventInfo": {
+        "teamA": "Port FC",
+        "teamB": "Kashima Antlers",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/40661/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3134/image",
+        "eventName": "AFC Champions League Elite",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/463/image/dark",
+        "startTime": "02/12/2026 06:15:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://file.genoads.com/ch1.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_387bd7c719e6"
     },
     {
       "status": "UPCOMING",
