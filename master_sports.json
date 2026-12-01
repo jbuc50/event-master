@@ -1,11 +1,11 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "04:30:25 AM 02-12-2026",
+  "last_update_time": "04:40:18 AM 02-12-2026",
   "total_matches": 363,
   "live_match": 40,
-  "upcoming_match": 255,
-  "ended_match": 68,
+  "upcoming_match": 254,
+  "ended_match": 69,
   "matches": [
     {
       "status": "LIVE",
@@ -288,48 +288,6 @@
       ],
       "isHot": false,
       "id": "evt_2c79185d4d8b"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Football",
-      "event_name": "Huesca Vs Girona FC",
-      "eventInfo": {
-        "teamA": "Huesca",
-        "teamB": "Girona FC",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/24265/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/24264/image",
-        "eventName": "Copa del Rey",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
-        "startTime": "02/12/2026 12:30:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://file.genoads.com/ch1.m3u8"
-        },
-        {
-          "channel_name": "HD STREAM",
-          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel21.m3u8"
-        },
-        {
-          "channel_name": "SD STREAM",
-          "stream_url": "http://193.47.62.50/hls/oyyyqqqA.m3u8"
-        },
-        {
-          "channel_name": "Server - 1",
-          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel21.flv",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel21/off-tvc?is_off_add=false",
-          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-        },
-        {
-          "channel_name": "Server - 2",
-          "stream_url": "https://live2.streamhaulcdn.com/livecdn/channel-21.flv?auth_key=3000001796142387-0-0-3deb6e3d8d50c3f3e5edaaec33a92cad",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-21/off-tvc?is_off_add=false",
-          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_71cf3157a5c2"
     },
     {
       "status": "LIVE",
@@ -1186,6 +1144,29 @@
     },
     {
       "status": "LIVE",
+      "Category": "Basketball",
+      "event_name": "St. John's Red Storm Vs Columbia Lions",
+      "eventInfo": {
+        "teamA": "St. John's Red Storm",
+        "teamB": "Columbia Lions",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/49865/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/88340/image",
+        "eventName": "NCAA Men's Division I",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/33651/image/dark",
+        "startTime": "02/12/2026 05:30:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
+          "referer": "https://gooz.aapmains.net"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_62a69e32c3a3"
+    },
+    {
+      "status": "LIVE",
       "Category": "Football",
       "event_name": "Leyton Orient Vs Peterborough",
       "eventInfo": {
@@ -1664,29 +1645,6 @@
       ],
       "id": "evt_774cc78221dc",
       "isHot": false
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Basketball",
-      "event_name": "St. John's Red Storm Vs Columbia Lions",
-      "eventInfo": {
-        "teamA": "St. John's Red Storm",
-        "teamB": "Columbia Lions",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/49865/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/88340/image",
-        "eventName": "NCAA Men's Division I",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/33651/image/dark",
-        "startTime": "02/12/2026 05:30:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
-          "referer": "https://gooz.aapmains.net"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_62a69e32c3a3"
     },
     {
       "status": "UPCOMING",
@@ -9785,6 +9743,48 @@
       ],
       "isHot": false,
       "id": "evt_6fb55fd3ab3e"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Football",
+      "event_name": "Huesca Vs Girona FC",
+      "eventInfo": {
+        "teamA": "Huesca",
+        "teamB": "Girona FC",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/24265/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/24264/image",
+        "eventName": "Copa del Rey",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
+        "startTime": "02/12/2026 12:30:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://file.genoads.com/ch1.m3u8"
+        },
+        {
+          "channel_name": "HD STREAM",
+          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel21.m3u8"
+        },
+        {
+          "channel_name": "SD STREAM",
+          "stream_url": "http://193.47.62.50/hls/oyyyqqqA.m3u8"
+        },
+        {
+          "channel_name": "Server - 1",
+          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel21.flv",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel21/off-tvc?is_off_add=false",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "Server - 2",
+          "stream_url": "https://live2.streamhaulcdn.com/livecdn/channel-21.flv?auth_key=3000001796142387-0-0-3deb6e3d8d50c3f3e5edaaec33a92cad",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-21/off-tvc?is_off_add=false",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_71cf3157a5c2"
     }
   ]
 }
