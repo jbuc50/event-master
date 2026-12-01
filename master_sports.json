@@ -1,11 +1,11 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "01:00:27 PM 01-12-2026",
-  "total_matches": 346,
-  "live_match": 2,
-  "upcoming_match": 288,
-  "ended_match": 56,
+  "last_update_time": "01:10:21 PM 01-12-2026",
+  "total_matches": 354,
+  "live_match": 1,
+  "upcoming_match": 300,
+  "ended_match": 53,
   "matches": [
     {
       "status": "LIVE",
@@ -100,37 +100,6 @@
       ],
       "isHot": false,
       "id": "evt_a6252405842b"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Basketball",
-      "event_name": "Sacramento Kings Vs New Orleans Pelicans",
-      "eventInfo": {
-        "teamA": "Sacramento Kings",
-        "teamB": "New Orleans Pelicans",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3413/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/5539/image",
-        "eventName": "NBA",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "01/12/2026 09:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/61563/load-playlist-multi?&.m3u8",
-          "referer": "https://gooz.aapmains.net"
-        },
-        {
-          "channel_name": "LiveZoneTV Live",
-          "stream_url": "Ok"
-        },
-        {
-          "channel_name": "LiveZoneTV Live",
-          "stream_url": "https://live-pull.aisports.mobi/moviebox/2182466476064531496/playlist.m3u8?sign=6107a003dfed194cdfdd1d28108ce674&t=1796035365"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_e503dc42c807"
     },
     {
       "status": "UPCOMING",
@@ -333,6 +302,10 @@
         {
           "channel_name": "SERVER TV+ HD",
           "stream_url": "https://file.genoads.com/ch1.m3u8"
+        },
+        {
+          "channel_name": "LiveZoneTV Live",
+          "stream_url": "Ok"
         }
       ],
       "isHot": false,
@@ -541,6 +514,10 @@
         {
           "channel_name": "SERVER TV+ HD",
           "stream_url": "https://file.genoads.com/ch1.m3u8"
+        },
+        {
+          "channel_name": "LiveZoneTV Live",
+          "stream_url": "Ok"
         }
       ],
       "isHot": false,
@@ -563,6 +540,10 @@
         {
           "channel_name": "SERVER TV+ HD",
           "stream_url": "https://file.genoads.com/ch1.m3u8"
+        },
+        {
+          "channel_name": "LiveZoneTV Live",
+          "stream_url": "Ok"
         }
       ],
       "isHot": false,
@@ -1352,7 +1333,12 @@
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/24/image/dark",
         "startTime": "02/12/2026 01:45:00 AM"
       },
-      "streams": [],
+      "streams": [
+        {
+          "channel_name": "LiveZoneTV Live",
+          "stream_url": "Ok"
+        }
+      ],
       "isHot": false,
       "id": "evt_cb548c31dfad"
     },
@@ -1369,7 +1355,12 @@
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/24/image/dark",
         "startTime": "02/12/2026 01:45:00 AM"
       },
-      "streams": [],
+      "streams": [
+        {
+          "channel_name": "LiveZoneTV Live",
+          "stream_url": "Ok"
+        }
+      ],
       "isHot": false,
       "id": "evt_2b5a7a6424dc"
     },
@@ -1386,26 +1377,14 @@
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/24/image/dark",
         "startTime": "02/12/2026 01:45:00 AM"
       },
-      "streams": [],
+      "streams": [
+        {
+          "channel_name": "LiveZoneTV Live",
+          "stream_url": "Ok"
+        }
+      ],
       "isHot": false,
       "id": "evt_f452c2e69b2f"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Notts County Vs AFC Wimbledon",
-      "eventInfo": {
-        "teamA": "Notts County",
-        "teamB": "AFC Wimbledon",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/56/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/23957/image",
-        "eventName": "League One",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/24/image/dark",
-        "startTime": "02/12/2026 01:45:00 AM"
-      },
-      "streams": [],
-      "isHot": false,
-      "id": "evt_baff1bd8f425"
     },
     {
       "status": "UPCOMING",
@@ -1420,9 +1399,36 @@
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/24/image/dark",
         "startTime": "02/12/2026 01:45:00 AM"
       },
-      "streams": [],
+      "streams": [
+        {
+          "channel_name": "LiveZoneTV Live",
+          "stream_url": "Ok"
+        }
+      ],
       "isHot": false,
       "id": "evt_9b422ed78b90"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Notts County Vs AFC Wimbledon",
+      "eventInfo": {
+        "teamA": "Notts County",
+        "teamB": "AFC Wimbledon",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/56/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/23957/image",
+        "eventName": "League One",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/24/image/dark",
+        "startTime": "02/12/2026 01:45:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "LiveZoneTV Live",
+          "stream_url": "Ok"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_baff1bd8f425"
     },
     {
       "status": "UPCOMING",
@@ -1579,7 +1585,12 @@
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/24/image/dark",
         "startTime": "02/12/2026 02:00:00 AM"
       },
-      "streams": [],
+      "streams": [
+        {
+          "channel_name": "LiveZoneTV Live",
+          "stream_url": "Ok"
+        }
+      ],
       "isHot": false,
       "id": "evt_65f4bba0723c"
     },
@@ -1647,6 +1658,29 @@
       ],
       "isHot": false,
       "id": "evt_6680de781b28"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Basketball",
+      "event_name": "St. John's Red Storm Vs Columbia Lions",
+      "eventInfo": {
+        "teamA": "St. John's Red Storm",
+        "teamB": "Columbia Lions",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/49865/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/88340/image",
+        "eventName": "NCAA Men's Division I",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/33651/image/dark",
+        "startTime": "02/12/2026 05:30:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
+          "referer": "https://gooz.aapmains.net"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_62a69e32c3a3"
     },
     {
       "status": "UPCOMING",
@@ -1725,6 +1759,10 @@
           "channel_name": "SERVER TV+ HD",
           "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
           "referer": "https://gooz.aapmains.net"
+        },
+        {
+          "channel_name": "LiveZoneTV Live",
+          "stream_url": "Ok"
         }
       ],
       "isHot": false,
@@ -1748,6 +1786,10 @@
           "channel_name": "SERVER TV+ HD",
           "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
           "referer": "https://gooz.aapmains.net"
+        },
+        {
+          "channel_name": "LiveZoneTV Live",
+          "stream_url": "Ok"
         }
       ],
       "isHot": false,
@@ -1776,6 +1818,10 @@
           "channel_name": "SERVER TV+ HD",
           "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
           "referer": "https://gooz.aapmains.net"
+        },
+        {
+          "channel_name": "LiveZoneTV Live",
+          "stream_url": "Ok"
         }
       ],
       "isHot": false,
@@ -1799,6 +1845,10 @@
           "channel_name": "SERVER TV+ HD",
           "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
           "referer": "https://gooz.aapmains.net"
+        },
+        {
+          "channel_name": "LiveZoneTV Live",
+          "stream_url": "Ok"
         }
       ],
       "isHot": false,
@@ -1822,10 +1872,60 @@
           "channel_name": "SERVER TV+ HD",
           "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
           "referer": "https://gooz.aapmains.net"
+        },
+        {
+          "channel_name": "LiveZoneTV Live",
+          "stream_url": "Ok"
         }
       ],
       "isHot": false,
       "id": "evt_bb721bef5f8d"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Basketball",
+      "event_name": "Tennessee Volunteers Vs Florida State Seminoles",
+      "eventInfo": {
+        "teamA": "Tennessee Volunteers",
+        "teamB": "Florida State Seminoles",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/34633/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/34658/image",
+        "eventName": "NCAA Men's Division I",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/33651/image/dark",
+        "startTime": "02/12/2026 06:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
+          "referer": "https://gooz.aapmains.net"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_7a4e13c8c501"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Basketball",
+      "event_name": "Missouri Tigers Vs Pittsburgh Panthers",
+      "eventInfo": {
+        "teamA": "Missouri Tigers",
+        "teamB": "Pittsburgh Panthers",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/34640/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/34638/image",
+        "eventName": "NCAA Men's Division I",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/33651/image/dark",
+        "startTime": "02/12/2026 06:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
+          "referer": "https://gooz.aapmains.net"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_285027298039"
     },
     {
       "status": "UPCOMING",
@@ -1850,6 +1950,10 @@
           "channel_name": "SERVER TV+ HD",
           "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
           "referer": "https://gooz.aapmains.net"
+        },
+        {
+          "channel_name": "LiveZoneTV Live",
+          "stream_url": "Ok"
         }
       ],
       "isHot": false,
@@ -1873,6 +1977,10 @@
           "channel_name": "SERVER TV+ HD",
           "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
           "referer": "https://gooz.aapmains.net"
+        },
+        {
+          "channel_name": "LiveZoneTV Live",
+          "stream_url": "Ok"
         }
       ],
       "isHot": false,
@@ -1896,6 +2004,10 @@
           "channel_name": "SERVER TV+ HD",
           "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
           "referer": "https://gooz.aapmains.net"
+        },
+        {
+          "channel_name": "LiveZoneTV Live",
+          "stream_url": "Ok"
         }
       ],
       "isHot": false,
@@ -1925,6 +2037,10 @@
           "channel_name": "SERVER TV+ HD",
           "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
           "referer": "https://gooz.aapmains.net"
+        },
+        {
+          "channel_name": "LiveZoneTV Live",
+          "stream_url": "Ok"
         }
       ],
       "isHot": false,
@@ -1953,10 +2069,60 @@
           "channel_name": "SERVER TV+ HD",
           "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
           "referer": "https://gooz.aapmains.net"
+        },
+        {
+          "channel_name": "LiveZoneTV Live",
+          "stream_url": "Ok"
         }
       ],
       "isHot": false,
       "id": "evt_54bd3225da36"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Basketball",
+      "event_name": "Kansas Jayhawks Vs Northern Iowa Panthers",
+      "eventInfo": {
+        "teamA": "Kansas Jayhawks",
+        "teamB": "Northern Iowa Panthers",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/34634/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/34607/image",
+        "eventName": "NCAA Men's Division I",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/33651/image/dark",
+        "startTime": "02/12/2026 07:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
+          "referer": "https://gooz.aapmains.net"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_49235a63fd86"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Basketball",
+      "event_name": "Indiana Hoosiers Vs Rutgers Scarlet Knights",
+      "eventInfo": {
+        "teamA": "Indiana Hoosiers",
+        "teamB": "Rutgers Scarlet Knights",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/66358/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/86666/image",
+        "eventName": "NCAA Men's Division I",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/33651/image/dark",
+        "startTime": "02/12/2026 07:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
+          "referer": "https://gooz.aapmains.net"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_6e8a2249a336"
     },
     {
       "status": "UPCOMING",
@@ -2036,6 +2202,10 @@
           "channel_name": "SERVER TV+ HD",
           "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
           "referer": "https://gooz.aapmains.net"
+        },
+        {
+          "channel_name": "LiveZoneTV Live",
+          "stream_url": "Ok"
         }
       ],
       "isHot": false,
@@ -2059,10 +2229,129 @@
           "channel_name": "SERVER TV+ HD",
           "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
           "referer": "https://gooz.aapmains.net"
+        },
+        {
+          "channel_name": "LiveZoneTV Live",
+          "stream_url": "Ok"
         }
       ],
       "isHot": false,
       "id": "evt_9e6d86ce28b7"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Basketball",
+      "event_name": "Louisville Cardinals Vs Texas Longhorns",
+      "eventInfo": {
+        "teamA": "Louisville Cardinals",
+        "teamB": "Texas Longhorns",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/34662/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/34616/image",
+        "eventName": "NCAA Men's Division I",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/33651/image/dark",
+        "startTime": "02/12/2026 08:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
+          "referer": "https://gooz.aapmains.net"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_895482be8e40"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Basketball",
+      "event_name": "Arizona Wildcats Vs New Orleans Privateers",
+      "eventInfo": {
+        "teamA": "Arizona Wildcats",
+        "teamB": "New Orleans Privateers",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/34645/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/89140/image",
+        "eventName": "NCAA Men's Division I",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/33651/image/dark",
+        "startTime": "02/12/2026 08:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
+          "referer": "https://gooz.aapmains.net"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_9e4d3255f5d8"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Basketball",
+      "event_name": "LSU Tigers Vs Wake Forest Demon Deacons",
+      "eventInfo": {
+        "teamA": "LSU Tigers",
+        "teamB": "Wake Forest Demon Deacons",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/34600/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/34652/image",
+        "eventName": "NCAA Men's Division I",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/33651/image/dark",
+        "startTime": "02/12/2026 08:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
+          "referer": "https://gooz.aapmains.net"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_683a794101ea"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Basketball",
+      "event_name": "Virginia Tech Hokies Vs Mississippi Rebels",
+      "eventInfo": {
+        "teamA": "Virginia Tech Hokies",
+        "teamB": "Mississippi Rebels",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/87336/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/86824/image",
+        "eventName": "NCAA Men's Division I",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/33651/image/dark",
+        "startTime": "02/12/2026 08:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
+          "referer": "https://gooz.aapmains.net"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_341ee5dde378"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Basketball",
+      "event_name": "Florida Gators Vs Duke Blue Devils",
+      "eventInfo": {
+        "teamA": "Florida Gators",
+        "teamB": "Duke Blue Devils",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/41197/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/34622/image",
+        "eventName": "NCAA Men's Division I",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/33651/image/dark",
+        "startTime": "02/12/2026 08:30:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
+          "referer": "https://gooz.aapmains.net"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_e83714c38683"
     },
     {
       "status": "UPCOMING",
@@ -2082,6 +2371,10 @@
           "channel_name": "SERVER TV+ HD",
           "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
           "referer": "https://gooz.aapmains.net"
+        },
+        {
+          "channel_name": "LiveZoneTV Live",
+          "stream_url": "Ok"
         }
       ],
       "isHot": false,
@@ -2105,6 +2398,10 @@
           "channel_name": "SERVER TV+ HD",
           "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
           "referer": "https://gooz.aapmains.net"
+        },
+        {
+          "channel_name": "LiveZoneTV Live",
+          "stream_url": "Ok"
         }
       ],
       "isHot": false,
@@ -2133,6 +2430,10 @@
           "channel_name": "SERVER TV+ HD",
           "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
           "referer": "https://gooz.aapmains.net"
+        },
+        {
+          "channel_name": "LiveZoneTV Live",
+          "stream_url": "Ok"
         }
       ],
       "isHot": false,
@@ -2161,10 +2462,37 @@
           "channel_name": "SERVER TV+ HD",
           "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
           "referer": "https://gooz.aapmains.net"
+        },
+        {
+          "channel_name": "LiveZoneTV Live",
+          "stream_url": "Ok"
         }
       ],
       "isHot": false,
       "id": "evt_d29ac6886a13"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Basketball",
+      "event_name": "UCLA Bruins Vs Oregon Ducks",
+      "eventInfo": {
+        "teamA": "UCLA Bruins",
+        "teamB": "Oregon Ducks",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/34626/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/86814/image",
+        "eventName": "NCAA Men's Division I",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/33651/image/dark",
+        "startTime": "02/12/2026 09:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
+          "referer": "https://gooz.aapmains.net"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_982d4ed7f14a"
     },
     {
       "status": "UPCOMING",
@@ -2190,6 +2518,10 @@
           "channel_name": "SERVER TV+ HD",
           "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
           "referer": "https://gooz.aapmains.net"
+        },
+        {
+          "channel_name": "LiveZoneTV Live",
+          "stream_url": "Ok"
         }
       ],
       "isHot": false,
@@ -2301,23 +2633,6 @@
     {
       "status": "UPCOMING",
       "Category": "Football",
-      "event_name": "Jeonbuk Hyundai Motors Vs Gamba Osaka",
-      "eventInfo": {
-        "teamA": "Jeonbuk Hyundai Motors",
-        "teamB": "Gamba Osaka",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/6908/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3138/image",
-        "eventName": "AFC Champions League Elite",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/463/image/dark",
-        "startTime": "02/12/2026 04:00:00 PM"
-      },
-      "streams": [],
-      "isHot": false,
-      "id": "evt_8e13b4dd55aa"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
       "event_name": "Thể Công - Viettel Vs Persib Bandung",
       "eventInfo": {
         "teamA": "Thể Công - Viettel",
@@ -2335,6 +2650,28 @@
     {
       "status": "UPCOMING",
       "Category": "Football",
+      "event_name": "Jeonbuk Hyundai Motors Vs Gamba Osaka",
+      "eventInfo": {
+        "teamA": "Jeonbuk Hyundai Motors",
+        "teamB": "Gamba Osaka",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/6908/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3138/image",
+        "eventName": "AFC Champions League Elite",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/463/image/dark",
+        "startTime": "02/12/2026 04:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "LiveZoneTV Live",
+          "stream_url": "Ok"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_8e13b4dd55aa"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
       "event_name": "FC Seoul Vs Melbourne Victory",
       "eventInfo": {
         "teamA": "FC Seoul",
@@ -2345,7 +2682,12 @@
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/668/image/dark",
         "startTime": "02/12/2026 04:00:00 PM"
       },
-      "streams": [],
+      "streams": [
+        {
+          "channel_name": "LiveZoneTV Live",
+          "stream_url": "Ok"
+        }
+      ],
       "isHot": false,
       "id": "evt_a5a6558762af"
     },
@@ -2590,6 +2932,29 @@
       ],
       "isHot": false,
       "id": "evt_8d557c4ad740"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Boca Juniors Vs Club Atlético Platense",
+      "eventInfo": {
+        "teamA": "Boca Juniors",
+        "teamB": "Club Atlético Platense",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3202/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/36837/image",
+        "eventName": "Copa Argentina",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/1024/image/dark",
+        "startTime": "03/12/2026 05:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
+          "referer": "https://gooz.aapmains.net"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_55a2f7225919"
     },
     {
       "status": "UPCOMING",
@@ -8041,106 +8406,6 @@
     {
       "status": "ENDED",
       "Category": "Basketball",
-      "event_name": "Detroit Pistons Vs Denver Nuggets",
-      "eventInfo": {
-        "teamA": "Detroit Pistons",
-        "teamB": "Denver Nuggets",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3424/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3417/image",
-        "eventName": "NBA",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "01/12/2026 06:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "SD STREAM",
-          "stream_url": "http://193.47.62.59/hls/JJIIIA.m3u8"
-        },
-        {
-          "channel_name": "LiveZoneTV Live",
-          "stream_url": "https:\\/\\/chatgpt.hereisman.net\\/playlist\\/61540\\/load-playlist"
-        },
-        {
-          "channel_name": "LiveZoneTV Live",
-          "stream_url": "https://live-pull.aisports.mobi/moviebox/3335387980671378472/playlist.m3u8?sign=0f5d00d11648c5b0993e7041c953dd64&t=1796035365"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_66e98aa23d6d"
-    },
-    {
-      "status": "ENDED",
-      "Category": "Basketball",
-      "event_name": "Charlotte Hornets Vs Washington Wizards",
-      "eventInfo": {
-        "teamA": "Charlotte Hornets",
-        "teamB": "Washington Wizards",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3430/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3431/image",
-        "eventName": "NBA",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "01/12/2026 06:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "SD STREAM",
-          "stream_url": "http://193.47.62.44/hls/JJIII.m3u8"
-        },
-        {
-          "channel_name": "LiveZoneTV Live",
-          "stream_url": "https:\\/\\/chatgpt.hereisman.net\\/playlist\\/61538\\/load-playlist"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_14f39a1db0e7"
-    },
-    {
-      "status": "ENDED",
-      "Category": "Hockey",
-      "event_name": "Toronto Maple Leafs Vs Philadelphia Flyers",
-      "eventInfo": {
-        "teamA": "Toronto Maple Leafs",
-        "teamB": "Philadelphia Flyers",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3693/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3699/image",
-        "eventName": "NHL",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
-        "startTime": "01/12/2026 06:30:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "LiveZoneTV Live",
-          "stream_url": "Ok"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_1a2dbbb35239"
-    },
-    {
-      "status": "ENDED",
-      "Category": "Hockey",
-      "event_name": "Winnipeg Jets Vs Chicago Blackhawks",
-      "eventInfo": {
-        "teamA": "Winnipeg Jets",
-        "teamB": "Chicago Blackhawks",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3676/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3681/image",
-        "eventName": "NHL",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
-        "startTime": "01/12/2026 06:30:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "LiveZoneTV Live",
-          "stream_url": "Ok"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_359abb8e5f8e"
-    },
-    {
-      "status": "ENDED",
-      "Category": "Basketball",
       "event_name": "Dallas Mavericks Vs Boston Celtics",
       "eventInfo": {
         "teamA": "Dallas Mavericks",
@@ -8163,10 +8428,6 @@
           "stream_url": "http://193.47.62.44/hls/JJIIIAAAQ.m3u8",
           "referer": "http://www.fawanews.sc/",
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
-        },
-        {
-          "channel_name": "LiveZoneTV Live",
-          "stream_url": "Ok"
         }
       ],
       "isHot": false,
@@ -8197,10 +8458,6 @@
           "stream_url": "http://193.47.62.59/hls/JJIIIAAAQQ.m3u8",
           "referer": "http://www.fawanews.sc/",
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
-        },
-        {
-          "channel_name": "LiveZoneTV Live",
-          "stream_url": "Ok"
         }
       ],
       "isHot": false,
@@ -8398,10 +8655,6 @@
           "stream_url": "http://193.47.62.59/hls/3FFF.m3u8",
           "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
           "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
-        },
-        {
-          "channel_name": "LiveZoneTV Live",
-          "stream_url": "Ok"
         }
       ],
       "isHot": false,
@@ -8459,14 +8712,33 @@
           "channel_name": "SERVER TV+ HD",
           "stream_url": "https://chatgpt.hereisman.net/playlist/61562/load-playlist-multi?&.m3u8",
           "referer": "https://gooz.aapmains.net"
-        },
-        {
-          "channel_name": "LiveZoneTV Live",
-          "stream_url": "Ok"
         }
       ],
       "isHot": false,
       "id": "evt_8ef77852b04d"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Basketball",
+      "event_name": "Sacramento Kings Vs New Orleans Pelicans",
+      "eventInfo": {
+        "teamA": "Sacramento Kings",
+        "teamB": "New Orleans Pelicans",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3413/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/5539/image",
+        "eventName": "NBA",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "01/12/2026 09:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/61563/load-playlist-multi?&.m3u8",
+          "referer": "https://gooz.aapmains.net"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_e503dc42c807"
     }
   ]
 }
