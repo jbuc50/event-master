@@ -1,11 +1,11 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "08:00:37 AM 01-12-2026",
+  "last_update_time": "08:10:18 AM 01-12-2026",
   "total_matches": 345,
   "live_match": 20,
-  "upcoming_match": 265,
-  "ended_match": 60,
+  "upcoming_match": 264,
+  "ended_match": 61,
   "matches": [
     {
       "status": "LIVE",
@@ -438,30 +438,6 @@
       ],
       "isHot": false,
       "id": "evt_b00a1ae1d209"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Basketball",
-      "event_name": "Chile Vs Dominican Republic",
-      "eventInfo": {
-        "teamA": "Chile",
-        "teamB": "Dominican Republic",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/164502/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/36223/image",
-        "eventName": "FIBA World Cup Qualification, Americas",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/10461/image/dark",
-        "startTime": "01/12/2026 04:40:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "http://193.47.62.41/hls/jjjjAAAA.m3u8",
-          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
-          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_17b1daf71047"
     },
     {
       "status": "LIVE",
@@ -1054,7 +1030,7 @@
       "id": "evt_8ef77852b04d"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Basketball",
       "event_name": "Sacramento Kings Vs New Orleans Pelicans",
       "eventInfo": {
@@ -8799,6 +8775,30 @@
       ],
       "isHot": false,
       "id": "evt_2c348f9ee3fa"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Basketball",
+      "event_name": "Chile Vs Dominican Republic",
+      "eventInfo": {
+        "teamA": "Chile",
+        "teamB": "Dominican Republic",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/164502/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/36223/image",
+        "eventName": "FIBA World Cup Qualification, Americas",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/10461/image/dark",
+        "startTime": "01/12/2026 04:40:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "http://193.47.62.41/hls/jjjjAAAA.m3u8",
+          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
+          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_17b1daf71047"
     }
   ]
 }
