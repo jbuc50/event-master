@@ -1,11 +1,11 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "05:30:23 PM 02-12-2026",
-  "total_matches": 302,
-  "live_match": 12,
-  "upcoming_match": 245,
-  "ended_match": 45,
+  "last_update_time": "05:40:18 PM 02-12-2026",
+  "total_matches": 303,
+  "live_match": 13,
+  "upcoming_match": 244,
+  "ended_match": 46,
   "matches": [
     {
       "status": "LIVE",
@@ -225,30 +225,6 @@
       ],
       "isHot": false,
       "id": "evt_71cff774ddc9"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Basketball",
-      "event_name": "Adelaide 36ers Vs South East Melbourne Phoenix",
-      "eventInfo": {
-        "teamA": "Adelaide 36ers",
-        "teamB": "South East Melbourne Phoenix",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3612/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/325629/image",
-        "eventName": "NBL",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/1524/image/dark",
-        "startTime": "02/12/2026 02:30:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "LOW QUALITY (USE VPN)",
-          "stream_url": "http://193.47.62.41/hls/FUUUU.m3u8",
-          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
-          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_f67b6acd9d61"
     },
     {
       "status": "LIVE",
@@ -592,6 +568,81 @@
     },
     {
       "status": "LIVE",
+      "Category": "Football",
+      "event_name": "Eskişehir Anadolu Spor Faaliyetleri Vs Samsunspor",
+      "eventInfo": {
+        "teamA": "Eskişehir Anadolu Spor Faaliyetleri",
+        "teamB": "Samsunspor",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/485450/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3053/image",
+        "eventName": "Türkiye Kupası",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/96/image/dark",
+        "startTime": "02/12/2026 05:00:00 PM"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_61415632a41c"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "Port FC Vs Kashima Antlers",
+      "eventInfo": {
+        "teamA": "Port FC",
+        "teamB": "Kashima Antlers",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/40661/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3134/image",
+        "eventName": "AFC Champions League Elite",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/463/image/dark",
+        "startTime": "02/12/2026 06:15:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "BeIN2 SPORTS FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd",
+          "drm_key": "0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8"
+        },
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://file.genoads.com/ch1.m3u8"
+        },
+        {
+          "channel_name": "LiveZoneTV Live",
+          "stream_url": "Ok"
+        },
+        {
+          "channel_name": "Server - 1",
+          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel1.flv",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel1/off-tvc?is_off_add=false",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "Server - 2",
+          "stream_url": "https://live2.streamhaulcdn.com/livecdn/channel-1.flv?auth_key=3000001796199931-0-0-2293cef5737ba80ccc1ab514a215da39",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1/off-tvc?is_off_add=false",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "Server - 3",
+          "stream_url": "https://pull.niur.live/live/stream-9912127_lhd.m3u8?txSecret=ba5001821ae5500e172e8167adb94b0f&txTime=6b1027ed",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "Server - 4",
+          "stream_url": "https://pull.niur.live/live/stream-387694_lhd.m3u8?txSecret=c4160592dbc01e508b314bc9be6398db&txTime=6b10413e",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "Server - 5",
+          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel2.m3u8",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_387bd7c719e6"
+    },
+    {
+      "status": "LIVE",
       "Category": "Cricket",
       "event_name": "Abu Dhabi Knight Riders Vs Desert Vipers",
       "eventInfo": {
@@ -636,37 +687,6 @@
       ],
       "id": "evt_cf35b2ee66fb",
       "isHot": false
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Port FC Vs Kashima Antlers",
-      "eventInfo": {
-        "teamA": "Port FC",
-        "teamB": "Kashima Antlers",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/40661/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3134/image",
-        "eventName": "AFC Champions League Elite",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/463/image/dark",
-        "startTime": "02/12/2026 06:15:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "BeIN2 SPORTS FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd",
-          "drm_key": "0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8"
-        },
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://file.genoads.com/ch1.m3u8"
-        },
-        {
-          "channel_name": "LiveZoneTV Live",
-          "stream_url": "Ok"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_387bd7c719e6"
     },
     {
       "status": "UPCOMING",
@@ -7823,6 +7843,30 @@
       ],
       "isHot": false,
       "id": "evt_37b55c6dcbc7"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Basketball",
+      "event_name": "Adelaide 36ers Vs South East Melbourne Phoenix",
+      "eventInfo": {
+        "teamA": "Adelaide 36ers",
+        "teamB": "South East Melbourne Phoenix",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3612/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/325629/image",
+        "eventName": "NBL",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/1524/image/dark",
+        "startTime": "02/12/2026 02:30:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "LOW QUALITY (USE VPN)",
+          "stream_url": "http://193.47.62.41/hls/FUUUU.m3u8",
+          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
+          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_f67b6acd9d61"
     }
   ]
 }
