@@ -1,11 +1,11 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "04:00:32 AM 03-12-2026",
+  "last_update_time": "04:10:20 AM 03-12-2026",
   "total_matches": 386,
   "live_match": 29,
-  "upcoming_match": 302,
-  "ended_match": 55,
+  "upcoming_match": 301,
+  "ended_match": 56,
   "matches": [
     {
       "status": "LIVE",
@@ -850,34 +850,6 @@
     },
     {
       "status": "LIVE",
-      "Category": "Tennis",
-      "event_name": "ISCHGL Vs ISCHGL",
-      "eventInfo": {
-        "teamA": "ISCHGL",
-        "teamB": "ISCHGL",
-        "teamAFlag": "https://yt3.googleusercontent.com/L3K9h7RHERpnPxm2DuE6ulnDMsAd3aeS74qwrK-j5O6baCJdYPOVmpgp5gqcn2CNVq_7JhVY49s=s900-c-k-c0x00ffffff-no-rj",
-        "teamBFlag": "https://yt3.googleusercontent.com/L3K9h7RHERpnPxm2DuE6ulnDMsAd3aeS74qwrK-j5O6baCJdYPOVmpgp5gqcn2CNVq_7JhVY49s=s900-c-k-c0x00ffffff-no-rj",
-        "eventName": "ISCHGL Trophy",
-        "event_logo": "https://tennis.silvretta.at/clubs/2688/pages/11d35014882c438164ee5a0d5ec9c53c2a1b0a17.jpg",
-        "startTime": "03/12/2026 12:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "SKY TENNIS DE AQ",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ymojggb3li/out/v1/4e528b82e63f499c886b3a34e89eaf9b/cenc.mpd",
-          "drm_key": "e8d550a86ee5c31e6b62f5fa287db43d:11184b37c42d384033b966dbea535b4f"
-        },
-        {
-          "channel_name": "TENNIS TV AQ",
-          "stream_url": "https://hoast-plm.shop/playztv/links.php?id=tennistv1.mpd",
-          "drm_key": "2b8cd782fe332547063317b3f58de936:98c9c8f4e23e3a7a083d26857d5881ab"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_207ef2358fa2"
-    },
-    {
-      "status": "LIVE",
       "Category": "Football",
       "event_name": "EPL Goal Rush Vs EPL Goal Rush",
       "eventInfo": {
@@ -1559,6 +1531,39 @@
     {
       "status": "LIVE",
       "Category": "Football",
+      "event_name": "Boca Juniors Vs Club Atlético Platense",
+      "eventInfo": {
+        "teamA": "Boca Juniors",
+        "teamB": "Club Atlético Platense",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3202/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/36837/image",
+        "eventName": "Copa Argentina",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/1024/image/dark",
+        "startTime": "03/12/2026 05:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "HD QUALITY",
+          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel19.m3u8",
+          "referer": "https://soco.domainkqt.cc/"
+        },
+        {
+          "channel_name": "HD QUALITY  2",
+          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel19.m3u8?",
+          "referer": "https://xlz.domainkqt.cc/"
+        },
+        {
+          "channel_name": "BACKUP TV",
+          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel1.m3u8?",
+          "referer": "https://xlz.domainkqt.cc/"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_55a2f7225919"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
       "event_name": "Eintracht Vs Dortmund",
       "eventInfo": {
         "teamA": "Eintracht",
@@ -1847,39 +1852,6 @@
       ],
       "id": "evt_c1778a3fc741",
       "isHot": false
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Boca Juniors Vs Club Atlético Platense",
-      "eventInfo": {
-        "teamA": "Boca Juniors",
-        "teamB": "Club Atlético Platense",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3202/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/36837/image",
-        "eventName": "Copa Argentina",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/1024/image/dark",
-        "startTime": "03/12/2026 05:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "HD QUALITY",
-          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel19.m3u8",
-          "referer": "https://soco.domainkqt.cc/"
-        },
-        {
-          "channel_name": "HD QUALITY  2",
-          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel19.m3u8?",
-          "referer": "https://xlz.domainkqt.cc/"
-        },
-        {
-          "channel_name": "BACKUP TV",
-          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel1.m3u8?",
-          "referer": "https://xlz.domainkqt.cc/"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_55a2f7225919"
     },
     {
       "status": "UPCOMING",
@@ -2295,6 +2267,12 @@
         {
           "channel_name": "LiveZoneTV Live",
           "stream_url": "Ok"
+        },
+        {
+          "channel_name": "Server - 1",
+          "stream_url": "https://live1.quickscoreboardz.com/live/channel14.flv?wsSecret=8372ed3ffa0d61b1a5cd0adb8aed8520&wsABSTime=1796289643",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel14/off-tvc?is_off_add=false",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
         }
       ],
       "isHot": false,
@@ -2501,7 +2479,8 @@
         {
           "channel_name": "PREMIERER5 FHD",
           "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/1obktrybht/out/v1/08265453c8f64d9fbeb3cf43764403a8/cenc.mpd",
-          "drm_key": "332f62eb3cae824e98a4124da29a7d31:d1698cda3d040f9051125a61745b596b"
+          "drm_key": "332f62eb3cae824e98a4124da29a7d31:d1698cda3d040f9051125a61745b596b",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
         },
         {
           "channel_name": "PREMIERE SPORTS FHD",
@@ -2513,6 +2492,18 @@
         {
           "channel_name": "LiveZoneTV Live",
           "stream_url": "Ok"
+        },
+        {
+          "channel_name": "Server - 1",
+          "stream_url": "https://live1.quickscoreboardz.com/live/channel12.flv?wsSecret=ae5f0b37f6458681527f77577a3e55da&wsABSTime=1796289901",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel12/off-tvc?is_off_add=false",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "Server - 2",
+          "stream_url": "https://live2.streamhaulcdn.com/livecdn/channel-12.flv?auth_key=3000001796246706-0-0-a5d4acdb4e697e20054d8e2696d51d33",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-12/off-tvc?is_off_add=false",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
         }
       ],
       "isHot": false,
@@ -2541,11 +2532,18 @@
         {
           "channel_name": "PREMIERER3 FHD",
           "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/6onrfniyry/out/v1/f23069c61dbf4e00890a40b705a84079/cenc.mpd",
-          "drm_key": "d23f7433798a652a7d4f6791d9e1036c:4942eebd598b5727c5cc484cc62b52e8"
+          "drm_key": "d23f7433798a652a7d4f6791d9e1036c:4942eebd598b5727c5cc484cc62b52e8",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
         },
         {
           "channel_name": "LiveZoneTV Live",
           "stream_url": "Ok"
+        },
+        {
+          "channel_name": "Server - 1",
+          "stream_url": "https://live1.quickscoreboardz.com/live/channel13.flv?wsSecret=e46648b4b270e9ce230ec9dbc3cf768b&wsABSTime=1796289855",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel13/off-tvc?is_off_add=false",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
         }
       ],
       "isHot": false,
@@ -4134,7 +4132,26 @@
         "event_logo": "https://imagecache.365scores.com/image/upload/f_png,w_24,h_24,c_limit,q_auto:eco,dpr_2,d_Countries:Round:21.png/v11/Competitions/light/113",
         "startTime": "03/12/2026 06:30:00 AM"
       },
-      "streams": [],
+      "streams": [
+        {
+          "channel_name": "PREMIERE2 FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/oy6rp0jwmf/out/v1/580ecf12bad24979baf8dd993dce053e/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm_key": "9dc40460c93087aea84d6315f08ecb64:f69c8d4624fddff4ca89bd0b31bdc4a7"
+        },
+        {
+          "channel_name": "Server - 1",
+          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel20.flv",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel20/off-tvc?is_off_add=false",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "Server - 2",
+          "stream_url": "https://live2.streamhaulcdn.com/livecdn/channel-20.flv?auth_key=3000001796246692-0-0-a713bec9754590a6d90d4b134c8933b1",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-20/off-tvc?is_off_add=false",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        }
+      ],
       "id": "evt_0b0133f7de95",
       "isHot": false
     },
@@ -10157,6 +10174,34 @@
       ],
       "isHot": false,
       "id": "evt_6fa4d8662f66"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Tennis",
+      "event_name": "ISCHGL Vs ISCHGL",
+      "eventInfo": {
+        "teamA": "ISCHGL",
+        "teamB": "ISCHGL",
+        "teamAFlag": "https://yt3.googleusercontent.com/L3K9h7RHERpnPxm2DuE6ulnDMsAd3aeS74qwrK-j5O6baCJdYPOVmpgp5gqcn2CNVq_7JhVY49s=s900-c-k-c0x00ffffff-no-rj",
+        "teamBFlag": "https://yt3.googleusercontent.com/L3K9h7RHERpnPxm2DuE6ulnDMsAd3aeS74qwrK-j5O6baCJdYPOVmpgp5gqcn2CNVq_7JhVY49s=s900-c-k-c0x00ffffff-no-rj",
+        "eventName": "ISCHGL Trophy",
+        "event_logo": "https://tennis.silvretta.at/clubs/2688/pages/11d35014882c438164ee5a0d5ec9c53c2a1b0a17.jpg",
+        "startTime": "03/12/2026 12:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SKY TENNIS DE AQ",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ymojggb3li/out/v1/4e528b82e63f499c886b3a34e89eaf9b/cenc.mpd",
+          "drm_key": "e8d550a86ee5c31e6b62f5fa287db43d:11184b37c42d384033b966dbea535b4f"
+        },
+        {
+          "channel_name": "TENNIS TV AQ",
+          "stream_url": "https://hoast-plm.shop/playztv/links.php?id=tennistv1.mpd",
+          "drm_key": "2b8cd782fe332547063317b3f58de936:98c9c8f4e23e3a7a083d26857d5881ab"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_207ef2358fa2"
     },
     {
       "status": "ENDED",
