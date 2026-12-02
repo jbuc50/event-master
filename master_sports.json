@@ -1,10 +1,10 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "02:40:18 AM 03-12-2026",
-  "total_matches": 386,
+  "last_update_time": "02:50:17 AM 03-12-2026",
+  "total_matches": 390,
   "live_match": 42,
-  "upcoming_match": 297,
+  "upcoming_match": 301,
   "ended_match": 47,
   "matches": [
     {
@@ -4607,6 +4607,40 @@
     },
     {
       "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Italy U17 Vs Belgium U17",
+      "eventInfo": {
+        "teamA": "Italy U17",
+        "teamB": "Belgium U17",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4707/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4717/image",
+        "eventName": "U17 World Championship",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/279/image",
+        "startTime": "03/12/2026 07:00:00 PM"
+      },
+      "streams": [],
+      "id": "evt_11d2532312a0",
+      "isHot": false
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Croatia U17 Vs Argentina U17",
+      "eventInfo": {
+        "teamA": "Croatia U17",
+        "teamB": "Argentina U17",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4715/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4819/image",
+        "eventName": "U17 World Championship",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/279/image",
+        "startTime": "03/12/2026 08:00:00 PM"
+      },
+      "streams": [],
+      "id": "evt_06b2633aeb9d",
+      "isHot": false
+    },
+    {
+      "status": "UPCOMING",
       "Category": "Cricket",
       "event_name": "Abu Dhabi Knight Riders Vs Gulf Giants",
       "eventInfo": {
@@ -4654,6 +4688,40 @@
       },
       "streams": [],
       "id": "evt_9b644d29e6d1",
+      "isHot": false
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Brazil U17 Vs Morocco U17",
+      "eventInfo": {
+        "teamA": "Brazil U17",
+        "teamB": "Morocco U17",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4748/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4778/image",
+        "eventName": "U17 World Championship",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/279/image",
+        "startTime": "03/12/2026 09:00:00 PM"
+      },
+      "streams": [],
+      "id": "evt_bc15ff684ea5",
+      "isHot": false
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Spain U17 Vs Ireland U17",
+      "eventInfo": {
+        "teamA": "Spain U17",
+        "teamB": "Ireland U17",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4698/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4693/image",
+        "eventName": "U17 World Championship",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/279/image",
+        "startTime": "03/12/2026 10:00:00 PM"
+      },
+      "streams": [],
+      "id": "evt_82cfcbc3d5cf",
       "isHot": false
     },
     {
