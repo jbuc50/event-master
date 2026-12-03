@@ -1,11 +1,11 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "01:00:37 AM 04-12-2026",
+  "last_update_time": "01:10:30 AM 04-12-2026",
   "total_matches": 367,
-  "live_match": 32,
-  "upcoming_match": 280,
-  "ended_match": 55,
+  "live_match": 41,
+  "upcoming_match": 270,
+  "ended_match": 56,
   "matches": [
     {
       "status": "LIVE",
@@ -223,23 +223,6 @@
       ],
       "isHot": false,
       "id": "evt_69e5302e68e5"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Hockey",
-      "event_name": "HC Oceláři Třinec Vs HC Sparta Praha",
-      "eventInfo": {
-        "teamA": "HC Oceláři Třinec",
-        "teamB": "HC Sparta Praha",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3870/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3876/image",
-        "eventName": "Extraliga",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/237/image/dark",
-        "startTime": "03/12/2026 10:00:00 PM"
-      },
-      "streams": [],
-      "isHot": false,
-      "id": "evt_903569e140aa"
     },
     {
       "status": "LIVE",
@@ -945,28 +928,6 @@
     },
     {
       "status": "LIVE",
-      "Category": "Boxing",
-      "event_name": "GROMDA Vs GROMDA",
-      "eventInfo": {
-        "teamA": "GROMDA",
-        "teamB": "GROMDA",
-        "teamAFlag": "https://media.zawodtyper.pl/2020/07/czymjestgromdawyrozniajacy.jpg",
-        "teamBFlag": "https://media.zawodtyper.pl/2020/07/czymjestgromdawyrozniajacy.jpg",
-        "eventName": "GROMDA FIGHT CLUB 26",
-        "event_logo": "https://media.zawodtyper.pl/2020/07/czymjestgromdawyrozniajacy.jpg",
-        "startTime": "04/12/2026 01:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "LiveZoneTV FHD",
-          "stream_url": "https://messi.damitv.st/live-hls/channel/gromda-26/playlist.m3u8?tk=Qs7Wg_MbnM2lVs-dzOAlvQ&e=1788586257"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_9384a6bbabb4"
-    },
-    {
-      "status": "UPCOMING",
       "Category": "Basketball",
       "event_name": "Real Madrid Vs Barça Basket",
       "eventInfo": {
@@ -989,7 +950,7 @@
       "id": "evt_7397e7a08a0d"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Football",
       "event_name": "Fulham Vs Tottenham Hotspur",
       "eventInfo": {
@@ -1107,7 +1068,7 @@
       "id": "evt_5dca1c59bd66"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Football",
       "event_name": "Sassuolo Vs Juventus",
       "eventInfo": {
@@ -1217,7 +1178,7 @@
       "id": "evt_cdd8f08761b0"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Football",
       "event_name": "Real Jaén Vs Valencia",
       "eventInfo": {
@@ -1244,7 +1205,7 @@
       "id": "evt_0b00dcdd217e"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Football",
       "event_name": "SD Amorebieta Vs Osasuna",
       "eventInfo": {
@@ -1271,7 +1232,7 @@
       "id": "evt_1c1b4e97495f"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Football",
       "event_name": "CD Coria Vs Málaga CF",
       "eventInfo": {
@@ -1298,7 +1259,7 @@
       "id": "evt_458da6eb9c16"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Football",
       "event_name": "Real Zaragoza Vs Burgos Club de Fútbol",
       "eventInfo": {
@@ -1325,7 +1286,7 @@
       "id": "evt_e13263e13b7a"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Football",
       "event_name": "AFC Ajax Vs FC Den Bosch",
       "eventInfo": {
@@ -1363,7 +1324,7 @@
       "id": "evt_6e1b8ffb4731"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Basketball",
       "event_name": "Kosner Baskonia Vs Maccabi Tel Aviv",
       "eventInfo": {
@@ -1386,7 +1347,7 @@
       "id": "evt_a83526f72747"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Basketball",
       "event_name": "Virtus Bologna Vs KK Partizan Mozzart Bet",
       "eventInfo": {
@@ -1407,6 +1368,28 @@
       ],
       "isHot": false,
       "id": "evt_35dfbb62bac4"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Boxing",
+      "event_name": "GROMDA Vs GROMDA",
+      "eventInfo": {
+        "teamA": "GROMDA",
+        "teamB": "GROMDA",
+        "teamAFlag": "https://media.zawodtyper.pl/2020/07/czymjestgromdawyrozniajacy.jpg",
+        "teamBFlag": "https://media.zawodtyper.pl/2020/07/czymjestgromdawyrozniajacy.jpg",
+        "eventName": "GROMDA FIGHT CLUB 26",
+        "event_logo": "https://media.zawodtyper.pl/2020/07/czymjestgromdawyrozniajacy.jpg",
+        "startTime": "04/12/2026 01:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "LiveZoneTV FHD",
+          "stream_url": "https://messi.damitv.st/live-hls/channel/gromda-26/playlist.m3u8?tk=Qs7Wg_MbnM2lVs-dzOAlvQ&e=1788586257"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_9384a6bbabb4"
     },
     {
       "status": "UPCOMING",
@@ -8959,6 +8942,23 @@
       ],
       "isHot": false,
       "id": "evt_49abd9687f9e"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Hockey",
+      "event_name": "HC Oceláři Třinec Vs HC Sparta Praha",
+      "eventInfo": {
+        "teamA": "HC Oceláři Třinec",
+        "teamB": "HC Sparta Praha",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3870/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3876/image",
+        "eventName": "Extraliga",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/237/image/dark",
+        "startTime": "03/12/2026 10:00:00 PM"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_903569e140aa"
     },
     {
       "status": "ENDED",
