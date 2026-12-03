@@ -1,10 +1,10 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "10:00:32 PM 03-12-2026",
-  "total_matches": 365,
-  "live_match": 16,
-  "upcoming_match": 291,
+  "last_update_time": "10:10:18 PM 03-12-2026",
+  "total_matches": 369,
+  "live_match": 21,
+  "upcoming_match": 290,
   "ended_match": 58,
   "matches": [
     {
@@ -336,16 +336,15 @@
       },
       "streams": [
         {
+          "channel_name": "WILLOW FHD",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lcnbgry9or/out/v1/67867fd15e4c400db437613d14c39465/cenc.mpd",
+          "drm_key": "1543886211c5b937ae3ab6d8b76d312f:9376e065f14fada72557838d5cbb7002"
+        },
+        {
           "channel_name": "TNT2UK SPORTS FHD",
           "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd",
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
           "drm_key": "f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b"
-        },
-        {
-          "channel_name": "FANCODE FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/b3b3fkmrbl/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "drm_key": "82dfca238e8c4b430a3269db71965db9:a00b28caf4ac628e77a553d440c0ddca"
         },
         {
           "channel_name": "FANCODE2 FHD",
@@ -354,8 +353,19 @@
           "drm_key": "1994b1df7dfd2e8a8d7b9bf3fb900285:22a1444b3da18e139191665b3d652835"
         },
         {
+          "channel_name": "FANCODE FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/b3b3fkmrbl/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "drm_key": "82dfca238e8c4b430a3269db71965db9:a00b28caf4ac628e77a553d440c0ddca"
+        },
+        {
           "channel_name": "UNITE8 HIN HD",
           "stream_url": "http://103.205.132.29:8081/Unite8-sports-1/index.m3u8"
+        },
+        {
+          "channel_name": "WILLOW ALT",
+          "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/lcnbgry9or/out/v1/67867fd15e4c400db437613d14c39465/cenc.mpd",
+          "drm_key": "1543886211c5b937ae3ab6d8b76d312f:9376e065f14fada72557838d5cbb7002"
         }
       ],
       "isHot": false,
@@ -446,10 +456,10 @@
           "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel24.m3u8"
         },
         {
-          "channel_name": "SD STREAM",
+          "channel_name": "LOW QUALITY (USE VPN)",
           "stream_url": "http://193.47.62.44/hls/vvvv.m3u8",
           "referer": "http://www.fawanews.sc/",
-          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
         },
         {
           "channel_name": "Server - 1",
@@ -496,8 +506,10 @@
           "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel16.m3u8"
         },
         {
-          "channel_name": "SD STREAM",
-          "stream_url": "http://193.47.62.44/hls/vvvvA.m3u8"
+          "channel_name": "LOW QUALITY (USE VPN)",
+          "stream_url": "http://193.47.62.44/hls/vvvvA.m3u8",
+          "referer": "http://www.fawanews.sc/",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
         }
       ],
       "isHot": false,
@@ -530,6 +542,11 @@
           "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
         },
         {
+          "channel_name": "SPORTV2 BR+ FHD",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/4yiko4it8k/out/v1/b77dd424c745443aba2f3f88d418f797/cenc-sd.mpd",
+          "drm_key": "9009b7189e3e68cc09d17811f2beb55a:dd3f96a94c909da48ff40c92aabf8cf3"
+        },
+        {
           "channel_name": "ARABIC HD",
           "stream_url": "https://promaxsimo.publicvm.com/my/111/index.m3u8",
           "referer": "https://p.korax90.co/origin=https://p.korax90.co"
@@ -540,8 +557,10 @@
           "referer": "https://xlz.domainkqt.cc/"
         },
         {
-          "channel_name": "SD STREAM",
-          "stream_url": "http://193.47.62.41/hls/FIII.m3u8"
+          "channel_name": "LOW QUALITY (USE VPN)",
+          "stream_url": "http://193.47.62.41/hls/FIII.m3u8",
+          "referer": "http://www.fawanews.sc/",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
         },
         {
           "channel_name": "TSN SPORTS - AQ",
@@ -659,6 +678,23 @@
     },
     {
       "status": "LIVE",
+      "Category": "Handball",
+      "event_name": "Türkiye Vs Greece",
+      "eventInfo": {
+        "teamA": "Türkiye",
+        "teamB": "Greece",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/38457/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/35397/image",
+        "eventName": "European Championship Women",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/63/image/dark",
+        "startTime": "03/12/2026 09:30:00 PM"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_5ec492534e51"
+    },
+    {
+      "status": "LIVE",
       "Category": "Football",
       "event_name": "Spain U17 Vs Ireland U17",
       "eventInfo": {
@@ -686,6 +722,12 @@
           "channel_name": "HD QUALITY TV",
           "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel15.m3u8?",
           "referer": "https://xlz.domainkqt.cc/"
+        },
+        {
+          "channel_name": "LOW QUALITY (USE VPN)",
+          "stream_url": "http://193.47.62.44/hls/jtttaaa.m3u8",
+          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
+          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
         },
         {
           "channel_name": "D Sports ES - AQ",
@@ -718,10 +760,105 @@
           "channel_name": "Server - 5",
           "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel15.m3u8",
           "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "TUDN MEXICO - aq",
+          "stream_url": "https://otte.cache.aiv-cdn.net/gru-nitro/live/clients/dash/enc/o2vy4aahsh/out/v1/e293c932745a44dcaf897573dfc53532/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm_key": "763ce1ebcaf23502c8cf357c6ef423e1:0c5e6c0820a1ea28753721db00272411"
         }
       ],
       "isHot": false,
       "id": "evt_82cfcbc3d5cf"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "Aris Limassol Vs ALS Omonia",
+      "eventInfo": {
+        "teamA": "Aris Limassol",
+        "teamB": "ALS Omonia",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3397/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/389259/image",
+        "eventName": "Cyprus League by Stoiximan",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/171/image/dark",
+        "startTime": "03/12/2026 10:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "http://193.47.62.59/hls/KKKK.m3u8",
+          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
+          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_49abd9687f9e"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Hockey",
+      "event_name": "HC Oceláři Třinec Vs HC Sparta Praha",
+      "eventInfo": {
+        "teamA": "HC Oceláři Třinec",
+        "teamB": "HC Sparta Praha",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3870/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3876/image",
+        "eventName": "Extraliga",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/237/image/dark",
+        "startTime": "03/12/2026 10:00:00 PM"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_903569e140aa"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "Enosis Neon Ypsona FC Vs Nea Salamina Famagusta",
+      "eventInfo": {
+        "teamA": "Enosis Neon Ypsona FC",
+        "teamB": "Nea Salamina Famagusta",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/329409/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3399/image",
+        "eventName": "Cyprus League by Stoiximan",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/171/image/dark",
+        "startTime": "03/12/2026 11:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "http://193.47.62.59/hls/KKKKA.m3u8",
+          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
+          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_7ab9571a879e"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "Omonia Nicosia Vs Pafos FC",
+      "eventInfo": {
+        "teamA": "Omonia Nicosia",
+        "teamB": "Pafos FC",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3395/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/171626/image",
+        "eventName": "Cyprus League by Stoiximan",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/171/image/dark",
+        "startTime": "03/12/2026 11:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "http://193.47.62.59/hls/KKKKAA.m3u8",
+          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
+          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_abb8a15b013f"
     },
     {
       "status": "LIVE",
@@ -2271,29 +2408,6 @@
       ],
       "isHot": false,
       "id": "evt_c4e10ab9664c"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Basketball",
-      "event_name": "NBA Jelenia Góra U17 Vs Patrioti Levice Academy U17",
-      "eventInfo": {
-        "teamA": "NBA Jelenia Góra U17",
-        "teamB": "Patrioti Levice Academy U17",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/1305041/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/1305044/image",
-        "eventName": "U17 CEYBL",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/39656/image/dark",
-        "startTime": "04/12/2026 05:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
-          "referer": "https://gooz.aapmains.net"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_56213b449dfc"
     },
     {
       "status": "UPCOMING",
