@@ -1,11 +1,11 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "12:30:21 PM 03-12-2026",
-  "total_matches": 388,
-  "live_match": 3,
-  "upcoming_match": 307,
-  "ended_match": 78,
+  "last_update_time": "12:40:17 PM 03-12-2026",
+  "total_matches": 392,
+  "live_match": 2,
+  "upcoming_match": 311,
+  "ended_match": 79,
   "matches": [
     {
       "status": "LIVE",
@@ -137,29 +137,6 @@
       ],
       "isHot": false,
       "id": "evt_0a510c4c4bb5"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Basketball",
-      "event_name": "USC Trojans Vs Washington Huskies",
-      "eventInfo": {
-        "teamA": "USC Trojans",
-        "teamB": "Washington Huskies",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/34647/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/34612/image",
-        "eventName": "NCAA Men's Division I",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/33651/image/dark",
-        "startTime": "03/12/2026 09:30:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/61722/load-playlist-multi?&.m3u8",
-          "referer": "https://gooz.aapmains.net"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_bb4c55ac7f6d"
     },
     {
       "status": "UPCOMING",
@@ -1919,6 +1896,23 @@
     },
     {
       "status": "UPCOMING",
+      "Category": "Basketball",
+      "event_name": "New Zealand Breakers Vs Melbourne United",
+      "eventInfo": {
+        "teamA": "New Zealand Breakers",
+        "teamB": "Melbourne United",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/122090/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3608/image",
+        "eventName": "NBL",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/1524/image/dark",
+        "startTime": "04/12/2026 12:30:00 PM"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_260222d459cd"
+    },
+    {
+      "status": "UPCOMING",
       "Category": "Motorsports",
       "event_name": "MotorGP Vs MotorGP",
       "eventInfo": {
@@ -1975,6 +1969,23 @@
       ],
       "isHot": false,
       "id": "evt_2bafd7bb42cf"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Basketball",
+      "event_name": "Illawarra Hawks Vs Sydney Kings",
+      "eventInfo": {
+        "teamA": "Illawarra Hawks",
+        "teamB": "Sydney Kings",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3613/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3614/image",
+        "eventName": "NBL",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/1524/image/dark",
+        "startTime": "04/12/2026 02:30:00 PM"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_fbe551802271"
     },
     {
       "status": "UPCOMING",
@@ -2438,6 +2449,50 @@
       ],
       "isHot": false,
       "id": "evt_642bd8c629e5"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Basketball",
+      "event_name": "Cairns Taipans Vs South East Melbourne Phoenix",
+      "eventInfo": {
+        "teamA": "Cairns Taipans",
+        "teamB": "South East Melbourne Phoenix",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3604/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/325629/image",
+        "eventName": "NBL",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/1524/image/dark",
+        "startTime": "05/12/2026 12:30:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://file.genoads.com/ch1.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_a5eb49e21bc6"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Basketball",
+      "event_name": "Adelaide 36ers Vs Tasmania Jackjumpers",
+      "eventInfo": {
+        "teamA": "Adelaide 36ers",
+        "teamB": "Tasmania Jackjumpers",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3612/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/400450/image",
+        "eventName": "NBL",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/1524/image/dark",
+        "startTime": "05/12/2026 02:30:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://file.genoads.com/ch1.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_56937516671b"
     },
     {
       "status": "UPCOMING",
@@ -9450,6 +9505,29 @@
       ],
       "isHot": false,
       "id": "evt_eab24f351eab"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Basketball",
+      "event_name": "USC Trojans Vs Washington Huskies",
+      "eventInfo": {
+        "teamA": "USC Trojans",
+        "teamB": "Washington Huskies",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/34647/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/34612/image",
+        "eventName": "NCAA Men's Division I",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/33651/image/dark",
+        "startTime": "03/12/2026 09:30:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/61722/load-playlist-multi?&.m3u8",
+          "referer": "https://gooz.aapmains.net"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_bb4c55ac7f6d"
     }
   ]
 }
