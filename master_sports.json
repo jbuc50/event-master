@@ -1,10 +1,10 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "05:30:26 PM 03-12-2026",
+  "last_update_time": "05:40:20 PM 03-12-2026",
   "total_matches": 368,
-  "live_match": 10,
-  "upcoming_match": 311,
+  "live_match": 13,
+  "upcoming_match": 308,
   "ended_match": 47,
   "matches": [
     {
@@ -225,10 +225,6 @@
           "stream_url": "http://193.47.62.41/hls/QNNNQ.m3u8",
           "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
           "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
-        },
-        {
-          "channel_name": "LiveZoneTV Live",
-          "stream_url": "Ok"
         }
       ],
       "isHot": false,
@@ -524,6 +520,96 @@
     {
       "status": "LIVE",
       "Category": "Football",
+      "event_name": "Kitchee SC Vs Kuching City",
+      "eventInfo": {
+        "teamA": "Kitchee SC",
+        "teamB": "Kuching City",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/42199/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/338334/image",
+        "eventName": "AFC Champions League Two",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/668/image/dark",
+        "startTime": "03/12/2026 06:15:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel6.m3u8?",
+          "referer": "https://xlz.domainkqt.cc/"
+        },
+        {
+          "channel_name": "LOW QUALITY (USE VPN)",
+          "stream_url": "http://193.47.62.41/hls/TTTTAAAA.m3u8",
+          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
+          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "LiveZoneTV Live",
+          "stream_url": "Ok"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_38a4b4083477"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "Phnom Penh Crown Vs Gangwon FC",
+      "eventInfo": {
+        "teamA": "Phnom Penh Crown",
+        "teamB": "Gangwon FC",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/35605/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/34220/image",
+        "eventName": "AFC Champions League Two",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/668/image/dark",
+        "startTime": "03/12/2026 06:15:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel1.m3u8?",
+          "referer": "https://xlz.domainkqt.cc/"
+        },
+        {
+          "channel_name": "LOW QUALITY (USE VPN)",
+          "stream_url": "http://193.47.62.41/hls/TTTTAAAAA.m3u8",
+          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
+          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "LiveZoneTV Live",
+          "stream_url": "Ok"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_c3c66d78c751"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "Eyüpspor Vs Muş Spor Kulübü",
+      "eventInfo": {
+        "teamA": "Eyüpspor",
+        "teamB": "Muş Spor Kulübü",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/7040/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/422063/image",
+        "eventName": "Türkiye Kupası",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/96/image/dark",
+        "startTime": "03/12/2026 06:30:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "http://193.47.62.41/hls/TTTTAAAAAqQQ.m3u8",
+          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
+          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_c58438e99abb"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
       "event_name": "Lion City Vs Tai Po FC",
       "eventInfo": {
         "teamA": "Lion City",
@@ -567,96 +653,6 @@
       ],
       "id": "evt_1a276c0c4f78",
       "isHot": false
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Kitchee SC Vs Kuching City",
-      "eventInfo": {
-        "teamA": "Kitchee SC",
-        "teamB": "Kuching City",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/42199/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/338334/image",
-        "eventName": "AFC Champions League Two",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/668/image/dark",
-        "startTime": "03/12/2026 06:15:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel6.m3u8?",
-          "referer": "https://xlz.domainkqt.cc/"
-        },
-        {
-          "channel_name": "LOW QUALITY (USE VPN)",
-          "stream_url": "http://193.47.62.41/hls/TTTTAAAA.m3u8",
-          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
-          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
-        },
-        {
-          "channel_name": "LiveZoneTV Live",
-          "stream_url": "Ok"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_38a4b4083477"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Phnom Penh Crown Vs Gangwon FC",
-      "eventInfo": {
-        "teamA": "Phnom Penh Crown",
-        "teamB": "Gangwon FC",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/35605/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/34220/image",
-        "eventName": "AFC Champions League Two",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/668/image/dark",
-        "startTime": "03/12/2026 06:15:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel1.m3u8?",
-          "referer": "https://xlz.domainkqt.cc/"
-        },
-        {
-          "channel_name": "LOW QUALITY (USE VPN)",
-          "stream_url": "http://193.47.62.41/hls/TTTTAAAAA.m3u8",
-          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
-          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
-        },
-        {
-          "channel_name": "LiveZoneTV Live",
-          "stream_url": "Ok"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_c3c66d78c751"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Eyüpspor Vs Muş Spor Kulübü",
-      "eventInfo": {
-        "teamA": "Eyüpspor",
-        "teamB": "Muş Spor Kulübü",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/7040/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/422063/image",
-        "eventName": "Türkiye Kupası",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/96/image/dark",
-        "startTime": "03/12/2026 06:30:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "http://193.47.62.41/hls/TTTTAAAAAqQQ.m3u8",
-          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
-          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_c58438e99abb"
     },
     {
       "status": "UPCOMING",
