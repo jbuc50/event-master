@@ -1,11 +1,11 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "07:30:24 PM 04-12-2026",
+  "last_update_time": "07:40:17 PM 04-12-2026",
   "total_matches": 463,
   "live_match": 33,
-  "upcoming_match": 352,
-  "ended_match": 78,
+  "upcoming_match": 351,
+  "ended_match": 79,
   "matches": [
     {
       "status": "LIVE",
@@ -25,6 +25,12 @@
           "channel_name": "WILLOW FHD",
           "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/onvhgu8qdz/out/v1/7d360f6bc3004e8885e23e795c8caa80/cenc.mpd",
           "drm_key": "2b389be4a8512cb11cd5d14711717773:47152da11c56151a05e42e5e6eddb1ee"
+        },
+        {
+          "channel_name": "EURO SPORTS - FHD",
+          "stream_url": "https://wbd.skandha.tv/EuroSport_HD/EuroSport_HD.isml/.mpd",
+          "drm_key": "12ed56d780abcfebcd23aa27e4ac5015:6784567890abcfebcd23aa27e4ac2814",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
         },
         {
           "channel_name": "A SPORTS HD",
@@ -77,12 +83,6 @@
         {
           "channel_name": "TAPMAD - AQ",
           "stream_url": "https://serieAleague.akamaized.net/hls/live/2107107/A1@25853-tapmad/master.m3u8"
-        },
-        {
-          "channel_name": "EURO SPORTS - AQ",
-          "stream_url": "https://wbd.skandha.tv/EuroSport_HD/EuroSport_HD.isml/.mpd",
-          "drm_key": "12ed56d780abcfebcd23aa27e4ac5015:6784567890abcfebcd23aa27e4ac2814",
-          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
         },
         {
           "channel_name": "WILLOW S2 - AQ",
@@ -469,52 +469,6 @@
     {
       "status": "LIVE",
       "Category": "Football",
-      "event_name": "TRA United SC Vs Polisi Tanzania FC",
-      "eventInfo": {
-        "teamA": "TRA United SC",
-        "teamB": "Polisi Tanzania FC",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/380759/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/327300/image",
-        "eventName": "Tanzanian Premier League",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/2353/image/dark",
-        "startTime": "04/12/2026 05:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://file.genoads.com/ch1.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_fe5b7d1423ee"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Football",
-      "event_name": "Türkiye Vs Cameroon",
-      "eventInfo": {
-        "teamA": "Türkiye",
-        "teamB": "Cameroon",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/38104/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/69218/image",
-        "eventName": "International Friendly Games Women",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/852/image/dark",
-        "startTime": "04/12/2026 05:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "http://193.47.62.41/hls/JJ777.m3u8",
-          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
-          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_74938712a39d"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Football",
       "event_name": "Odisha FC Vs Bengaluru FC",
       "eventInfo": {
         "teamA": "Odisha FC",
@@ -531,6 +485,11 @@
           "stream_url": "http://193.47.62.41/hls/JJ777AA.m3u8",
           "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
           "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "SONYLIV PPV -",
+          "stream_url": "https://ss-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/vpomj28ors/out/v1/e14583fcca034a7aa4049c024cbeb00b/cenc.mpd",
+          "drm_key": "4db609bd3dfc8a248b89025e67593861:a337dd413d59c4e7e85f1ce944609708"
         },
         {
           "channel_name": "sonyliv - aq",
@@ -587,19 +546,19 @@
     {
       "status": "LIVE",
       "Category": "Football",
-      "event_name": "DRAW Vs DRAW",
+      "event_name": "Copa del Rey Vs DRAW",
       "eventInfo": {
-        "teamA": "DRAW",
+        "teamA": "Copa del Rey",
         "teamB": "DRAW",
         "teamAFlag": "http://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
         "teamBFlag": "http://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
-        "eventName": "Copa del Rey",
+        "eventName": "Copa del Rey DRAW",
         "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
         "startTime": "04/12/2026 06:00:00 PM"
       },
       "streams": [],
       "isHot": false,
-      "id": "evt_960a1cbf8512"
+      "id": "evt_7d988a606776"
     },
     {
       "status": "LIVE",
@@ -666,6 +625,23 @@
     },
     {
       "status": "LIVE",
+      "Category": "Handball",
+      "event_name": "AS Ramat Hasharon Vs Maccabi Rishon Le Zion",
+      "eventInfo": {
+        "teamA": "AS Ramat Hasharon",
+        "teamB": "Maccabi Rishon Le Zion",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/80227/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/6756/image",
+        "eventName": "Division 1",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/1163/image/dark",
+        "startTime": "04/12/2026 06:00:00 PM"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_dac3fda6fbf8"
+    },
+    {
+      "status": "LIVE",
       "Category": "Boxing",
       "event_name": "One Friday Fights Vs One Friday Fights",
       "eventInfo": {
@@ -715,6 +691,12 @@
         "startTime": "04/12/2026 06:40:00 PM"
       },
       "streams": [
+        {
+          "channel_name": "HD STREAMING.",
+          "stream_url": "https://fhlsport956.cdq805neth.xyz/token-I0JykrmSKv-G6GF6y_Y5kTrQlMOHhX_jOHaox6YdETOks-LKHUFbA5QtqRJWWkkGQHzBwzNplfx4fJFNVhMK_JFkT0yyN4I.b/cfall/s2001/v3b/2q153p5snUE0pQbiY3OfLKxhZGO4p3EgZv50o3N%3D/hedy/sx_1001634/index.m3u8",
+          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
+          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
+        },
         {
           "channel_name": "SERVER TV+ HD",
           "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel19.m3u8?",
@@ -786,6 +768,12 @@
         "startTime": "04/12/2026 06:55:00 PM"
       },
       "streams": [
+        {
+          "channel_name": "HD STREAMING",
+          "stream_url": "https://fhlsport956.cdq805neth.xyz/token-JBN4nuKSKPOGvGAqyvY5mGmLlMDR0Hzja3OvxaJHETn277CbHUFbA5QtqRJWWkkGQHzBwzNplfx5dZhLVhMK_JFkT0yyN4I.b/cfall/s2001/v3b/r80nspnqnUE0pQbiY3OfLKxhZGO4p3EgZv50o3N%3D/hedy/sx_996328/index.m3u8",
+          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
+          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
+        },
         {
           "channel_name": "SERVER TV+ HD",
           "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel2.m3u8?",
@@ -969,14 +957,14 @@
     {
       "status": "LIVE",
       "Category": "Football",
-      "event_name": "Mbeya City FC Vs Pamba SC",
+      "event_name": "Beroe Stara Zagora Vs FC Chernomorets 1919 Burgas",
       "eventInfo": {
-        "teamA": "Mbeya City FC",
-        "teamB": "Pamba SC",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/212414/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/318547/image",
-        "eventName": "Tanzanian Premier League",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/2353/image/dark",
+        "teamA": "Beroe Stara Zagora",
+        "teamB": "FC Chernomorets 1919 Burgas",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3281/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3283/image",
+        "eventName": "Vtora Liga",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/1135/image/dark",
         "startTime": "04/12/2026 07:15:00 PM"
       },
       "streams": [
@@ -986,7 +974,7 @@
         }
       ],
       "isHot": false,
-      "id": "evt_cd42556934b4"
+      "id": "evt_77f53582ae91"
     },
     {
       "status": "LIVE",
@@ -1005,13 +993,36 @@
         {
           "channel_name": "SERVER TV+ HD",
           "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel18.m3u8?",
-          "referer": "https://xlz.domainkqt.cc/"
+          "referer": "https://xlz.domainkqt.cc/",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
         },
         {
           "channel_name": "LOW QUALITY (USE VPN)",
           "stream_url": "http://193.47.62.50/hls/H666Q.m3u8",
           "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
           "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "Server - 1",
+          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel18.flv",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel18/off-tvc?is_off_add=false",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "Server - 2",
+          "stream_url": "https://live2.streamhaulcdn.com/livecdn/channel-18.flv?auth_key=3000001796386931-0-0-9c16c87223c94ee2bde3a837f47c7e6a",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-18/off-tvc?is_off_add=false",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "Server - 3",
+          "stream_url": "https://pull.niues.live/live/stream-485739_lhd.m3u8?auth_key=1796384530-0-0-28314e8061e97eb8cb6528bd36860842",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "Server - 4",
+          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel18.m3u8",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
         }
       ],
       "isHot": false,
@@ -1041,10 +1052,73 @@
           "channel_name": "HD QUALITY",
           "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel17.m3u8?",
           "referer": "https://xlz.domainkqt.cc/"
+        },
+        {
+          "channel_name": "SONYLIV PPV -",
+          "stream_url": "https://ss-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/vpomj28ors/out/v1/e14583fcca034a7aa4049c024cbeb00b/cenc.mpd",
+          "drm_key": "4db609bd3dfc8a248b89025e67593861:a337dd413d59c4e7e85f1ce944609708"
+        },
+        {
+          "channel_name": "Server - 1",
+          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel17.flv",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel17/off-tvc?is_off_add=false",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "Server - 2",
+          "stream_url": "https://live2.streamhaulcdn.com/livecdn/channel-17.flv?auth_key=3000001796386876-0-0-a5edc65a008142d97be64633863af30a",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-17/off-tvc?is_off_add=false",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "Server - 3",
+          "stream_url": "http://193.47.62.50/hls/H666.m3u8",
+          "referer": "http://www.fawanews.sc/",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
         }
       ],
       "isHot": false,
       "id": "evt_9b4656353eeb"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Cricket",
+      "event_name": "ILT20 Vs ILT20",
+      "eventInfo": {
+        "teamA": "ILT20",
+        "teamB": "ILT20",
+        "teamAFlag": "https://thumb.wikimedia.org/wikipedia/en/thumb/8/80/International_League_T20_logo.svg/330px-International_League_T20_logo.svg.png",
+        "teamBFlag": "https://thumb.wikimedia.org/wikipedia/en/thumb/8/80/International_League_T20_logo.svg/330px-International_League_T20_logo.svg.png",
+        "eventName": "International League T20",
+        "event_logo": "https://thumb.wikimedia.org/wikipedia/en/thumb/8/80/International_League_T20_logo.svg/330px-International_League_T20_logo.svg.png",
+        "startTime": "04/12/2026 08:30:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "TNT1UK SPORTS FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "drm_key": "69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749"
+        },
+        {
+          "channel_name": "FANCODE2 FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/avqlywnuzx/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "drm_key": "1994b1df7dfd2e8a8d7b9bf3fb900285:22a1444b3da18e139191665b3d652835"
+        },
+        {
+          "channel_name": "FANCODE FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/b3b3fkmrbl/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "drm_key": "82dfca238e8c4b430a3269db71965db9:a00b28caf4ac628e77a553d440c0ddca"
+        },
+        {
+          "channel_name": "UNITE8 HIN HD",
+          "stream_url": "http://103.205.132.29:8081/Unite8-sports-1/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_69e5302e68e5"
     },
     {
       "status": "LIVE",
@@ -1296,46 +1370,6 @@
       ],
       "isHot": false,
       "id": "evt_0450b71f57fd"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Cricket",
-      "event_name": "ILT20 Vs ILT20",
-      "eventInfo": {
-        "teamA": "ILT20",
-        "teamB": "ILT20",
-        "teamAFlag": "https://thumb.wikimedia.org/wikipedia/en/thumb/8/80/International_League_T20_logo.svg/330px-International_League_T20_logo.svg.png",
-        "teamBFlag": "https://thumb.wikimedia.org/wikipedia/en/thumb/8/80/International_League_T20_logo.svg/330px-International_League_T20_logo.svg.png",
-        "eventName": "International League T20",
-        "event_logo": "https://thumb.wikimedia.org/wikipedia/en/thumb/8/80/International_League_T20_logo.svg/330px-International_League_T20_logo.svg.png",
-        "startTime": "04/12/2026 08:30:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "TNT1UK SPORTS FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "drm_key": "69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749"
-        },
-        {
-          "channel_name": "FANCODE2 FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/avqlywnuzx/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "drm_key": "1994b1df7dfd2e8a8d7b9bf3fb900285:22a1444b3da18e139191665b3d652835"
-        },
-        {
-          "channel_name": "FANCODE FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/b3b3fkmrbl/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "drm_key": "82dfca238e8c4b430a3269db71965db9:a00b28caf4ac628e77a553d440c0ddca"
-        },
-        {
-          "channel_name": "UNITE8 HIN HD",
-          "stream_url": "http://103.205.132.29:8081/Unite8-sports-1/index.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_69e5302e68e5"
     },
     {
       "status": "UPCOMING",
@@ -11255,6 +11289,30 @@
       ],
       "isHot": false,
       "id": "evt_7b7a5ac40438"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Football",
+      "event_name": "Türkiye Vs Cameroon",
+      "eventInfo": {
+        "teamA": "Türkiye",
+        "teamB": "Cameroon",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/38104/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/69218/image",
+        "eventName": "International Friendly Games Women",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/852/image/dark",
+        "startTime": "04/12/2026 05:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "http://193.47.62.41/hls/JJ777.m3u8",
+          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
+          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_74938712a39d"
     }
   ]
 }
