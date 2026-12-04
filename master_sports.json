@@ -1,11 +1,11 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "08:00:38 PM 04-12-2026",
-  "total_matches": 463,
-  "live_match": 33,
-  "upcoming_match": 351,
-  "ended_match": 79,
+  "last_update_time": "08:10:18 PM 04-12-2026",
+  "total_matches": 485,
+  "live_match": 34,
+  "upcoming_match": 370,
+  "ended_match": 81,
   "matches": [
     {
       "status": "LIVE",
@@ -303,6 +303,23 @@
     {
       "status": "LIVE",
       "Category": "Other",
+      "event_name": "Water SPORTS Vs Water SPORTS",
+      "eventInfo": {
+        "teamA": "Water SPORTS",
+        "teamB": "Water SPORTS",
+        "teamAFlag": "https://static.vecteezy.com/system/resources/previews/024/319/411/non_2x/kayak-water-sport-logo-template-illustration-vector.jpg",
+        "teamBFlag": "https://static.vecteezy.com/system/resources/previews/024/319/411/non_2x/kayak-water-sport-logo-template-illustration-vector.jpg",
+        "eventName": "Water SPORTS",
+        "event_logo": "https://static.vecteezy.com/system/resources/previews/024/319/411/non_2x/kayak-water-sport-logo-template-illustration-vector.jpg",
+        "startTime": "04/12/2026 07:05:00 AM"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_49ebdc703502"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Other",
       "event_name": "Winter Sports Vs Winter Sports",
       "eventInfo": {
         "teamA": "Winter Sports",
@@ -408,7 +425,7 @@
         },
         {
           "channel_name": "FORMULA TV HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/61118/load-playlist-multi?",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/61789/load-playlist-multi?&.m3u8",
           "referer": "https://gooz.aapmains.net"
         },
         {
@@ -465,83 +482,6 @@
       ],
       "isHot": false,
       "id": "evt_c4e10ab9664c"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Football",
-      "event_name": "Odisha FC Vs Bengaluru FC",
-      "eventInfo": {
-        "teamA": "Odisha FC",
-        "teamB": "Bengaluru FC",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/174592/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/118670/image",
-        "eventName": "Indian Super League",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/1900/image/dark",
-        "startTime": "04/12/2026 05:30:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "http://193.47.62.41/hls/JJ777AA.m3u8",
-          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
-          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
-        },
-        {
-          "channel_name": "SONYLIV PPV -",
-          "stream_url": "https://ss-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/vpomj28ors/out/v1/e14583fcca034a7aa4049c024cbeb00b/cenc.mpd",
-          "drm_key": "4db609bd3dfc8a248b89025e67593861:a337dd413d59c4e7e85f1ce944609708"
-        },
-        {
-          "channel_name": "sonyliv - aq",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/vpomj28ors/out/v1/e14583fcca034a7aa4049c024cbeb00b/cenc.mpd",
-          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "drm_key": "4db609bd3dfc8a248b89025e67593861:a337dd413d59c4e7e85f1ce944609708"
-        },
-        {
-          "channel_name": "sonyliv - alt",
-          "stream_url": "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/vpomj28ors/out/v1/e14583fcca034a7aa4049c024cbeb00b/cenc.mpd",
-          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "drm_key": "4db609bd3dfc8a248b89025e67593861:a337dd413d59c4e7e85f1ce944609708"
-        },
-        {
-          "channel_name": "Server - 1",
-          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel8.flv",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel8/off-tvc?is_off_add=false",
-          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-        },
-        {
-          "channel_name": "Server - 2",
-          "stream_url": "https://live2.streamhaulcdn.com/livecdn/channel-8.flv?auth_key=3000001796379949-0-0-e89ad8fb556dcff0b73c742f1a8245b8",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-8/off-tvc?is_off_add=false",
-          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_c18d636c0edb"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Football",
-      "event_name": "China Vs Malawi",
-      "eventInfo": {
-        "teamA": "China",
-        "teamB": "Malawi",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/7413/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/298498/image",
-        "eventName": "International Friendly Games Women",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/852/image/dark",
-        "startTime": "04/12/2026 05:35:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "http://193.47.62.41/hls/JJ777AAA.m3u8",
-          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
-          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_7d3eec822305"
     },
     {
       "status": "LIVE",
@@ -956,6 +896,23 @@
     },
     {
       "status": "LIVE",
+      "Category": "Boxing",
+      "event_name": "ACA 210 Vs ACA 210",
+      "eventInfo": {
+        "teamA": "ACA 210",
+        "teamB": "ACA 210",
+        "teamAFlag": "https://img2-tv.vl.ru/0025f407481d0e8c6b230a92376a9d5a_400x300.jpg",
+        "teamBFlag": "https://img2-tv.vl.ru/0025f407481d0e8c6b230a92376a9d5a_400x300.jpg",
+        "eventName": "ACA 210",
+        "event_logo": "https://img2-tv.vl.ru/0025f407481d0e8c6b230a92376a9d5a_400x300.jpg",
+        "startTime": "04/12/2026 07:05:00 PM"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_10553187e53f"
+    },
+    {
+      "status": "LIVE",
       "Category": "Football",
       "event_name": "Beroe Stara Zagora Vs FC Chernomorets 1919 Burgas",
       "eventInfo": {
@@ -1119,6 +1076,41 @@
       ],
       "isHot": false,
       "id": "evt_69e5302e68e5"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "Serbia U17 Vs France U17",
+      "eventInfo": {
+        "teamA": "Serbia U17",
+        "teamB": "France U17",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/22478/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/22474/image",
+        "eventName": "U17 World Championship",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/279/image/dark",
+        "startTime": "04/12/2026 09:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "TSN5 SPORTS FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "drm_key": "385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8"
+        },
+        {
+          "channel_name": "FOX2 SPORTS FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/awxnrqkbo5/out/v1/716529a4091947b0877e6cb80dbd6ccb/cenc.mpd",
+          "drm_key": "09453ce820d65fbc675de3185f9e454c:98cff9600995fa381c76fdacf3c7edae"
+        },
+        {
+          "channel_name": "LOW QUALITY (USE VPN)",
+          "stream_url": "http://193.47.62.50/hls/FAFAFAAAQQ.m3u8",
+          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
+          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_a7626f7b3e2e"
     },
     {
       "status": "LIVE",
@@ -1370,41 +1362,6 @@
       ],
       "isHot": false,
       "id": "evt_0450b71f57fd"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Serbia U17 Vs France U17",
-      "eventInfo": {
-        "teamA": "Serbia U17",
-        "teamB": "France U17",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/22478/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/22474/image",
-        "eventName": "U17 World Championship",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/279/image/dark",
-        "startTime": "04/12/2026 09:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "TSN5 SPORTS FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "drm_key": "385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8"
-        },
-        {
-          "channel_name": "FOX2 SPORTS FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/awxnrqkbo5/out/v1/716529a4091947b0877e6cb80dbd6ccb/cenc.mpd",
-          "drm_key": "09453ce820d65fbc675de3185f9e454c:98cff9600995fa381c76fdacf3c7edae"
-        },
-        {
-          "channel_name": "LOW QUALITY (USE VPN)",
-          "stream_url": "http://193.47.62.50/hls/FAFAFAAAQQ.m3u8",
-          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
-          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_a7626f7b3e2e"
     },
     {
       "status": "UPCOMING",
@@ -2636,12 +2593,7 @@
         "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",
         "startTime": "05/12/2026 07:00:00 AM"
       },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://file.genoads.com/ch1.m3u8"
-        }
-      ],
+      "streams": [],
       "isHot": false,
       "id": "evt_f1047ca07d29"
     },
@@ -4371,6 +4323,45 @@
     },
     {
       "status": "UPCOMING",
+      "Category": "American football",
+      "event_name": "Miami Hurricanes Vs Wake Forest Demon Deacons",
+      "eventInfo": {
+        "teamA": "Miami Hurricanes",
+        "teamB": "Wake Forest Demon Deacons",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/47357/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4327/image",
+        "eventName": "NCAA Division FBS",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",
+        "startTime": "05/12/2026 11:00:00 PM"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_34fc53019908"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "American football",
+      "event_name": "Buffalo Bulls Vs Toledo Rockets",
+      "eventInfo": {
+        "teamA": "Buffalo Bulls",
+        "teamB": "Toledo Rockets",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4376/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4362/image",
+        "eventName": "NCAA Division FBS",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",
+        "startTime": "05/12/2026 11:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://file.genoads.com/ch1.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_3c46844f0923"
+    },
+    {
+      "status": "UPCOMING",
       "Category": "Boxing",
       "event_name": "Conah Walker Vs Alexis Rocha",
       "eventInfo": {
@@ -4856,12 +4847,7 @@
         "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/34/image/dark",
         "startTime": "06/12/2026 01:45:00 AM"
       },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://file.genoads.com/ch1.m3u8"
-        }
-      ],
+      "streams": [],
       "isHot": false,
       "id": "evt_22c89d087b93"
     },
@@ -4912,12 +4898,7 @@
         "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/8/image/dark",
         "startTime": "06/12/2026 02:00:00 AM"
       },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://file.genoads.com/ch1.m3u8"
-        }
-      ],
+      "streams": [],
       "isHot": false,
       "id": "evt_47b7f93614f2"
     },
@@ -5041,6 +5022,23 @@
     },
     {
       "status": "UPCOMING",
+      "Category": "American football",
+      "event_name": "Georgia Bulldogs Vs Texas Longhorns",
+      "eventInfo": {
+        "teamA": "Georgia Bulldogs",
+        "teamB": "Texas Longhorns",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/47358/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4332/image",
+        "eventName": "NCAA Division FBS",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",
+        "startTime": "06/12/2026 03:00:00 AM"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_d19241b9617a"
+    },
+    {
+      "status": "UPCOMING",
       "Category": "Football",
       "event_name": "Deportivo Cali Vs América de Cali",
       "eventInfo": {
@@ -5095,6 +5093,45 @@
       "streams": [],
       "isHot": false,
       "id": "evt_95c53f2b5f39"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "American football",
+      "event_name": "Indiana Hoosiers Vs UCLA Bruins",
+      "eventInfo": {
+        "teamA": "Indiana Hoosiers",
+        "teamB": "UCLA Bruins",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4375/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4313/image",
+        "eventName": "NCAA Division FBS",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",
+        "startTime": "06/12/2026 07:00:00 AM"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_d6d7512fa9a5"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "American football",
+      "event_name": "UTSA Roadrunners Vs North Texas Mean Green",
+      "eventInfo": {
+        "teamA": "UTSA Roadrunners",
+        "teamB": "North Texas Mean Green",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/188116/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4302/image",
+        "eventName": "NCAA Division FBS",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",
+        "startTime": "06/12/2026 07:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://file.genoads.com/ch1.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_74c9e698cec0"
     },
     {
       "status": "UPCOMING",
@@ -5190,6 +5227,167 @@
     },
     {
       "status": "UPCOMING",
+      "Category": "American football",
+      "event_name": "Atlanta Falcons Vs Detroit Lions",
+      "eventInfo": {
+        "teamA": "Atlanta Falcons",
+        "teamB": "Detroit Lions",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4393/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4419/image",
+        "eventName": "NFL",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+        "startTime": "07/12/2026 12:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
+          "referer": "https://gooz.aapmains.net"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_0ec535148d5d"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "American football",
+      "event_name": "New Orleans Saints Vs Green Bay Packers",
+      "eventInfo": {
+        "teamA": "New Orleans Saints",
+        "teamB": "Green Bay Packers",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4425/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4420/image",
+        "eventName": "NFL",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+        "startTime": "07/12/2026 12:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
+          "referer": "https://gooz.aapmains.net"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_915bc811a711"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "American football",
+      "event_name": "Cleveland Browns Vs Cincinnati Bengals",
+      "eventInfo": {
+        "teamA": "Cleveland Browns",
+        "teamB": "Cincinnati Bengals",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4417/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4416/image",
+        "eventName": "NFL",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+        "startTime": "07/12/2026 12:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
+          "referer": "https://gooz.aapmains.net"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_64b6768e3ee3"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "American football",
+      "event_name": "Chicago Bears Vs Jacksonville Jaguars",
+      "eventInfo": {
+        "teamA": "Chicago Bears",
+        "teamB": "Jacksonville Jaguars",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4391/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4386/image",
+        "eventName": "NFL",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+        "startTime": "07/12/2026 12:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
+          "referer": "https://gooz.aapmains.net"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_70dd57c3b4d6"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "American football",
+      "event_name": "New York Giants Vs San Francisco 49ers",
+      "eventInfo": {
+        "teamA": "New York Giants",
+        "teamB": "San Francisco 49ers",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4426/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4389/image",
+        "eventName": "NFL",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+        "startTime": "07/12/2026 12:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
+          "referer": "https://gooz.aapmains.net"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_8300e428bc4d"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "American football",
+      "event_name": "Tampa Bay Buccaneers Vs Los Angeles Chargers",
+      "eventInfo": {
+        "teamA": "Tampa Bay Buccaneers",
+        "teamB": "Los Angeles Chargers",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4388/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4429/image",
+        "eventName": "NFL",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+        "startTime": "07/12/2026 12:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
+          "referer": "https://gooz.aapmains.net"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_a1be22f38a4b"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "American football",
+      "event_name": "Tennessee Titans Vs Washington Commanders",
+      "eventInfo": {
+        "teamA": "Tennessee Titans",
+        "teamB": "Washington Commanders",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4431/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4432/image",
+        "eventName": "NFL",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+        "startTime": "07/12/2026 12:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
+          "referer": "https://gooz.aapmains.net"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_63c98bffad67"
+    },
+    {
+      "status": "UPCOMING",
       "Category": "Football",
       "event_name": "Once Caldas Vs Independiente Santa Fe",
       "eventInfo": {
@@ -5207,6 +5405,96 @@
     },
     {
       "status": "UPCOMING",
+      "Category": "American football",
+      "event_name": "Arizona Cardinals Vs Philadelphia Eagles",
+      "eventInfo": {
+        "teamA": "Arizona Cardinals",
+        "teamB": "Philadelphia Eagles",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4412/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4428/image",
+        "eventName": "NFL",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+        "startTime": "07/12/2026 03:05:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
+          "referer": "https://gooz.aapmains.net"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_334845c75401"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "American football",
+      "event_name": "Denver Broncos Vs Miami Dolphins",
+      "eventInfo": {
+        "teamA": "Denver Broncos",
+        "teamB": "Miami Dolphins",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4418/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4287/image",
+        "eventName": "NFL",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+        "startTime": "07/12/2026 03:05:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
+          "referer": "https://gooz.aapmains.net"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_92d370c8304b"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "American football",
+      "event_name": "Minnesota Vikings Vs Carolina Panthers",
+      "eventInfo": {
+        "teamA": "Minnesota Vikings",
+        "teamB": "Carolina Panthers",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4423/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4415/image",
+        "eventName": "NFL",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+        "startTime": "07/12/2026 03:25:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://file.genoads.com/ch1.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_20b1f459af2b"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "American football",
+      "event_name": "New England Patriots Vs Buffalo Bills",
+      "eventInfo": {
+        "teamA": "New England Patriots",
+        "teamB": "Buffalo Bills",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4424/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4414/image",
+        "eventName": "NFL",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+        "startTime": "07/12/2026 03:25:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://file.genoads.com/ch1.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_2b2477d958de"
+    },
+    {
+      "status": "UPCOMING",
       "Category": "Football",
       "event_name": "Independiente Medellín Vs Atlético Nacional",
       "eventInfo": {
@@ -5221,6 +5509,28 @@
       "streams": [],
       "isHot": false,
       "id": "evt_c430f344db99"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "American football",
+      "event_name": "Pittsburgh Steelers Vs Houston Texans",
+      "eventInfo": {
+        "teamA": "Pittsburgh Steelers",
+        "teamB": "Houston Texans",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4345/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4324/image",
+        "eventName": "NFL",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+        "startTime": "07/12/2026 07:20:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://file.genoads.com/ch1.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_b6eae02013d4"
     },
     {
       "status": "UPCOMING",
@@ -5255,6 +5565,28 @@
       ],
       "isHot": false,
       "id": "evt_b0a01cb99bbc"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "American football",
+      "event_name": "Seattle Seahawks Vs Dallas Cowboys",
+      "eventInfo": {
+        "teamA": "Seattle Seahawks",
+        "teamB": "Dallas Cowboys",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4430/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4392/image",
+        "eventName": "NFL",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+        "startTime": "08/12/2026 07:15:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://file.genoads.com/ch1.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_b27a3dd0540b"
     },
     {
       "status": "UPCOMING",
@@ -5304,6 +5636,28 @@
     },
     {
       "status": "UPCOMING",
+      "Category": "American football",
+      "event_name": "New England Patriots Vs Minnesota Vikings",
+      "eventInfo": {
+        "teamA": "New England Patriots",
+        "teamB": "Minnesota Vikings",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4424/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4423/image",
+        "eventName": "NFL",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+        "startTime": "11/12/2026 07:15:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://file.genoads.com/ch1.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_e75b06b49524"
+    },
+    {
+      "status": "UPCOMING",
       "Category": "Mixed Martial Arts",
       "event_name": "ZOUAD Vs DIANI",
       "eventInfo": {
@@ -5341,6 +5695,28 @@
       ],
       "isHot": false,
       "id": "evt_84c9232f2b18"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "American football",
+      "event_name": "Army Knights Vs Navy Midshipmen",
+      "eventInfo": {
+        "teamA": "Army Knights",
+        "teamB": "Navy Midshipmen",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4351/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4340/image",
+        "eventName": "NCAA Division FBS",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",
+        "startTime": "13/12/2026 02:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://file.genoads.com/ch1.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_92b732952d01"
     },
     {
       "status": "UPCOMING",
@@ -11313,6 +11689,83 @@
       ],
       "isHot": false,
       "id": "evt_74938712a39d"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Football",
+      "event_name": "Odisha FC Vs Bengaluru FC",
+      "eventInfo": {
+        "teamA": "Odisha FC",
+        "teamB": "Bengaluru FC",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/174592/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/118670/image",
+        "eventName": "Indian Super League",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/1900/image/dark",
+        "startTime": "04/12/2026 05:30:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "http://193.47.62.41/hls/JJ777AA.m3u8",
+          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
+          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "SONYLIV PPV -",
+          "stream_url": "https://ss-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/vpomj28ors/out/v1/e14583fcca034a7aa4049c024cbeb00b/cenc.mpd",
+          "drm_key": "4db609bd3dfc8a248b89025e67593861:a337dd413d59c4e7e85f1ce944609708"
+        },
+        {
+          "channel_name": "sonyliv - aq",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/vpomj28ors/out/v1/e14583fcca034a7aa4049c024cbeb00b/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm_key": "4db609bd3dfc8a248b89025e67593861:a337dd413d59c4e7e85f1ce944609708"
+        },
+        {
+          "channel_name": "sonyliv - alt",
+          "stream_url": "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/vpomj28ors/out/v1/e14583fcca034a7aa4049c024cbeb00b/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm_key": "4db609bd3dfc8a248b89025e67593861:a337dd413d59c4e7e85f1ce944609708"
+        },
+        {
+          "channel_name": "Server - 1",
+          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel8.flv",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel8/off-tvc?is_off_add=false",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "Server - 2",
+          "stream_url": "https://live2.streamhaulcdn.com/livecdn/channel-8.flv?auth_key=3000001796379949-0-0-e89ad8fb556dcff0b73c742f1a8245b8",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-8/off-tvc?is_off_add=false",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_c18d636c0edb"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Football",
+      "event_name": "China Vs Malawi",
+      "eventInfo": {
+        "teamA": "China",
+        "teamB": "Malawi",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/7413/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/298498/image",
+        "eventName": "International Friendly Games Women",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/852/image/dark",
+        "startTime": "04/12/2026 05:35:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "http://193.47.62.41/hls/JJ777AAA.m3u8",
+          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
+          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_7d3eec822305"
     }
   ]
 }
