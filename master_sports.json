@@ -1,11 +1,11 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "01:00:28 PM 04-12-2026",
+  "last_update_time": "01:10:18 PM 04-12-2026",
   "total_matches": 403,
-  "live_match": 20,
-  "upcoming_match": 315,
-  "ended_match": 68,
+  "live_match": 19,
+  "upcoming_match": 314,
+  "ended_match": 70,
   "matches": [
     {
       "status": "LIVE",
@@ -233,40 +233,6 @@
     },
     {
       "status": "LIVE",
-      "Category": "Cricket",
-      "event_name": "South Australia Vs Tasmania",
-      "eventInfo": {
-        "teamA": "South Australia",
-        "teamB": "Tasmania",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/187750/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/187748/image",
-        "eventName": "Sheffield Shield",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/11160/image/dark",
-        "startTime": "04/12/2026 06:00:00 AM"
-      },
-      "streams": [],
-      "isHot": false,
-      "id": "evt_9360d1c70622"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Cricket",
-      "event_name": "New South Wales Vs Western Australia",
-      "eventInfo": {
-        "teamA": "New South Wales",
-        "teamB": "Western Australia",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/187751/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/187752/image",
-        "eventName": "Sheffield Shield",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/11160/image/dark",
-        "startTime": "04/12/2026 06:05:00 AM"
-      },
-      "streams": [],
-      "isHot": false,
-      "id": "evt_3b0058a274c5"
-    },
-    {
-      "status": "LIVE",
       "Category": "Football",
       "event_name": "CF Monterrey Vs CD Guadalajara",
       "eventInfo": {
@@ -387,6 +353,51 @@
       ],
       "isHot": false,
       "id": "evt_2bafd7bb42cf"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Other",
+      "event_name": "Winter Sports Vs Winter Sports",
+      "eventInfo": {
+        "teamA": "Winter Sports",
+        "teamB": "Winter Sports",
+        "teamAFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZosSLH0QUp9Job7ZyMiMsaGt1uEwxheh3unhgeJVIt7VavqZ1ng2m6lVo&s=10",
+        "teamBFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZosSLH0QUp9Job7ZyMiMsaGt1uEwxheh3unhgeJVIt7VavqZ1ng2m6lVo&s=10",
+        "eventName": "Winter Sports",
+        "event_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZosSLH0QUp9Job7ZyMiMsaGt1uEwxheh3unhgeJVIt7VavqZ1ng2m6lVo&s=10",
+        "startTime": "04/12/2026 02:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "TNT1UK SPORTS FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "drm_key": "69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749"
+        },
+        {
+          "channel_name": "TNT4UK SPORTS FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tdijwiga2k/out/v1/f5fde318678f4f7583bf27b7231bde1f/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "drm_key": "fa34fa8c90336dd528c7a23871cad1fe:552a78d1aeb74f1650d68255c5749408"
+        },
+        {
+          "channel_name": "EURO ES 1 - FHD",
+          "stream_url": "https://dash2.antik.sk/stream/nvidia_eurosport1/playlist_cenc.mpd",
+          "drm_key": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
+        },
+        {
+          "channel_name": "EURO ES 2 - FHD",
+          "stream_url": "https://dash2.antik.sk/stream/nvidia_eurosport2/playlist_cenc.mpd",
+          "drm_key": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
+        },
+        {
+          "channel_name": "EUROSPORT Cr+ FHD",
+          "stream_url": "https://wbd.skandha.tv/EuroSport_HD/EuroSport_HD.isml/.mpd",
+          "drm_key": "12ed56d780abcfebcd23aa27e4ac5015:6784567890abcfebcd23aa27e4ac2814"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_84545cc7fc58"
     },
     {
       "status": "LIVE",
@@ -606,51 +617,6 @@
       ],
       "isHot": false,
       "id": "evt_df5575b6c865"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Other",
-      "event_name": "Winter Sports Vs Winter Sports",
-      "eventInfo": {
-        "teamA": "Winter Sports",
-        "teamB": "Winter Sports",
-        "teamAFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZosSLH0QUp9Job7ZyMiMsaGt1uEwxheh3unhgeJVIt7VavqZ1ng2m6lVo&s=10",
-        "teamBFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZosSLH0QUp9Job7ZyMiMsaGt1uEwxheh3unhgeJVIt7VavqZ1ng2m6lVo&s=10",
-        "eventName": "Winter Sports",
-        "event_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZosSLH0QUp9Job7ZyMiMsaGt1uEwxheh3unhgeJVIt7VavqZ1ng2m6lVo&s=10",
-        "startTime": "04/12/2026 02:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "TNT1UK SPORTS FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "drm_key": "69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749"
-        },
-        {
-          "channel_name": "TNT4UK SPORTS FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tdijwiga2k/out/v1/f5fde318678f4f7583bf27b7231bde1f/cenc.mpd",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "drm_key": "fa34fa8c90336dd528c7a23871cad1fe:552a78d1aeb74f1650d68255c5749408"
-        },
-        {
-          "channel_name": "EURO ES 1 - FHD",
-          "stream_url": "https://dash2.antik.sk/stream/nvidia_eurosport1/playlist_cenc.mpd",
-          "drm_key": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
-        },
-        {
-          "channel_name": "EURO ES 2 - FHD",
-          "stream_url": "https://dash2.antik.sk/stream/nvidia_eurosport2/playlist_cenc.mpd",
-          "drm_key": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
-        },
-        {
-          "channel_name": "EUROSPORT Cr+ FHD",
-          "stream_url": "https://wbd.skandha.tv/EuroSport_HD/EuroSport_HD.isml/.mpd",
-          "drm_key": "12ed56d780abcfebcd23aa27e4ac5015:6784567890abcfebcd23aa27e4ac2814"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_84545cc7fc58"
     },
     {
       "status": "UPCOMING",
@@ -9229,6 +9195,40 @@
       ],
       "isHot": false,
       "id": "evt_ca409592a551"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Cricket",
+      "event_name": "South Australia Vs Tasmania",
+      "eventInfo": {
+        "teamA": "South Australia",
+        "teamB": "Tasmania",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/187750/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/187748/image",
+        "eventName": "Sheffield Shield",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/11160/image/dark",
+        "startTime": "04/12/2026 06:00:00 AM"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_9360d1c70622"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Cricket",
+      "event_name": "New South Wales Vs Western Australia",
+      "eventInfo": {
+        "teamA": "New South Wales",
+        "teamB": "Western Australia",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/187751/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/187752/image",
+        "eventName": "Sheffield Shield",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/11160/image/dark",
+        "startTime": "04/12/2026 06:05:00 AM"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_3b0058a274c5"
     },
     {
       "status": "ENDED",
