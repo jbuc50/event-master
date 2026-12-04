@@ -1,11 +1,11 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "07:00:35 PM 04-12-2026",
+  "last_update_time": "07:10:17 PM 04-12-2026",
   "total_matches": 463,
   "live_match": 32,
-  "upcoming_match": 355,
-  "ended_match": 76,
+  "upcoming_match": 353,
+  "ended_match": 78,
   "matches": [
     {
       "status": "LIVE",
@@ -465,52 +465,6 @@
       ],
       "isHot": false,
       "id": "evt_c4e10ab9664c"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Basketball",
-      "event_name": "Perth Lynx Vs Sydney Flames",
-      "eventInfo": {
-        "teamA": "Perth Lynx",
-        "teamB": "Sydney Flames",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/122108/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/122104/image",
-        "eventName": "WNBL",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/1506/image/dark",
-        "startTime": "04/12/2026 04:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://file.genoads.com/ch1.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_5227ae859095"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Football",
-      "event_name": "Myanmar Vs Hong Kong",
-      "eventInfo": {
-        "teamA": "Myanmar",
-        "teamB": "Hong Kong",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/132948/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/491173/image",
-        "eventName": "International Friendly Games Women",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/852/image/dark",
-        "startTime": "04/12/2026 04:30:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "http://193.47.62.55/hls/crrrAAAA.m3u8",
-          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
-          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_7b7a5ac40438"
     },
     {
       "status": "LIVE",
@@ -1036,6 +990,64 @@
     },
     {
       "status": "LIVE",
+      "Category": "Football",
+      "event_name": "Greece U17 Vs Senegal U17",
+      "eventInfo": {
+        "teamA": "Greece U17",
+        "teamB": "Senegal U17",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/22607/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/323076/image",
+        "eventName": "U17 World Championship",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/279/image/dark",
+        "startTime": "04/12/2026 08:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel18.m3u8?",
+          "referer": "https://xlz.domainkqt.cc/"
+        },
+        {
+          "channel_name": "LOW QUALITY (USE VPN)",
+          "stream_url": "http://193.47.62.50/hls/H666Q.m3u8",
+          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
+          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_f5a72b93b040"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "East Bengal FC Vs Punjab FC",
+      "eventInfo": {
+        "teamA": "East Bengal FC",
+        "teamB": "Punjab FC",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/40655/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/230661/image",
+        "eventName": "Indian Super League",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/1900/image/dark",
+        "startTime": "04/12/2026 08:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "http://193.47.62.41/hls/JJ777AA.m3u8",
+          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
+          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "HD QUALITY",
+          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel17.m3u8?",
+          "referer": "https://xlz.domainkqt.cc/"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_9b4656353eeb"
+    },
+    {
+      "status": "LIVE",
       "Category": "Boxing",
       "event_name": "GROMDA Vs GROMDA",
       "eventInfo": {
@@ -1284,64 +1296,6 @@
       ],
       "isHot": false,
       "id": "evt_0450b71f57fd"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Greece U17 Vs Senegal U17",
-      "eventInfo": {
-        "teamA": "Greece U17",
-        "teamB": "Senegal U17",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/22607/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/323076/image",
-        "eventName": "U17 World Championship",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/279/image/dark",
-        "startTime": "04/12/2026 08:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel18.m3u8?",
-          "referer": "https://xlz.domainkqt.cc/"
-        },
-        {
-          "channel_name": "LOW QUALITY (USE VPN)",
-          "stream_url": "http://193.47.62.50/hls/H666Q.m3u8",
-          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
-          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_f5a72b93b040"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "East Bengal FC Vs Punjab FC",
-      "eventInfo": {
-        "teamA": "East Bengal FC",
-        "teamB": "Punjab FC",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/40655/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/230661/image",
-        "eventName": "Indian Super League",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/1900/image/dark",
-        "startTime": "04/12/2026 08:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "http://193.47.62.41/hls/JJ777AA.m3u8",
-          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
-          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
-        },
-        {
-          "channel_name": "HD QUALITY",
-          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel17.m3u8?",
-          "referer": "https://xlz.domainkqt.cc/"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_9b4656353eeb"
     },
     {
       "status": "UPCOMING",
@@ -11255,6 +11209,52 @@
       ],
       "isHot": false,
       "id": "evt_ea6beeb697e4"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Basketball",
+      "event_name": "Perth Lynx Vs Sydney Flames",
+      "eventInfo": {
+        "teamA": "Perth Lynx",
+        "teamB": "Sydney Flames",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/122108/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/122104/image",
+        "eventName": "WNBL",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/1506/image/dark",
+        "startTime": "04/12/2026 04:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://file.genoads.com/ch1.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_5227ae859095"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Football",
+      "event_name": "Myanmar Vs Hong Kong",
+      "eventInfo": {
+        "teamA": "Myanmar",
+        "teamB": "Hong Kong",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/132948/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/491173/image",
+        "eventName": "International Friendly Games Women",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/852/image/dark",
+        "startTime": "04/12/2026 04:30:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "http://193.47.62.55/hls/crrrAAAA.m3u8",
+          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
+          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_7b7a5ac40438"
     }
   ]
 }
