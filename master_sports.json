@@ -1,10 +1,10 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "10:40:17 PM 04-12-2026",
+  "last_update_time": "10:50:15 PM 04-12-2026",
   "total_matches": 476,
-  "live_match": 50,
-  "upcoming_match": 365,
+  "live_match": 51,
+  "upcoming_match": 364,
   "ended_match": 61,
   "matches": [
     {
@@ -1666,6 +1666,36 @@
     },
     {
       "status": "LIVE",
+      "Category": "Boxing",
+      "event_name": "McKenna Vs Aleksejevs",
+      "eventInfo": {
+        "teamA": "McKenna",
+        "teamB": "Aleksejevs",
+        "teamAFlag": "https://wwwimage-us.pplusstatic.com/thumbnails/photos/w400-q80/pplcrn/2026/07/29/2431ec09-cb89-43e6-a665-f621345b8e5c.png?format=webp",
+        "teamBFlag": "https://wwwimage-us.pplusstatic.com/thumbnails/photos/w400-q80/pplcrn/2026/07/29/2431ec09-cb89-43e6-a665-f621345b8e5c.png?format=webp",
+        "eventName": "Zuffa Boxing 14",
+        "event_logo": "https://wwwimage-us.pplusstatic.com/thumbnails/photos/w400-q80/pplcrn/2026/07/29/2431ec09-cb89-43e6-a665-f621345b8e5c.png?format=webp",
+        "startTime": "04/12/2026 11:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "SD STREAM",
+          "stream_url": "http://193.47.62.55/hls/A111AAAAAQQQA.m3u8"
+        },
+        {
+          "channel_name": "LiveZoneTV Live",
+          "stream_url": "https:\\/\\/chatgpt.hereisman.net\\/playlist\\/60029\\/load-playlist-multi"
+        },
+        {
+          "channel_name": "SETANTA SPORTS AQ",
+          "stream_url": "https://hoast-plm.shop/playztv/links.php?id=setanta1.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_af17061b7bd4"
+    },
+    {
+      "status": "LIVE",
       "Category": "Cricket",
       "event_name": "Sharjah Warriorz Vs Desert Vipers",
       "eventInfo": {
@@ -1761,36 +1791,6 @@
       ],
       "id": "evt_88a250cde262",
       "isHot": false
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Boxing",
-      "event_name": "McKenna Vs Aleksejevs",
-      "eventInfo": {
-        "teamA": "McKenna",
-        "teamB": "Aleksejevs",
-        "teamAFlag": "https://wwwimage-us.pplusstatic.com/thumbnails/photos/w400-q80/pplcrn/2026/07/29/2431ec09-cb89-43e6-a665-f621345b8e5c.png?format=webp",
-        "teamBFlag": "https://wwwimage-us.pplusstatic.com/thumbnails/photos/w400-q80/pplcrn/2026/07/29/2431ec09-cb89-43e6-a665-f621345b8e5c.png?format=webp",
-        "eventName": "Zuffa Boxing 14",
-        "event_logo": "https://wwwimage-us.pplusstatic.com/thumbnails/photos/w400-q80/pplcrn/2026/07/29/2431ec09-cb89-43e6-a665-f621345b8e5c.png?format=webp",
-        "startTime": "04/12/2026 11:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "SD STREAM",
-          "stream_url": "http://193.47.62.55/hls/A111AAAAAQQQA.m3u8"
-        },
-        {
-          "channel_name": "LiveZoneTV Live",
-          "stream_url": "https:\\/\\/chatgpt.hereisman.net\\/playlist\\/60029\\/load-playlist-multi"
-        },
-        {
-          "channel_name": "SETANTA SPORTS AQ",
-          "stream_url": "https://hoast-plm.shop/playztv/links.php?id=setanta1.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_af17061b7bd4"
     },
     {
       "status": "UPCOMING",
