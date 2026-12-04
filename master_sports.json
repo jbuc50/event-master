@@ -1,11 +1,11 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "10:00:34 PM 04-12-2026",
-  "total_matches": 471,
-  "live_match": 40,
-  "upcoming_match": 373,
-  "ended_match": 58,
+  "last_update_time": "10:10:18 PM 04-12-2026",
+  "total_matches": 476,
+  "live_match": 48,
+  "upcoming_match": 369,
+  "ended_match": 59,
   "matches": [
     {
       "status": "LIVE",
@@ -693,28 +693,6 @@
     {
       "status": "LIVE",
       "Category": "Football",
-      "event_name": "Beroe Stara Zagora Vs FC Chernomorets 1919 Burgas",
-      "eventInfo": {
-        "teamA": "Beroe Stara Zagora",
-        "teamB": "FC Chernomorets 1919 Burgas",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3281/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3283/image",
-        "eventName": "Vtora Liga",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/1135/image/dark",
-        "startTime": "04/12/2026 07:15:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://file.genoads.com/ch1.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_77f53582ae91"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Football",
       "event_name": "Greece U17 Vs Senegal U17",
       "eventInfo": {
         "teamA": "Greece U17",
@@ -996,6 +974,30 @@
     },
     {
       "status": "LIVE",
+      "Category": "Boxing",
+      "event_name": "Aaron McKenna Vs Jevgenijs Aleksejevs",
+      "eventInfo": {
+        "teamA": "Aaron McKenna",
+        "teamB": "Jevgenijs Aleksejevs",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/470906/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/1317727/image",
+        "eventName": "Zuffa Boxing",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/39330/image/dark",
+        "startTime": "04/12/2026 09:30:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "http://193.47.62.55/hls/gtgtgtAAAAAQQQ.m3u8",
+          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
+          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_5504ff969ebf"
+    },
+    {
+      "status": "LIVE",
       "Category": "Football",
       "event_name": "Tanzania W Vs Kenya W",
       "eventInfo": {
@@ -1037,6 +1039,12 @@
           "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd?",
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
           "drm_key": "27759a440e8ad821b800b3de00cd5851:1b8743adee559f27845f55e8b4d639fe"
+        },
+        {
+          "channel_name": "LOW QUALITY (USE VPN)",
+          "stream_url": "http://193.47.62.59/hls/gtgtgtAAAAAQQ.m3u8",
+          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
+          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
         }
       ],
       "isHot": false,
@@ -1129,6 +1137,204 @@
       ],
       "isHot": false,
       "id": "evt_6a76e73e56de"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Boxing",
+      "event_name": "Zuffa Boxing 14 Vs Zuffa Boxing 14",
+      "eventInfo": {
+        "teamA": "Zuffa Boxing 14",
+        "teamB": "Zuffa Boxing 14",
+        "teamAFlag": "http://img.sofascore.com/api/v1/unique-tournament/19906/image/dark",
+        "teamBFlag": "http://img.sofascore.com/api/v1/unique-tournament/19906/image/dark",
+        "eventName": "Zuffa Boxing 14",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/19906/image/dark",
+        "startTime": "04/12/2026 10:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "HD QUALITY",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/61790/load-playlist-multi?&.m3u8",
+          "referer": "https://gooz.aapmains.net"
+        },
+        {
+          "channel_name": "LOW QUALITY (USE VPN)",
+          "stream_url": "http://193.47.62.41/hls/QAQAQA.m3u8",
+          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
+          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_342c359e2ae8"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "FK Pardubice Vs SK Slavia Praha",
+      "eventInfo": {
+        "teamA": "FK Pardubice",
+        "teamB": "SK Slavia Praha",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2230/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2216/image",
+        "eventName": "Czech First League",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/172/image/dark",
+        "startTime": "04/12/2026 10:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "LOW QUALITY (USE VPN)",
+          "stream_url": "http://193.47.62.44/hls/gtgtgtAAAA.m3u8",
+          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
+          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_a74b791e677f"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Handball",
+      "event_name": "Switzerland Vs North Macedonia",
+      "eventInfo": {
+        "teamA": "Switzerland",
+        "teamB": "North Macedonia",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/38452/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/6886/image",
+        "eventName": "European Championship Women",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/63/image/dark",
+        "startTime": "04/12/2026 10:30:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "http://193.47.62.44/hls/gtgtgtAAAAA.m3u8",
+          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
+          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_e6e235ac4d6e"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "Dinamo Makhachkala Vs Krylya Sovetov Samara",
+      "eventInfo": {
+        "teamA": "Dinamo Makhachkala",
+        "teamB": "Krylya Sovetov Samara",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/362016/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2322/image",
+        "eventName": "Russian Premier League",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/203/image/dark",
+        "startTime": "04/12/2026 10:30:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "http://193.47.62.44/hls/gtgtgtAAAAAQ.m3u8",
+          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
+          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_a7fd97b7c01b"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "Wieczysta Kraków Vs MKS Korona Kielce",
+      "eventInfo": {
+        "teamA": "Wieczysta Kraków",
+        "teamB": "MKS Korona Kielce",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/334956/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/5065/image",
+        "eventName": "Ekstraklasa",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/202/image/dark",
+        "startTime": "04/12/2026 11:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://amg01334-beinsportsllc-beinxtra-localnow-kcy6r.amagi.tv/playlist.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_535fd9f51cc0"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "Galatasaray Vs Çaykur Rizespor",
+      "eventInfo": {
+        "teamA": "Galatasaray",
+        "teamB": "Çaykur Rizespor",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3061/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3064/image",
+        "eventName": "Trendyol Süper Lig",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/52/image/dark",
+        "startTime": "04/12/2026 11:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "BeIN SPORTS3 -- FHD",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/n7hbpksb18/out/v1/be5403be4a674a7da8b3c81b1fe79692/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "drm_key": "4fce30c060b7b0464ab765e24fee5ecc:65d612238736eec3794c7e75a6fd362c"
+        },
+        {
+          "channel_name": "beIN ESPNAOL FHD",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd?",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "drm_key": "74cbe15488783fab07ff8c702fabafcd:bb607803a49c2d6104f845e7886c971c"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_3bbc5a9ae646"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Basketball",
+      "event_name": "Beşiktaş JK Vs Panathinaikos BC",
+      "eventInfo": {
+        "teamA": "Beşiktaş JK",
+        "teamB": "Panathinaikos BC",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/6678/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3508/image",
+        "eventName": "Euroleague",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/138/image/dark",
+        "startTime": "04/12/2026 11:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://file.genoads.com/ch1.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_0cc0fd0dd332"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Boxing",
+      "event_name": "Adam Azim Vs Gabriel Gollaz Valenzuela",
+      "eventInfo": {
+        "teamA": "Adam Azim",
+        "teamB": "Gabriel Gollaz Valenzuela",
+        "teamAFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSojAXpDVYQ8eDCnzLF24wvEhrmjMu3xBp9gTvk86MnsQ&s=10",
+        "teamBFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSojAXpDVYQ8eDCnzLF24wvEhrmjMu3xBp9gTvk86MnsQ&s=10",
+        "eventName": "UFC EVENTO",
+        "event_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSojAXpDVYQ8eDCnzLF24wvEhrmjMu3xBp9gTvk86MnsQ&s=10",
+        "startTime": "04/12/2026 11:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
+          "referer": "https://gooz.aapmains.net"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_b9acc60ad8b2"
     },
     {
       "status": "LIVE",
@@ -1522,103 +1728,6 @@
       ],
       "id": "evt_88a250cde262",
       "isHot": false
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Wieczysta Kraków Vs MKS Korona Kielce",
-      "eventInfo": {
-        "teamA": "Wieczysta Kraków",
-        "teamB": "MKS Korona Kielce",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/334956/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/5065/image",
-        "eventName": "Ekstraklasa",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/202/image/dark",
-        "startTime": "04/12/2026 11:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://amg01334-beinsportsllc-beinxtra-localnow-kcy6r.amagi.tv/playlist.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_535fd9f51cc0"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Galatasaray Vs Çaykur Rizespor",
-      "eventInfo": {
-        "teamA": "Galatasaray",
-        "teamB": "Çaykur Rizespor",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3061/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3064/image",
-        "eventName": "Trendyol Süper Lig",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/52/image/dark",
-        "startTime": "04/12/2026 11:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "BeIN SPORTS3 -- FHD",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/n7hbpksb18/out/v1/be5403be4a674a7da8b3c81b1fe79692/cenc.mpd",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "drm_key": "4fce30c060b7b0464ab765e24fee5ecc:65d612238736eec3794c7e75a6fd362c"
-        },
-        {
-          "channel_name": "beIN ESPNAOL FHD",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd?",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "drm_key": "74cbe15488783fab07ff8c702fabafcd:bb607803a49c2d6104f845e7886c971c"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_3bbc5a9ae646"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Basketball",
-      "event_name": "Beşiktaş JK Vs Panathinaikos BC",
-      "eventInfo": {
-        "teamA": "Beşiktaş JK",
-        "teamB": "Panathinaikos BC",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/6678/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3508/image",
-        "eventName": "Euroleague",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/138/image/dark",
-        "startTime": "04/12/2026 11:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://file.genoads.com/ch1.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_0cc0fd0dd332"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Boxing",
-      "event_name": "Adam Azim Vs Gabriel Gollaz Valenzuela",
-      "eventInfo": {
-        "teamA": "Adam Azim",
-        "teamB": "Gabriel Gollaz Valenzuela",
-        "teamAFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSojAXpDVYQ8eDCnzLF24wvEhrmjMu3xBp9gTvk86MnsQ&s=10",
-        "teamBFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSojAXpDVYQ8eDCnzLF24wvEhrmjMu3xBp9gTvk86MnsQ&s=10",
-        "eventName": "UFC EVENTO",
-        "event_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSojAXpDVYQ8eDCnzLF24wvEhrmjMu3xBp9gTvk86MnsQ&s=10",
-        "startTime": "04/12/2026 11:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
-          "referer": "https://gooz.aapmains.net"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_b9acc60ad8b2"
     },
     {
       "status": "UPCOMING",
@@ -11446,6 +11555,28 @@
       ],
       "isHot": false,
       "id": "evt_6d7fb7379a72"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Football",
+      "event_name": "Beroe Stara Zagora Vs FC Chernomorets 1919 Burgas",
+      "eventInfo": {
+        "teamA": "Beroe Stara Zagora",
+        "teamB": "FC Chernomorets 1919 Burgas",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3281/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3283/image",
+        "eventName": "Vtora Liga",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/1135/image/dark",
+        "startTime": "04/12/2026 07:15:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://file.genoads.com/ch1.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_77f53582ae91"
     }
   ]
 }
