@@ -1,11 +1,11 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "09:00:43 PM 04-12-2026",
+  "last_update_time": "09:10:17 PM 04-12-2026",
   "total_matches": 470,
-  "live_match": 39,
-  "upcoming_match": 378,
-  "ended_match": 53,
+  "live_match": 42,
+  "upcoming_match": 373,
+  "ended_match": 55,
   "matches": [
     {
       "status": "LIVE",
@@ -565,23 +565,6 @@
     },
     {
       "status": "LIVE",
-      "Category": "Handball",
-      "event_name": "AS Ramat Hasharon Vs Maccabi Rishon Le Zion",
-      "eventInfo": {
-        "teamA": "AS Ramat Hasharon",
-        "teamB": "Maccabi Rishon Le Zion",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/80227/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/6756/image",
-        "eventName": "Division 1",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/1163/image/dark",
-        "startTime": "04/12/2026 06:00:00 PM"
-      },
-      "streams": [],
-      "isHot": false,
-      "id": "evt_dac3fda6fbf8"
-    },
-    {
-      "status": "LIVE",
       "Category": "Boxing",
       "event_name": "One Friday Fights Vs One Friday Fights",
       "eventInfo": {
@@ -616,41 +599,6 @@
       ],
       "isHot": false,
       "id": "evt_38747064c422"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Football",
-      "event_name": "Neom SC Vs Al-Kholood",
-      "eventInfo": {
-        "teamA": "Neom SC",
-        "teamB": "Al-Kholood",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/530631/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/269199/image",
-        "eventName": "Saudi Pro League",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
-        "startTime": "04/12/2026 06:40:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "HD STREAMING.",
-          "stream_url": "https://fhlsport956.cdq805neth.xyz/token-I0JykrmSKv-G6GF6y_Y5kTrQlMOHhX_jOHaox6YdETOks-LKHUFbA5QtqRJWWkkGQHzBwzNplfx4fJFNVhMK_JFkT0yyN4I.b/cfall/s2001/v3b/2q153p5snUE0pQbiY3OfLKxhZGO4p3EgZv50o3N%3D/hedy/sx_1001634/index.m3u8",
-          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
-          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
-        },
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel19.m3u8?",
-          "referer": "https://xlz.domainkqt.cc/"
-        },
-        {
-          "channel_name": "LOW QUALITY (USE VPN)",
-          "stream_url": "http://193.47.62.50/hls/FAFAFA.m3u8",
-          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
-          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_66581d13bc89"
     },
     {
       "status": "LIVE",
@@ -1199,6 +1147,98 @@
     },
     {
       "status": "LIVE",
+      "Category": "Football",
+      "event_name": "Durban City FC Vs Azam FC",
+      "eventInfo": {
+        "teamA": "Durban City FC",
+        "teamB": "Azam FC",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/829159/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/212411/image",
+        "eventName": "CAF Confederations Cup",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/1115/image/dark",
+        "startTime": "04/12/2026 10:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "beIN SPORTS 1 FHD",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd?",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "drm_key": "27759a440e8ad821b800b3de00cd5851:1b8743adee559f27845f55e8b4d639fe"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_d12b51669e83"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "Japan U17 Vs Colombia U17",
+      "eventInfo": {
+        "teamA": "Japan U17",
+        "teamB": "Colombia U17",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/22618/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/22592/image",
+        "eventName": "U17 World Championship",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/279/image/dark",
+        "startTime": "04/12/2026 10:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "DSPORTS + FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "drm_key": "f836853d8eac19446ed9535f5fc568b1:b3bc5ef00602b29abac7e482d3d9fbf3"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_8f5af2f369e0"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "Côte d'Ivoire Vs Senegal",
+      "eventInfo": {
+        "teamA": "Côte d'Ivoire",
+        "teamB": "Senegal",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/186328/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/316945/image",
+        "eventName": "International Friendly Games Women",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/852/image/dark",
+        "startTime": "04/12/2026 10:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://file.genoads.com/ch1.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_f1f1b5b07cb5"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "Algeria Vs Nigeria",
+      "eventInfo": {
+        "teamA": "Algeria",
+        "teamB": "Nigeria",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/180004/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/7420/image",
+        "eventName": "International Friendly Games Women",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/852/image/dark",
+        "startTime": "04/12/2026 10:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://file.genoads.com/ch1.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_6a76e73e56de"
+    },
+    {
+      "status": "LIVE",
       "Category": "Boxing",
       "event_name": "GROMDA Vs GROMDA",
       "eventInfo": {
@@ -1534,96 +1574,55 @@
       "isHot": false
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Football",
-      "event_name": "Durban City FC Vs Azam FC",
+      "event_name": "Al Ahli Vs Al Faysaly",
       "eventInfo": {
-        "teamA": "Durban City FC",
-        "teamB": "Azam FC",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/829159/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/212411/image",
-        "eventName": "CAF Confederations Cup",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/1115/image/dark",
-        "startTime": "04/12/2026 10:00:00 PM"
+        "teamA": "Al Ahli",
+        "teamB": "Al Faysaly",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/34469/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/56035/image",
+        "eventName": "Saudi League",
+        "event_logo": "https://imagecache.365scores.com/image/upload/f_png,w_24,h_24,c_limit,q_auto:eco,dpr_2,d_Countries:Round:122.png/v9/Competitions/light/649",
+        "startTime": "04/12/2026 09:15:00 PM"
       },
       "streams": [
         {
-          "channel_name": "beIN SPORTS 1 FHD",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd?",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "drm_key": "27759a440e8ad821b800b3de00cd5851:1b8743adee559f27845f55e8b4d639fe"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_d12b51669e83"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Japan U17 Vs Colombia U17",
-      "eventInfo": {
-        "teamA": "Japan U17",
-        "teamB": "Colombia U17",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/22618/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/22592/image",
-        "eventName": "U17 World Championship",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/279/image/dark",
-        "startTime": "04/12/2026 10:00:00 PM"
-      },
-      "streams": [
+          "channel_name": "Server - 1",
+          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel6.flv",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel6/off-tvc?is_off_add=false",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        },
         {
-          "channel_name": "DSPORTS + FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "drm_key": "f836853d8eac19446ed9535f5fc568b1:b3bc5ef00602b29abac7e482d3d9fbf3"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_8f5af2f369e0"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Côte d'Ivoire Vs Senegal",
-      "eventInfo": {
-        "teamA": "Côte d'Ivoire",
-        "teamB": "Senegal",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/186328/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/316945/image",
-        "eventName": "International Friendly Games Women",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/852/image/dark",
-        "startTime": "04/12/2026 10:00:00 PM"
-      },
-      "streams": [
+          "channel_name": "Server - 2",
+          "stream_url": "https://live2.streamhaulcdn.com/livecdn/channel-6.flv?auth_key=3000001796393956-0-0-34798ede865d3cbfd5f26ac4b583041c",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-6/off-tvc?is_off_add=false",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        },
         {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://file.genoads.com/ch1.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_f1f1b5b07cb5"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Algeria Vs Nigeria",
-      "eventInfo": {
-        "teamA": "Algeria",
-        "teamB": "Nigeria",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/180004/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/7420/image",
-        "eventName": "International Friendly Games Women",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/852/image/dark",
-        "startTime": "04/12/2026 10:00:00 PM"
-      },
-      "streams": [
+          "channel_name": "Server - 3",
+          "stream_url": "http://193.47.62.50/hls/H666QQQQAAA.m3u8",
+          "referer": "http://www.fawanews.sc/",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        },
         {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://file.genoads.com/ch1.m3u8"
+          "channel_name": "Server - 4",
+          "stream_url": "https://pull.niur.live/live/stream-459401_lhd.m3u8?txSecret=f40585b2efdc9623742510a3fe3ddc58&txTime=6b131666",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "Server - 5",
+          "stream_url": "https://pull.niues.live/live/stream-622241_lhd.m3u8?auth_key=1796395030-0-0-162dad1023967b2278cfda13c9743c5d",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "Server - 6",
+          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel6.m3u8",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
         }
       ],
-      "isHot": false,
-      "id": "evt_6a76e73e56de"
+      "id": "evt_88a250cde262",
+      "isHot": false
     },
     {
       "status": "UPCOMING",
@@ -6246,57 +6245,6 @@
       ],
       "isHot": false,
       "id": "evt_cf1a3ad985ad"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Al Ahli Vs Al Faysaly",
-      "eventInfo": {
-        "teamA": "Al Ahli",
-        "teamB": "Al Faysaly",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/34469/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/56035/image",
-        "eventName": "Saudi League",
-        "event_logo": "https://imagecache.365scores.com/image/upload/f_png,w_24,h_24,c_limit,q_auto:eco,dpr_2,d_Countries:Round:122.png/v9/Competitions/light/649",
-        "startTime": "04/12/2026 09:15:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "Server - 1",
-          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel6.flv",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel6/off-tvc?is_off_add=false",
-          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-        },
-        {
-          "channel_name": "Server - 2",
-          "stream_url": "https://live2.streamhaulcdn.com/livecdn/channel-6.flv?auth_key=3000001796393956-0-0-34798ede865d3cbfd5f26ac4b583041c",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-6/off-tvc?is_off_add=false",
-          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-        },
-        {
-          "channel_name": "Server - 3",
-          "stream_url": "http://193.47.62.50/hls/H666QQQQAAA.m3u8",
-          "referer": "http://www.fawanews.sc/",
-          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-        },
-        {
-          "channel_name": "Server - 4",
-          "stream_url": "https://pull.niur.live/live/stream-459401_lhd.m3u8?txSecret=f40585b2efdc9623742510a3fe3ddc58&txTime=6b131666",
-          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-        },
-        {
-          "channel_name": "Server - 5",
-          "stream_url": "https://pull.niues.live/live/stream-622241_lhd.m3u8?auth_key=1796395030-0-0-162dad1023967b2278cfda13c9743c5d",
-          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-        },
-        {
-          "channel_name": "Server - 6",
-          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel6.m3u8",
-          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
-        }
-      ],
-      "id": "evt_88a250cde262",
-      "isHot": false
     },
     {
       "status": "UPCOMING",
@@ -11454,6 +11402,58 @@
       ],
       "isHot": false,
       "id": "evt_ca409592a551"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Handball",
+      "event_name": "AS Ramat Hasharon Vs Maccabi Rishon Le Zion",
+      "eventInfo": {
+        "teamA": "AS Ramat Hasharon",
+        "teamB": "Maccabi Rishon Le Zion",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/80227/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/6756/image",
+        "eventName": "Division 1",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/1163/image/dark",
+        "startTime": "04/12/2026 06:00:00 PM"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_dac3fda6fbf8"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Football",
+      "event_name": "Neom SC Vs Al-Kholood",
+      "eventInfo": {
+        "teamA": "Neom SC",
+        "teamB": "Al-Kholood",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/530631/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/269199/image",
+        "eventName": "Saudi Pro League",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
+        "startTime": "04/12/2026 06:40:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "HD STREAMING.",
+          "stream_url": "https://fhlsport956.cdq805neth.xyz/token-I0JykrmSKv-G6GF6y_Y5kTrQlMOHhX_jOHaox6YdETOks-LKHUFbA5QtqRJWWkkGQHzBwzNplfx4fJFNVhMK_JFkT0yyN4I.b/cfall/s2001/v3b/2q153p5snUE0pQbiY3OfLKxhZGO4p3EgZv50o3N%3D/hedy/sx_1001634/index.m3u8",
+          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
+          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel19.m3u8?",
+          "referer": "https://xlz.domainkqt.cc/"
+        },
+        {
+          "channel_name": "LOW QUALITY (USE VPN)",
+          "stream_url": "http://193.47.62.50/hls/FAFAFA.m3u8",
+          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
+          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_66581d13bc89"
     }
   ]
 }
