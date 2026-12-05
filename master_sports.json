@@ -1,11 +1,11 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "06:30:21 AM 05-12-2026",
-  "total_matches": 465,
-  "live_match": 37,
+  "last_update_time": "06:40:16 AM 05-12-2026",
+  "total_matches": 479,
+  "live_match": 52,
   "upcoming_match": 345,
-  "ended_match": 83,
+  "ended_match": 82,
   "matches": [
     {
       "status": "LIVE",
@@ -331,6 +331,35 @@
     {
       "status": "LIVE",
       "Category": "Boxing",
+      "event_name": "Zuffa Boxing 14 Vs Zuffa Boxing 14",
+      "eventInfo": {
+        "teamA": "Zuffa Boxing 14",
+        "teamB": "Zuffa Boxing 14",
+        "teamAFlag": "http://img.sofascore.com/api/v1/unique-tournament/19906/image/dark",
+        "teamBFlag": "http://img.sofascore.com/api/v1/unique-tournament/19906/image/dark",
+        "eventName": "Zuffa Boxing 14",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/19906/image/dark",
+        "startTime": "04/12/2026 10:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "HD QUALITY",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/61790/load-playlist-multi?&.m3u8",
+          "referer": "https://gooz.aapmains.net"
+        },
+        {
+          "channel_name": "LOW QUALITY (USE VPN)",
+          "stream_url": "http://193.47.62.41/hls/QAQAQA.m3u8",
+          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
+          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_342c359e2ae8"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Boxing",
       "event_name": "Adam Azim Vs Gabriel Gollaz Valenzuela",
       "eventInfo": {
         "teamA": "Adam Azim",
@@ -359,25 +388,26 @@
     },
     {
       "status": "LIVE",
-      "Category": "Football",
-      "event_name": "Argentina Vs Uruguay",
+      "Category": "Basketball",
+      "event_name": "Seton Hill Griffins Vs Shepherd Rams",
       "eventInfo": {
-        "teamA": "Argentina",
-        "teamB": "Uruguay",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/7409/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/60270/image",
-        "eventName": "International Friendly Games Women",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/852/image/dark",
+        "teamA": "Seton Hill Griffins",
+        "teamB": "Shepherd Rams",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/303242/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/303232/image",
+        "eventName": "NCAA Men",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/648/image/dark",
         "startTime": "05/12/2026 04:00:00 AM"
       },
       "streams": [
         {
           "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://file.genoads.com/ch1.m3u8"
+          "stream_url": "https://chatgpt.hereisman.net/playlist/61812/load-playlist-multi?&.m3u8",
+          "referer": "https://gooz.aapmains.net"
         }
       ],
       "isHot": false,
-      "id": "evt_d2a3fce5082c"
+      "id": "evt_588af2755c5c"
     },
     {
       "status": "LIVE",
@@ -404,6 +434,52 @@
     },
     {
       "status": "LIVE",
+      "Category": "Basketball",
+      "event_name": "Bryant Bulldogs Vs Brown Bears",
+      "eventInfo": {
+        "teamA": "Bryant Bulldogs",
+        "teamB": "Brown Bears",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/101865/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/87208/image",
+        "eventName": "NCAA Men's Division I",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/33651/image/dark",
+        "startTime": "05/12/2026 05:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/61801/load-playlist-multi?&.m3u8",
+          "referer": "https://gooz.aapmains.net"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_815c8dc577e1"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Basketball",
+      "event_name": "Tennessee State Tigers Vs Grambling St Tigers",
+      "eventInfo": {
+        "teamA": "Tennessee State Tigers",
+        "teamB": "Grambling St Tigers",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/86756/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/101901/image",
+        "eventName": "NCAA Men's Division I",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/33651/image/dark",
+        "startTime": "05/12/2026 05:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/61799/load-playlist-multi?&.m3u8",
+          "referer": "https://gooz.aapmains.net"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_b3467955a7cf"
+    },
+    {
+      "status": "LIVE",
       "Category": "Other",
       "event_name": "Calgary Roughnecks Vs Halifax Thunderbirds",
       "eventInfo": {
@@ -425,6 +501,29 @@
       ],
       "isHot": false,
       "id": "evt_09f3a3d61b9b"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Basketball",
+      "event_name": "Niagara Purple Eagles Vs Mount St Mary's Mountaineers",
+      "eventInfo": {
+        "teamA": "Niagara Purple Eagles",
+        "teamB": "Mount St Mary's Mountaineers",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/86854/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/86808/image",
+        "eventName": "NCAA Men's Division I",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/33651/image/dark",
+        "startTime": "05/12/2026 05:30:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/61802/load-playlist-multi?&.m3u8",
+          "referer": "https://gooz.aapmains.net"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_4e1b1478d497"
     },
     {
       "status": "LIVE",
@@ -477,6 +576,16 @@
           "channel_name": "HD QUALITY 3",
           "stream_url": "https://chatgpt.hereisman.net/playlist/61814/load-playlist-multi?&.m3u8",
           "referer": "https://gooz.aapmains.net"
+        },
+        {
+          "channel_name": "QUALITY + HD",
+          "stream_url": "https://live01-cn-ali.kdptepw.cn/live/01836991_tsc.m3u8"
+        },
+        {
+          "channel_name": "LOW QUALITY (USE VPN)",
+          "stream_url": "http://193.47.62.55/hls/F999.m3u8",
+          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
+          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
         }
       ],
       "isHot": false,
@@ -506,6 +615,15 @@
           "channel_name": "NOVA1 SPORTS FHD",
           "stream_url": "https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd",
           "drm_key": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
+        },
+        {
+          "channel_name": "HD QUALITY",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/61813/load-playlist-multi?&.m3u8",
+          "referer": "https://gooz.aapmains.net"
+        },
+        {
+          "channel_name": "SPORTSCAST",
+          "stream_url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/eb9af19b-8a11-442d-ac17-d5412a1081e4/master.m3u8"
         }
       ],
       "isHot": false,
@@ -529,6 +647,11 @@
           "channel_name": "FOX DEPORTES FHD",
           "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd",
           "drm_key": "d1a163914db8ffad2c3e94f979896a0d:9728800a3959aafdd5b0bcfbf3768811"
+        },
+        {
+          "channel_name": "QUALITY + HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/61820/load-playlist-multi?&.m3u8",
+          "referer": "https://gooz.aapmains.net"
         }
       ],
       "isHot": false,
@@ -559,10 +682,153 @@
           "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd",
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
           "drm_key": "d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37"
+        },
+        {
+          "channel_name": "QUALITY + HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/61810/load-playlist-multi?&.m3u8",
+          "referer": "https://gooz.aapmains.net"
         }
       ],
       "isHot": false,
       "id": "evt_e7fab047678a"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Basketball",
+      "event_name": "High Point Panthers Vs Wagner Seahawks",
+      "eventInfo": {
+        "teamA": "High Point Panthers",
+        "teamB": "Wagner Seahawks",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/89120/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/86858/image",
+        "eventName": "NCAA Men's Division I",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/33651/image/dark",
+        "startTime": "05/12/2026 06:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/61806/load-playlist-multi?&.m3u8",
+          "referer": "https://gooz.aapmains.net"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_883191b602b5"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Basketball",
+      "event_name": "Siena Saints Vs Merrimack Warriors",
+      "eventInfo": {
+        "teamA": "Siena Saints",
+        "teamB": "Merrimack Warriors",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/34651/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/303384/image",
+        "eventName": "NCAA Men's Division I",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/33651/image/dark",
+        "startTime": "05/12/2026 06:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/61817/load-playlist-multi?&.m3u8",
+          "referer": "https://gooz.aapmains.net"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_b69713e82a44"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Basketball",
+      "event_name": "Marist Red Foxes Vs Sacred Heart Pioneers",
+      "eventInfo": {
+        "teamA": "Marist Red Foxes",
+        "teamB": "Sacred Heart Pioneers",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/87186/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/212443/image",
+        "eventName": "NCAA Men's Division I",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/33651/image/dark",
+        "startTime": "05/12/2026 06:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/61807/load-playlist-multi?&.m3u8",
+          "referer": "https://gooz.aapmains.net"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_1ac9cef29eff"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Basketball",
+      "event_name": "Iona Gaels Vs Quinnipiac Bobcats",
+      "eventInfo": {
+        "teamA": "Iona Gaels",
+        "teamB": "Quinnipiac Bobcats",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/66338/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/101915/image",
+        "eventName": "NCAA Men's Division I",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/33651/image/dark",
+        "startTime": "05/12/2026 06:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/61809/load-playlist-multi?&.m3u8",
+          "referer": "https://gooz.aapmains.net"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_599446aae7f9"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Basketball",
+      "event_name": "Fairfield Stags Vs Manhattan Jaspers",
+      "eventInfo": {
+        "teamA": "Fairfield Stags",
+        "teamB": "Manhattan Jaspers",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/86680/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/87210/image",
+        "eventName": "NCAA Men's Division I",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/33651/image/dark",
+        "startTime": "05/12/2026 06:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/61803/load-playlist-multi?&.m3u8",
+          "referer": "https://gooz.aapmains.net"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_d3c3b9107f88"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Basketball",
+      "event_name": "Canisius Golden Griffins Vs Rider Broncs",
+      "eventInfo": {
+        "teamA": "Canisius Golden Griffins",
+        "teamB": "Rider Broncs",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/86616/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/86830/image",
+        "eventName": "NCAA Men's Division I",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/33651/image/dark",
+        "startTime": "05/12/2026 06:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/61815/load-playlist-multi?&.m3u8",
+          "referer": "https://gooz.aapmains.net"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_ed128938f456"
     },
     {
       "status": "LIVE",
@@ -577,7 +843,13 @@
         "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",
         "startTime": "05/12/2026 07:00:00 AM"
       },
-      "streams": [],
+      "streams": [
+        {
+          "channel_name": "QUALITY + HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/61823/load-playlist-multi?&.m3u8",
+          "referer": "https://gooz.aapmains.net"
+        }
+      ],
       "isHot": false,
       "id": "evt_f1047ca07d29"
     },
@@ -606,6 +878,11 @@
           "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd",
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
           "drm_key": "d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37"
+        },
+        {
+          "channel_name": "QUALITY + HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/61825/load-playlist-multi?&.m3u8",
+          "referer": "https://gooz.aapmains.net"
         }
       ],
       "isHot": false,
@@ -629,10 +906,140 @@
           "channel_name": "PREMIER1 SPORTS FHD",
           "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd",
           "drm_key": "1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f"
+        },
+        {
+          "channel_name": "QUALITY + HD 1",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/61827/load-playlist-multi?&.m3u8",
+          "referer": "https://gooz.aapmains.net"
+        },
+        {
+          "channel_name": "QUALITY + HD 2",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/61826/load-playlist-multi?&.m3u8",
+          "referer": "https://gooz.aapmains.net"
+        },
+        {
+          "channel_name": "SPORTSCAST",
+          "stream_url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/f04daa6a-18f9-4978-8d7b-efca84b82e14/master.m3u8"
         }
       ],
       "isHot": false,
       "id": "evt_5451bb254635"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Boxing",
+      "event_name": "Pague Vs Richman",
+      "eventInfo": {
+        "teamA": "Pague",
+        "teamB": "Richman",
+        "teamAFlag": "https://pbs.twimg.com/profile_images/1940954590309957632/wkD83W5C_400x400.jpg",
+        "teamBFlag": "https://pbs.twimg.com/profile_images/1940954590309957632/wkD83W5C_400x400.jpg",
+        "eventName": "BKFC Fight Night: Pague vs Richman",
+        "event_logo": "https://pbs.twimg.com/profile_images/1940954590309957632/wkD83W5C_400x400.jpg",
+        "startTime": "05/12/2026 07:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/61822/load-playlist-multi?&.m3u8",
+          "referer": "https://gooz.aapmains.net"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_aec5bbb3e5ea"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Basketball",
+      "event_name": "North Texas Mean Green Vs Bradley Braves",
+      "eventInfo": {
+        "teamA": "North Texas Mean Green",
+        "teamB": "Bradley Braves",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/41203/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/86704/image",
+        "eventName": "NCAA Men's Division I",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/33651/image/dark",
+        "startTime": "05/12/2026 07:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/61824/load-playlist-multi?&.m3u8",
+          "referer": "https://gooz.aapmains.net"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_eb632667cdf6"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Basketball",
+      "event_name": "Rice Owls Vs Sam Houston State Bearkats",
+      "eventInfo": {
+        "teamA": "Rice Owls",
+        "teamB": "Sam Houston State Bearkats",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/87344/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/41205/image",
+        "eventName": "NCAA Men's Division I",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/33651/image/dark",
+        "startTime": "05/12/2026 07:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/61828/load-playlist-multi?&.m3u8",
+          "referer": "https://gooz.aapmains.net"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_92e2edf8aec0"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "Universitario de Deportes Vs Sport Huancayo",
+      "eventInfo": {
+        "teamA": "Universitario de Deportes",
+        "teamB": "Sport Huancayo",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2305/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/33895/image",
+        "eventName": "Liga 1 Te Apuesto",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/406/image/dark",
+        "startTime": "05/12/2026 07:30:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "LOW QUALITY (USE VPN)",
+          "stream_url": "http://193.47.62.50/hls/DIIIAAAQQQ.m3u8",
+          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
+          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_6f408ebe9a42"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Basketball",
+      "event_name": "Norfolk State Vs Florida A&M Rattlers",
+      "eventInfo": {
+        "teamA": "Norfolk State",
+        "teamB": "Florida A&M Rattlers",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/66380/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/236870/image",
+        "eventName": "NCAA Men's Division I",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/33651/image/dark",
+        "startTime": "05/12/2026 07:30:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
+          "referer": "https://gooz.aapmains.net"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_95d990153392"
     },
     {
       "status": "LIVE",
@@ -1336,23 +1743,6 @@
     },
     {
       "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Universitario de Deportes Vs Sport Huancayo",
-      "eventInfo": {
-        "teamA": "Universitario de Deportes",
-        "teamB": "Sport Huancayo",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2305/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/33895/image",
-        "eventName": "Liga 1 Te Apuesto",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/406/image/dark",
-        "startTime": "05/12/2026 07:30:00 AM"
-      },
-      "streams": [],
-      "isHot": false,
-      "id": "evt_6f408ebe9a42"
-    },
-    {
-      "status": "UPCOMING",
       "Category": "American football",
       "event_name": "New Mexico Lobos Vs North Dakota State Bison",
       "eventInfo": {
@@ -1386,7 +1776,12 @@
         "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
         "startTime": "05/12/2026 08:00:00 AM"
       },
-      "streams": [],
+      "streams": [
+        {
+          "channel_name": "SPORTSCAST",
+          "stream_url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/3f3ccca6-445f-4955-99eb-4d0393539ce8/master.m3u8"
+        }
+      ],
       "isHot": false,
       "id": "evt_2c26a4a11be0"
     },
@@ -1403,7 +1798,14 @@
         "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
         "startTime": "05/12/2026 08:30:00 AM"
       },
-      "streams": [],
+      "streams": [
+        {
+          "channel_name": "LOW QUALITY (USE VPN)",
+          "stream_url": "http://193.47.62.55/hls/F999A.m3u8",
+          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
+          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
+        }
+      ],
       "isHot": false,
       "id": "evt_33f4fdd31690"
     },
@@ -1431,10 +1833,37 @@
           "channel_name": "NOVA1 SPORTS FHD",
           "stream_url": "https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd",
           "drm_key": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
+        },
+        {
+          "channel_name": "SPORTSCAST",
+          "stream_url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/3dd6742e-5179-42e3-bf0b-f4386e7b91c9/master.m3u8"
         }
       ],
       "isHot": false,
       "id": "evt_303b932fe662"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Basketball",
+      "event_name": "Loyola Marymount Lions Vs Hawaii Rainbow Warriors",
+      "eventInfo": {
+        "teamA": "Loyola Marymount Lions",
+        "teamB": "Hawaii Rainbow Warriors",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/86822/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/87198/image",
+        "eventName": "NCAA Men's Division I",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/33651/image/dark",
+        "startTime": "05/12/2026 09:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
+          "referer": "https://gooz.aapmains.net"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_b3d94fa7d7be"
     },
     {
       "status": "UPCOMING",
@@ -10909,35 +11338,6 @@
       ],
       "isHot": false,
       "id": "evt_6a76e73e56de"
-    },
-    {
-      "status": "ENDED",
-      "Category": "Boxing",
-      "event_name": "Zuffa Boxing 14 Vs Zuffa Boxing 14",
-      "eventInfo": {
-        "teamA": "Zuffa Boxing 14",
-        "teamB": "Zuffa Boxing 14",
-        "teamAFlag": "http://img.sofascore.com/api/v1/unique-tournament/19906/image/dark",
-        "teamBFlag": "http://img.sofascore.com/api/v1/unique-tournament/19906/image/dark",
-        "eventName": "Zuffa Boxing 14",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/19906/image/dark",
-        "startTime": "04/12/2026 10:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "HD QUALITY",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/61790/load-playlist-multi?&.m3u8",
-          "referer": "https://gooz.aapmains.net"
-        },
-        {
-          "channel_name": "LOW QUALITY (USE VPN)",
-          "stream_url": "http://193.47.62.41/hls/QAQAQA.m3u8",
-          "referer": "https://nadia01eo.tn76degree12ec3out.cfd",
-          "user_agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_342c359e2ae8"
     },
     {
       "status": "ENDED",
