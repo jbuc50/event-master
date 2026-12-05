@@ -1,11 +1,11 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "03:00:27 AM 06-12-2026",
+  "last_update_time": "03:10:17 AM 06-12-2026",
   "total_matches": 424,
   "live_match": 47,
-  "upcoming_match": 281,
-  "ended_match": 96,
+  "upcoming_match": 279,
+  "ended_match": 98,
   "matches": [
     {
       "status": "LIVE",
@@ -458,51 +458,6 @@
       ],
       "isHot": false,
       "id": "evt_881dd8095dd6"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Basketball",
-      "event_name": "Creighton Bluejays Vs Nebraska Cornhuskers",
-      "eventInfo": {
-        "teamA": "Creighton Bluejays",
-        "teamB": "Nebraska Cornhuskers",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/66364/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/86762/image",
-        "eventName": "NCAA Men's Division I",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/33651/image/dark",
-        "startTime": "06/12/2026 12:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
-          "referer": "https://gooz.aapmains.net"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_0e187e3e0da6"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Football",
-      "event_name": "Juve Stabia Vs Benevento",
-      "eventInfo": {
-        "teamA": "Juve Stabia",
-        "teamB": "Benevento",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/5324/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2759/image",
-        "eventName": "Serie B",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/53/image/dark",
-        "startTime": "06/12/2026 12:30:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://file.genoads.com/ch1.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_0f97df6ed2ea"
     },
     {
       "status": "LIVE",
@@ -1493,6 +1448,46 @@
     {
       "status": "LIVE",
       "Category": "Football",
+      "event_name": "Deportivo Cali Vs América de Cali",
+      "eventInfo": {
+        "teamA": "Deportivo Cali",
+        "teamB": "América de Cali",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/6112/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/6102/image",
+        "eventName": "Primera A",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/11539/image/dark",
+        "startTime": "06/12/2026 03:45:00 AM"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_6f0a4434cfe8"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Basketball",
+      "event_name": "Miami Hurricanes Vs Stetson Hatters",
+      "eventInfo": {
+        "teamA": "Miami Hurricanes",
+        "teamB": "Stetson Hatters",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/86752/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/101887/image",
+        "eventName": "NCAA Men's Division I",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/33651/image/dark",
+        "startTime": "06/12/2026 04:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
+          "referer": "https://gooz.aapmains.net"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_99503dbd61c2"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
       "event_name": "AZ Alkmaar Vs PSV",
       "eventInfo": {
         "teamA": "AZ Alkmaar",
@@ -1752,46 +1747,6 @@
       ],
       "id": "evt_3c5d7f7f19c1",
       "isHot": false
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Deportivo Cali Vs América de Cali",
-      "eventInfo": {
-        "teamA": "Deportivo Cali",
-        "teamB": "América de Cali",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/6112/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/6102/image",
-        "eventName": "Primera A",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/11539/image/dark",
-        "startTime": "06/12/2026 03:45:00 AM"
-      },
-      "streams": [],
-      "isHot": false,
-      "id": "evt_6f0a4434cfe8"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Basketball",
-      "event_name": "Miami Hurricanes Vs Stetson Hatters",
-      "eventInfo": {
-        "teamA": "Miami Hurricanes",
-        "teamB": "Stetson Hatters",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/86752/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/101887/image",
-        "eventName": "NCAA Men's Division I",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/33651/image/dark",
-        "startTime": "06/12/2026 04:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
-          "referer": "https://gooz.aapmains.net"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_99503dbd61c2"
     },
     {
       "status": "UPCOMING",
@@ -9514,6 +9469,51 @@
       ],
       "isHot": false,
       "id": "evt_b919ac6ddbc8"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Basketball",
+      "event_name": "Creighton Bluejays Vs Nebraska Cornhuskers",
+      "eventInfo": {
+        "teamA": "Creighton Bluejays",
+        "teamB": "Nebraska Cornhuskers",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/66364/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/86762/image",
+        "eventName": "NCAA Men's Division I",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/33651/image/dark",
+        "startTime": "06/12/2026 12:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
+          "referer": "https://gooz.aapmains.net"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_0e187e3e0da6"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Football",
+      "event_name": "Juve Stabia Vs Benevento",
+      "eventInfo": {
+        "teamA": "Juve Stabia",
+        "teamB": "Benevento",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/5324/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2759/image",
+        "eventName": "Serie B",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/53/image/dark",
+        "startTime": "06/12/2026 12:30:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://file.genoads.com/ch1.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_0f97df6ed2ea"
     }
   ]
 }
