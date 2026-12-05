@@ -1,10 +1,10 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "04:00:34 PM 05-12-2026",
+  "last_update_time": "04:10:17 PM 05-12-2026",
   "total_matches": 466,
-  "live_match": 11,
-  "upcoming_match": 432,
+  "live_match": 12,
+  "upcoming_match": 431,
   "ended_match": 23,
   "matches": [
     {
@@ -420,6 +420,30 @@
     },
     {
       "status": "LIVE",
+      "Category": "Other",
+      "event_name": "BIATHLON Vs BIATHLON",
+      "eventInfo": {
+        "teamA": "BIATHLON",
+        "teamB": "BIATHLON",
+        "teamAFlag": "https://www.shutterstock.com/image-vector/biathlon-race-isolated-vector-silhouette-260nw-2511958219.jpg",
+        "teamBFlag": "https://www.shutterstock.com/image-vector/biathlon-race-isolated-vector-silhouette-260nw-2511958219.jpg",
+        "eventName": "BIATHLON",
+        "event_logo": "https://www.shutterstock.com/image-vector/biathlon-race-isolated-vector-silhouette-260nw-2511958219.jpg",
+        "startTime": "05/12/2026 05:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "TNT2UK SPORTS FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "drm_key": "f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_ad10f700fe41"
+    },
+    {
+      "status": "LIVE",
       "Category": "Cricket",
       "event_name": "Sydney Sixers Women Vs Perth Scorchers Women",
       "eventInfo": {
@@ -470,30 +494,6 @@
       ],
       "id": "evt_b67afb19240e",
       "isHot": false
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Other",
-      "event_name": "BIATHLON Vs BIATHLON",
-      "eventInfo": {
-        "teamA": "BIATHLON",
-        "teamB": "BIATHLON",
-        "teamAFlag": "https://www.shutterstock.com/image-vector/biathlon-race-isolated-vector-silhouette-260nw-2511958219.jpg",
-        "teamBFlag": "https://www.shutterstock.com/image-vector/biathlon-race-isolated-vector-silhouette-260nw-2511958219.jpg",
-        "eventName": "BIATHLON",
-        "event_logo": "https://www.shutterstock.com/image-vector/biathlon-race-isolated-vector-silhouette-260nw-2511958219.jpg",
-        "startTime": "05/12/2026 05:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "TNT2UK SPORTS FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "drm_key": "f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_ad10f700fe41"
     },
     {
       "status": "UPCOMING",
