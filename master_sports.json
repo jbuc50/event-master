@@ -1,11 +1,11 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "12:00:26 AM 06-12-2026",
+  "last_update_time": "12:10:16 AM 06-12-2026",
   "total_matches": 432,
-  "live_match": 49,
-  "upcoming_match": 316,
-  "ended_match": 67,
+  "live_match": 51,
+  "upcoming_match": 311,
+  "ended_match": 70,
   "matches": [
     {
       "status": "LIVE",
@@ -406,75 +406,6 @@
       ],
       "isHot": false,
       "id": "evt_614da1f441fd"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Rugby",
-      "event_name": "Sharks Vs Stormers",
-      "eventInfo": {
-        "teamA": "Sharks",
-        "teamB": "Stormers",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4187/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4188/image",
-        "eventName": "United Rugby Championship",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/419/image/dark",
-        "startTime": "05/12/2026 09:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "PREMIER1 SPORTS FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd",
-          "drm_key": "1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_72bce09b602a"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Rugby",
-      "event_name": "Cardiff Rugby Vs Ulster Rugby",
-      "eventInfo": {
-        "teamA": "Cardiff Rugby",
-        "teamB": "Ulster Rugby",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4215/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4211/image",
-        "eventName": "United Rugby Championship",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/419/image/dark",
-        "startTime": "05/12/2026 09:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "PREMIERE2 SPORTS FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "drm_key": "1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_98f5630d1029"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Rugby",
-      "event_name": "Gloucester Rugby Vs Newcastle Red Bulls",
-      "eventInfo": {
-        "teamA": "Gloucester Rugby",
-        "teamB": "Newcastle Red Bulls",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4202/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4192/image",
-        "eventName": "Prem Rugby",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/424/image/dark",
-        "startTime": "05/12/2026 09:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "TNT5",
-          "stream_url": "https://file.genoads.com/ch1.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_5abc4d79fc0c"
     },
     {
       "status": "LIVE",
@@ -1341,6 +1272,131 @@
     },
     {
       "status": "LIVE",
+      "Category": "Football",
+      "event_name": "AZ Alkmaar Vs PSV Eindhoven",
+      "eventInfo": {
+        "teamA": "AZ Alkmaar",
+        "teamB": "PSV Eindhoven",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2950/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2952/image",
+        "eventName": "VriendenLoterij Eredivisie",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/37/image/dark",
+        "startTime": "06/12/2026 01:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "NOVA2 SPORTS FHD",
+          "stream_url": "https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd",
+          "drm_key": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
+        },
+        {
+          "channel_name": "SportDigital FussBall",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd",
+          "drm_key": "0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_c0e5aa6f5aa1"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "Maghreb Fes Vs Al-Hilal Omdurman",
+      "eventInfo": {
+        "teamA": "Maghreb Fes",
+        "teamB": "Al-Hilal Omdurman",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/55035/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/69322/image",
+        "eventName": "CAF Champions League",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/1054/image/dark",
+        "startTime": "06/12/2026 01:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "beIN XTRA FHD",
+          "stream_url": "https://amg01334-beinsportsllc-beinxtra-localnow-kcy6r.amagi.tv/playlist.m3u8"
+        },
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://bl.rutube.ru/livestream/05550e441b09aeec53e60de66b6c47bf/index.m3u8?s=hwQ5xTdvvKa3RjqhBJbFQQ&e=2095137026&scheme=https",
+          "user_agent": "Mozilla"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_12bc0906d1a4"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Hockey",
+      "event_name": "Nashville Predators Vs Columbus Blue Jackets",
+      "eventInfo": {
+        "teamA": "Nashville Predators",
+        "teamB": "Columbus Blue Jackets",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3705/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3683/image",
+        "eventName": "NHL",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
+        "startTime": "06/12/2026 01:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
+          "referer": "https://gooz.aapmains.net"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_c44f673557fd"
+    },
+    {
+      "status": "LIVE",
+      "Category": "American football",
+      "event_name": "Prairie View A&M Panthers Vs Alabama A&M Bulldogs",
+      "eventInfo": {
+        "teamA": "Prairie View A&M Panthers",
+        "teamB": "Alabama A&M Bulldogs",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/296414/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/296556/image",
+        "eventName": "NCAA Division FCS",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/32200/image/dark",
+        "startTime": "06/12/2026 01:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "TSN5 SPORTS FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "drm_key": "385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_b459c12e28b7"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Basketball",
+      "event_name": "LSU Tigers Vs Hofstra Pride",
+      "eventInfo": {
+        "teamA": "LSU Tigers",
+        "teamB": "Hofstra Pride",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/34600/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/87466/image",
+        "eventName": "NCAA Men's Division I",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/33651/image/dark",
+        "startTime": "06/12/2026 01:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
+          "referer": "https://gooz.aapmains.net"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_6eb5c60ec749"
+    },
+    {
+      "status": "LIVE",
       "Category": "Cricket",
       "event_name": "Abu Dhabi Knight Riders Vs Gulf Giants",
       "eventInfo": {
@@ -1771,131 +1827,6 @@
       ],
       "id": "evt_5f6584e6d977",
       "isHot": false
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "AZ Alkmaar Vs PSV Eindhoven",
-      "eventInfo": {
-        "teamA": "AZ Alkmaar",
-        "teamB": "PSV Eindhoven",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2950/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2952/image",
-        "eventName": "VriendenLoterij Eredivisie",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/37/image/dark",
-        "startTime": "06/12/2026 01:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "NOVA2 SPORTS FHD",
-          "stream_url": "https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd",
-          "drm_key": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
-        },
-        {
-          "channel_name": "SportDigital FussBall",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd",
-          "drm_key": "0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_c0e5aa6f5aa1"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Maghreb Fes Vs Al-Hilal Omdurman",
-      "eventInfo": {
-        "teamA": "Maghreb Fes",
-        "teamB": "Al-Hilal Omdurman",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/55035/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/69322/image",
-        "eventName": "CAF Champions League",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/1054/image/dark",
-        "startTime": "06/12/2026 01:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "beIN XTRA FHD",
-          "stream_url": "https://amg01334-beinsportsllc-beinxtra-localnow-kcy6r.amagi.tv/playlist.m3u8"
-        },
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://bl.rutube.ru/livestream/05550e441b09aeec53e60de66b6c47bf/index.m3u8?s=hwQ5xTdvvKa3RjqhBJbFQQ&e=2095137026&scheme=https",
-          "user_agent": "Mozilla"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_12bc0906d1a4"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Hockey",
-      "event_name": "Nashville Predators Vs Columbus Blue Jackets",
-      "eventInfo": {
-        "teamA": "Nashville Predators",
-        "teamB": "Columbus Blue Jackets",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3705/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3683/image",
-        "eventName": "NHL",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
-        "startTime": "06/12/2026 01:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
-          "referer": "https://gooz.aapmains.net"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_c44f673557fd"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "American football",
-      "event_name": "Prairie View A&M Panthers Vs Alabama A&M Bulldogs",
-      "eventInfo": {
-        "teamA": "Prairie View A&M Panthers",
-        "teamB": "Alabama A&M Bulldogs",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/296414/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/296556/image",
-        "eventName": "NCAA Division FCS",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/32200/image/dark",
-        "startTime": "06/12/2026 01:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "TSN5 SPORTS FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "drm_key": "385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_b459c12e28b7"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Basketball",
-      "event_name": "LSU Tigers Vs Hofstra Pride",
-      "eventInfo": {
-        "teamA": "LSU Tigers",
-        "teamB": "Hofstra Pride",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/34600/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/87466/image",
-        "eventName": "NCAA Men's Division I",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/33651/image/dark",
-        "startTime": "06/12/2026 01:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
-          "referer": "https://gooz.aapmains.net"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_6eb5c60ec749"
     },
     {
       "status": "UPCOMING",
@@ -9141,6 +9072,53 @@
     },
     {
       "status": "ENDED",
+      "Category": "Rugby",
+      "event_name": "Sharks Vs Stormers",
+      "eventInfo": {
+        "teamA": "Sharks",
+        "teamB": "Stormers",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4187/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4188/image",
+        "eventName": "United Rugby Championship",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/419/image/dark",
+        "startTime": "05/12/2026 09:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "PREMIER1 SPORTS FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd",
+          "drm_key": "1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_72bce09b602a"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Rugby",
+      "event_name": "Cardiff Rugby Vs Ulster Rugby",
+      "eventInfo": {
+        "teamA": "Cardiff Rugby",
+        "teamB": "Ulster Rugby",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4215/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4211/image",
+        "eventName": "United Rugby Championship",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/419/image/dark",
+        "startTime": "05/12/2026 09:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "PREMIERE2 SPORTS FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "drm_key": "1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_98f5630d1029"
+    },
+    {
+      "status": "ENDED",
       "Category": "Football",
       "event_name": "Aston Villa Vs Crystal Palace",
       "eventInfo": {
@@ -9521,6 +9499,28 @@
       ],
       "isHot": false,
       "id": "evt_d09fd6605769"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Rugby",
+      "event_name": "Gloucester Rugby Vs Newcastle Red Bulls",
+      "eventInfo": {
+        "teamA": "Gloucester Rugby",
+        "teamB": "Newcastle Red Bulls",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4202/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4192/image",
+        "eventName": "Prem Rugby",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/424/image/dark",
+        "startTime": "05/12/2026 09:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "TNT5",
+          "stream_url": "https://file.genoads.com/ch1.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_5abc4d79fc0c"
     },
     {
       "status": "ENDED",
