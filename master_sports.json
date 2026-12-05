@@ -1,10 +1,10 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "05:20:20 PM 05-12-2026",
+  "last_update_time": "05:30:20 PM 05-12-2026",
   "total_matches": 468,
-  "live_match": 20,
-  "upcoming_match": 424,
+  "live_match": 21,
+  "upcoming_match": 423,
   "ended_match": 24,
   "matches": [
     {
@@ -734,6 +734,48 @@
         }
       ],
       "id": "evt_d3d6669c971d",
+      "isHot": false
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "Goa Vs Mumbai City",
+      "eventInfo": {
+        "teamA": "Goa",
+        "teamB": "Mumbai City",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/174594/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/174600/image",
+        "eventName": "Indian Super League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/1900/image",
+        "startTime": "05/12/2026 05:30:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "hd quality",
+          "stream_url": "https://live1.quickscoreboardz.com/live/channel10.flv?wsSecret=170819184e32aa02cce582bb18c0878c&wsABSTime=1796509282",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel10/off-tvc?is_off_add=false",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "Low quality",
+          "stream_url": "http://193.47.62.41/hls/fuuuaaaqqqqq.m3u8",
+          "referer": "http://www.fawanews.sc/",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "sonyliv - aq",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/v5breunnmj/out/v1/4754f79e69694f478310d1b7dec0364c/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm_key": "f539ce8d883c5300cc0dd4a424f2282c:b58213a232234085b125bbfd3599fe1f"
+        },
+        {
+          "channel_name": "sonyliv - alt",
+          "stream_url": "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/v5breunnmj/out/v1/4754f79e69694f478310d1b7dec0364c/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm_key": "f539ce8d883c5300cc0dd4a424f2282c:b58213a232234085b125bbfd3599fe1f"
+        }
+      ],
+      "id": "evt_773eafd8cc4a",
       "isHot": false
     },
     {
@@ -4717,23 +4759,6 @@
       ],
       "isHot": false,
       "id": "evt_e489559c08c2"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Goa Vs Mumbai City",
-      "eventInfo": {
-        "teamA": "Goa",
-        "teamB": "Mumbai City",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/174594/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/174600/image",
-        "eventName": "Indian Super League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/1900/image",
-        "startTime": "05/12/2026 05:30:00 PM"
-      },
-      "streams": [],
-      "id": "evt_773eafd8cc4a",
-      "isHot": false
     },
     {
       "status": "UPCOMING",
