@@ -1,11 +1,11 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "06:30:21 AM 06-12-2026",
+  "last_update_time": "06:40:17 AM 06-12-2026",
   "total_matches": 424,
-  "live_match": 36,
+  "live_match": 33,
   "upcoming_match": 262,
-  "ended_match": 126,
+  "ended_match": 129,
   "matches": [
     {
       "status": "LIVE",
@@ -404,76 +404,6 @@
       ],
       "isHot": false,
       "id": "evt_6bb21fd13571"
-    },
-    {
-      "status": "LIVE",
-      "Category": "American football",
-      "event_name": "Georgia Bulldogs Vs Texas Longhorns",
-      "eventInfo": {
-        "teamA": "Georgia Bulldogs",
-        "teamB": "Texas Longhorns",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/47358/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4332/image",
-        "eventName": "NCAA Division FBS",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",
-        "startTime": "06/12/2026 03:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "TSN3 SPORTS FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "drm_key": "d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37"
-        },
-        {
-          "channel_name": "TSN5 SPORTS FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "drm_key": "385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_d19241b9617a"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Volleyball",
-      "event_name": "Fluminense Vs ABEL Moda",
-      "eventInfo": {
-        "teamA": "Fluminense",
-        "teamB": "ABEL Moda",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/7411/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/7411/image",
-        "eventName": "Brazil SuperLiga",
-        "event_logo": "https://img.sofascore.com/api/v1/team/7411/image",
-        "startTime": "06/12/2026 03:30:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "SPORTS TV BR",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/4yiko4it8k/out/v1/b77dd424c745443aba2f3f88d418f797/cenc-sd.mpd",
-          "drm_key": "9009b7189e3e68cc09d17811f2beb55a:dd3f96a94c909da48ff40c92aabf8cf3"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_0383b6f48869"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Football",
-      "event_name": "Deportivo Cali Vs América de Cali",
-      "eventInfo": {
-        "teamA": "Deportivo Cali",
-        "teamB": "América de Cali",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/6112/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/6102/image",
-        "eventName": "Primera A",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/11539/image/dark",
-        "startTime": "06/12/2026 03:45:00 AM"
-      },
-      "streams": [],
-      "isHot": false,
-      "id": "evt_6f0a4434cfe8"
     },
     {
       "status": "LIVE",
@@ -9448,6 +9378,36 @@
     },
     {
       "status": "ENDED",
+      "Category": "American football",
+      "event_name": "Georgia Bulldogs Vs Texas Longhorns",
+      "eventInfo": {
+        "teamA": "Georgia Bulldogs",
+        "teamB": "Texas Longhorns",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/47358/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4332/image",
+        "eventName": "NCAA Division FBS",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",
+        "startTime": "06/12/2026 03:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "TSN3 SPORTS FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "drm_key": "d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37"
+        },
+        {
+          "channel_name": "TSN5 SPORTS FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "drm_key": "385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_d19241b9617a"
+    },
+    {
+      "status": "ENDED",
       "Category": "Football",
       "event_name": "Club Xelajü Vs Guastatoya",
       "eventInfo": {
@@ -9514,6 +9474,46 @@
       ],
       "isHot": false,
       "id": "evt_b0dd5fd93707"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Volleyball",
+      "event_name": "Fluminense Vs ABEL Moda",
+      "eventInfo": {
+        "teamA": "Fluminense",
+        "teamB": "ABEL Moda",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/7411/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/7411/image",
+        "eventName": "Brazil SuperLiga",
+        "event_logo": "https://img.sofascore.com/api/v1/team/7411/image",
+        "startTime": "06/12/2026 03:30:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SPORTS TV BR",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/4yiko4it8k/out/v1/b77dd424c745443aba2f3f88d418f797/cenc-sd.mpd",
+          "drm_key": "9009b7189e3e68cc09d17811f2beb55a:dd3f96a94c909da48ff40c92aabf8cf3"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_0383b6f48869"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Football",
+      "event_name": "Deportivo Cali Vs América de Cali",
+      "eventInfo": {
+        "teamA": "Deportivo Cali",
+        "teamB": "América de Cali",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/6112/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/6102/image",
+        "eventName": "Primera A",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/11539/image/dark",
+        "startTime": "06/12/2026 03:45:00 AM"
+      },
+      "streams": [],
+      "isHot": false,
+      "id": "evt_6f0a4434cfe8"
     }
   ]
 }
