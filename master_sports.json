@@ -1,10 +1,10 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "03:40:17 PM 06-12-2026",
+  "last_update_time": "03:50:18 PM 06-12-2026",
   "total_matches": 419,
-  "live_match": 18,
-  "upcoming_match": 255,
+  "live_match": 19,
+  "upcoming_match": 254,
   "ended_match": 146,
   "matches": [
     {
@@ -610,6 +610,52 @@
       ],
       "isHot": false,
       "id": "evt_2f8d5207eb81"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Cricket",
+      "event_name": "MI Emirates Vs Sharjah Warriorz",
+      "eventInfo": {
+        "teamA": "MI Emirates",
+        "teamB": "Sharjah Warriorz",
+        "teamAFlag": "https://cricketvectors.akamaized.net/Teams/M6.png",
+        "teamBFlag": "https://cricketvectors.akamaized.net/Teams/M7.png",
+        "eventName": "ILT20 2026",
+        "event_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPndYvPPmBJ0VOjTWw_WPRI9QHj-Av6FZOFe7IQ4K6rw&s=10",
+        "startTime": "06/12/2026 04:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "t sports hd",
+          "stream_url": "https://tvsen5.aynaott.com/TnMn5kZz8/index.m3u8",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "UNITE8 HIN HD",
+          "stream_url": "http://103.205.132.29:8081/Unite8-sports-1/index.m3u8",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "willow - aq",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/furr7le93j/out/v1/ce49569673f146f6b75150f258ecef10/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm_key": "f6b679fd30a437081cc825d1e6266c4a:796b0f8808bcb8ceb9dae5cbea607953"
+        },
+        {
+          "channel_name": "willow - alt",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/furr7le93j/out/v1/ce49569673f146f6b75150f258ecef10/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm_key": "f6b679fd30a437081cc825d1e6266c4a:796b0f8808bcb8ceb9dae5cbea607953"
+        },
+        {
+          "channel_name": "TNT SPORTS - aq",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm_key": "69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749"
+        }
+      ],
+      "id": "evt_21ca3b19a6a1",
+      "isHot": false
     },
     {
       "status": "UPCOMING",
@@ -1288,23 +1334,6 @@
       ],
       "isHot": false,
       "id": "evt_e489559c08c2"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Cricket",
-      "event_name": "MI Emirates Vs Sharjah Warriorz",
-      "eventInfo": {
-        "teamA": "MI Emirates",
-        "teamB": "Sharjah Warriorz",
-        "teamAFlag": "https://cricketvectors.akamaized.net/Teams/M6.png",
-        "teamBFlag": "https://cricketvectors.akamaized.net/Teams/M7.png",
-        "eventName": "ILT20 2026",
-        "event_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPndYvPPmBJ0VOjTWw_WPRI9QHj-Av6FZOFe7IQ4K6rw&s=10",
-        "startTime": "06/12/2026 04:00:00 PM"
-      },
-      "streams": [],
-      "id": "evt_21ca3b19a6a1",
-      "isHot": false
     },
     {
       "status": "UPCOMING",
