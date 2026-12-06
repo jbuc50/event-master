@@ -1,11 +1,11 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "07:00:30 AM 06-12-2026",
+  "last_update_time": "07:10:18 AM 06-12-2026",
   "total_matches": 424,
   "live_match": 33,
-  "upcoming_match": 262,
-  "ended_match": 129,
+  "upcoming_match": 261,
+  "ended_match": 130,
   "matches": [
     {
       "status": "LIVE",
@@ -404,29 +404,6 @@
       ],
       "isHot": false,
       "id": "evt_6bb21fd13571"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Basketball",
-      "event_name": "Miami Hurricanes Vs Stetson Hatters",
-      "eventInfo": {
-        "teamA": "Miami Hurricanes",
-        "teamB": "Stetson Hatters",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/86752/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/101887/image",
-        "eventName": "NCAA Men's Division I",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/33651/image/dark",
-        "startTime": "06/12/2026 04:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
-          "referer": "https://gooz.aapmains.net"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_99503dbd61c2"
     },
     {
       "status": "LIVE",
@@ -839,6 +816,30 @@
     {
       "status": "LIVE",
       "Category": "Football",
+      "event_name": "Wellington Phoenix Vs Adelaide United",
+      "eventInfo": {
+        "teamA": "Wellington Phoenix",
+        "teamB": "Adelaide United",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/7568/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2946/image",
+        "eventName": "A-League Men",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/136/image/dark",
+        "startTime": "06/12/2026 08:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "TNT2UK SPORTS FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "drm_key": "f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_7e173c926e2a"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
       "event_name": "AZ Alkmaar Vs PSV",
       "eventInfo": {
         "teamA": "AZ Alkmaar",
@@ -1098,30 +1099,6 @@
       ],
       "id": "evt_3c5d7f7f19c1",
       "isHot": false
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Wellington Phoenix Vs Adelaide United",
-      "eventInfo": {
-        "teamA": "Wellington Phoenix",
-        "teamB": "Adelaide United",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/7568/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2946/image",
-        "eventName": "A-League Men",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/136/image/dark",
-        "startTime": "06/12/2026 08:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "TNT2UK SPORTS FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "drm_key": "f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_7e173c926e2a"
     },
     {
       "status": "UPCOMING",
@@ -9514,6 +9491,29 @@
       "streams": [],
       "isHot": false,
       "id": "evt_6f0a4434cfe8"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Basketball",
+      "event_name": "Miami Hurricanes Vs Stetson Hatters",
+      "eventInfo": {
+        "teamA": "Miami Hurricanes",
+        "teamB": "Stetson Hatters",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/86752/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/101887/image",
+        "eventName": "NCAA Men's Division I",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/33651/image/dark",
+        "startTime": "06/12/2026 04:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
+          "referer": "https://gooz.aapmains.net"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_99503dbd61c2"
     }
   ]
 }
