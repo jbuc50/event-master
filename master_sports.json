@@ -1,11 +1,11 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "08:30:21 AM 06-12-2026",
+  "last_update_time": "08:40:16 AM 06-12-2026",
   "total_matches": 424,
-  "live_match": 35,
+  "live_match": 34,
   "upcoming_match": 257,
-  "ended_match": 132,
+  "ended_match": 133,
   "matches": [
     {
       "status": "LIVE",
@@ -404,29 +404,6 @@
       ],
       "isHot": false,
       "id": "evt_6bb21fd13571"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Basketball",
-      "event_name": "Platense Vs Racing de Chivilcoy",
-      "eventInfo": {
-        "teamA": "Platense",
-        "teamB": "Racing de Chivilcoy",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/272047/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/301968/image",
-        "eventName": "Argentina Liga Nacional",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/1680/image/dark",
-        "startTime": "06/12/2026 05:05:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "DSPORTS2 ARG+ FHD",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/rgilyeubta/out/v1/09a67027b18f4fd78aaa3794a2aacfe8/cenc.mpd",
-          "drm_key": "03f12d6a3dbfd3a6fa7dd7f6417e0c11:ea07b87acdf2e45be824cde4a1cf3504"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_6b98b3e87e01"
     },
     {
       "status": "LIVE",
@@ -9483,6 +9460,29 @@
       ],
       "isHot": false,
       "id": "evt_c16bcdc913fe"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Basketball",
+      "event_name": "Platense Vs Racing de Chivilcoy",
+      "eventInfo": {
+        "teamA": "Platense",
+        "teamB": "Racing de Chivilcoy",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/272047/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/301968/image",
+        "eventName": "Argentina Liga Nacional",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/1680/image/dark",
+        "startTime": "06/12/2026 05:05:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "DSPORTS2 ARG+ FHD",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/rgilyeubta/out/v1/09a67027b18f4fd78aaa3794a2aacfe8/cenc.mpd",
+          "drm_key": "03f12d6a3dbfd3a6fa7dd7f6417e0c11:ea07b87acdf2e45be824cde4a1cf3504"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_6b98b3e87e01"
     },
     {
       "status": "ENDED",
