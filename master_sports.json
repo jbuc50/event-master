@@ -1,11 +1,11 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "12:00:26 PM 06-12-2026",
+  "last_update_time": "12:10:18 PM 06-12-2026",
   "total_matches": 419,
-  "live_match": 23,
+  "live_match": 21,
   "upcoming_match": 255,
-  "ended_match": 141,
+  "ended_match": 143,
   "matches": [
     {
       "status": "LIVE",
@@ -407,29 +407,6 @@
     },
     {
       "status": "LIVE",
-      "Category": "Boxing",
-      "event_name": "AEW Collision Vs AEW COLLISION",
-      "eventInfo": {
-        "teamA": "AEW Collision",
-        "teamB": "AEW COLLISION",
-        "teamAFlag": "https://i.ibb.co/jPLdK3bM/aewlogo24b.png",
-        "teamBFlag": "https://i.ibb.co/jPLdK3bM/aewlogo24b.png",
-        "eventName": "AEW Collision",
-        "event_logo": "https://i.ibb.co/jPLdK3bM/aewlogo24b.png",
-        "startTime": "06/12/2026 06:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "HD QUALITY.",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/60709/load-playlist-multi?&.m3u8",
-          "referer": "https://gooz.aapmains.net"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_6ab53bf31a3e"
-    },
-    {
-      "status": "LIVE",
       "Category": "Hockey",
       "event_name": "Carolina Hurricanes Vs Toronto Maple Leafs",
       "eventInfo": {
@@ -663,29 +640,6 @@
       ],
       "isHot": false,
       "id": "evt_2f8d5207eb81"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Basketball",
-      "event_name": "Portland Trail Blazers Vs Memphis Grizzlies",
-      "eventInfo": {
-        "teamA": "Portland Trail Blazers",
-        "teamB": "Memphis Grizzlies",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3414/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3415/image",
-        "eventName": "NBA",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "06/12/2026 09:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
-          "referer": "https://gooz.aapmains.net"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_43e0c1534696"
     },
     {
       "status": "LIVE",
@@ -8824,6 +8778,29 @@
     },
     {
       "status": "ENDED",
+      "Category": "Boxing",
+      "event_name": "AEW Collision Vs AEW COLLISION",
+      "eventInfo": {
+        "teamA": "AEW Collision",
+        "teamB": "AEW COLLISION",
+        "teamAFlag": "https://i.ibb.co/jPLdK3bM/aewlogo24b.png",
+        "teamBFlag": "https://i.ibb.co/jPLdK3bM/aewlogo24b.png",
+        "eventName": "AEW Collision",
+        "event_logo": "https://i.ibb.co/jPLdK3bM/aewlogo24b.png",
+        "startTime": "06/12/2026 06:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "HD QUALITY.",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/60709/load-playlist-multi?&.m3u8",
+          "referer": "https://gooz.aapmains.net"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_6ab53bf31a3e"
+    },
+    {
+      "status": "ENDED",
       "Category": "Football",
       "event_name": "Atlético Bucaramanga Vs Millonarios",
       "eventInfo": {
@@ -9003,6 +8980,29 @@
       ],
       "isHot": false,
       "id": "evt_7e173c926e2a"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Basketball",
+      "event_name": "Portland Trail Blazers Vs Memphis Grizzlies",
+      "eventInfo": {
+        "teamA": "Portland Trail Blazers",
+        "teamB": "Memphis Grizzlies",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3414/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3415/image",
+        "eventName": "NBA",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "06/12/2026 09:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
+          "referer": "https://gooz.aapmains.net"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_43e0c1534696"
     }
   ]
 }
