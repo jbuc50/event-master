@@ -1,10 +1,10 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "10:50:17 PM 06-12-2026",
+  "last_update_time": "11:00:25 PM 06-12-2026",
   "total_matches": 400,
-  "live_match": 31,
-  "upcoming_match": 223,
+  "live_match": 32,
+  "upcoming_match": 222,
   "ended_match": 146,
   "matches": [
     {
@@ -1157,6 +1157,12 @@
           "channel_name": "Server - 15",
           "stream_url": "https://pull.niues.live/live/stream-622240_lhd.m3u8?auth_key=1796575870-0-0-b8547204da53766e1232c0bfa22965fb",
           "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "FUBO SPORTS - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/4zomejgnew/out/v1/aaaab12c95924d80a77f87f7c745782a/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm_key": "65f9ed4580a4af3c117a339c44cdfe3b:3e7d40c4b2ca331fe48bd65acae439d7"
         }
       ],
       "id": "evt_676242d86dae",
@@ -1196,6 +1202,36 @@
         }
       ],
       "id": "evt_129b150f9c79",
+      "isHot": false
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "River Vs Independiente",
+      "eventInfo": {
+        "teamA": "River",
+        "teamB": "Independiente",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3211/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3209/image",
+        "eventName": "Liga Profesional (Argentina)",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/155/image",
+        "startTime": "06/12/2026 11:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "Server - 1",
+          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel9.flv",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel9/off-tvc?is_off_add=false",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        },
+        {
+          "channel_name": "Server - 2",
+          "stream_url": "https://live1920.myloventransitcdn.com/livecdn/channel-9.flv?auth_key=3000001796574257-0-0-a4ab73aa74add46d0e1485456ce5ff74",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-9/off-tvc?is_off_add=false",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36"
+        }
+      ],
+      "id": "evt_5bca59faaf78",
       "isHot": false
     },
     {
@@ -1829,23 +1865,6 @@
       ],
       "isHot": false,
       "id": "evt_e489559c08c2"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "River Vs Independiente",
-      "eventInfo": {
-        "teamA": "River",
-        "teamB": "Independiente",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3211/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3209/image",
-        "eventName": "Liga Profesional (Argentina)",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/155/image",
-        "startTime": "06/12/2026 11:00:00 PM"
-      },
-      "streams": [],
-      "id": "evt_5bca59faaf78",
-      "isHot": false
     },
     {
       "status": "UPCOMING",
