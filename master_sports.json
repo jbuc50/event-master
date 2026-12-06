@@ -1,11 +1,11 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "09:30:22 AM 06-12-2026",
+  "last_update_time": "09:40:18 AM 06-12-2026",
   "total_matches": 424,
   "live_match": 32,
-  "upcoming_match": 257,
-  "ended_match": 135,
+  "upcoming_match": 256,
+  "ended_match": 136,
   "matches": [
     {
       "status": "LIVE",
@@ -557,29 +557,6 @@
     },
     {
       "status": "LIVE",
-      "Category": "Basketball",
-      "event_name": "Detroit Pistons Vs Boston Celtics",
-      "eventInfo": {
-        "teamA": "Detroit Pistons",
-        "teamB": "Boston Celtics",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3424/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3422/image",
-        "eventName": "NBA",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "06/12/2026 06:30:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
-          "referer": "https://gooz.aapmains.net"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_b4e70d392067"
-    },
-    {
-      "status": "LIVE",
       "Category": "American football",
       "event_name": "Indiana Hoosiers Vs UCLA Bruins",
       "eventInfo": {
@@ -827,6 +804,29 @@
       ],
       "isHot": false,
       "id": "evt_43e0c1534696"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Basketball",
+      "event_name": "UCLA Bruins Vs Gonzaga Bulldogs",
+      "eventInfo": {
+        "teamA": "UCLA Bruins",
+        "teamB": "Gonzaga Bulldogs",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/34626/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/34620/image",
+        "eventName": "NCAA Men's Division I",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/33651/image/dark",
+        "startTime": "06/12/2026 10:30:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
+          "referer": "https://gooz.aapmains.net"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_7e12d254b382"
     },
     {
       "status": "LIVE",
@@ -1090,29 +1090,6 @@
       ],
       "id": "evt_3c5d7f7f19c1",
       "isHot": false
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Basketball",
-      "event_name": "UCLA Bruins Vs Gonzaga Bulldogs",
-      "eventInfo": {
-        "teamA": "UCLA Bruins",
-        "teamB": "Gonzaga Bulldogs",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/34626/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/34620/image",
-        "eventName": "NCAA Men's Division I",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/33651/image/dark",
-        "startTime": "06/12/2026 10:30:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
-          "referer": "https://gooz.aapmains.net"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_7e12d254b382"
     },
     {
       "status": "UPCOMING",
@@ -9514,6 +9491,29 @@
       ],
       "isHot": false,
       "id": "evt_893c6a00dcc0"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Basketball",
+      "event_name": "Detroit Pistons Vs Boston Celtics",
+      "eventInfo": {
+        "teamA": "Detroit Pistons",
+        "teamB": "Boston Celtics",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3424/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3422/image",
+        "eventName": "NBA",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "06/12/2026 06:30:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
+          "referer": "https://gooz.aapmains.net"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_b4e70d392067"
     }
   ]
 }
