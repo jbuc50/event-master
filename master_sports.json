@@ -1,11 +1,11 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "07:30:22 AM 06-12-2026",
+  "last_update_time": "07:40:16 AM 06-12-2026",
   "total_matches": 424,
-  "live_match": 33,
+  "live_match": 32,
   "upcoming_match": 261,
-  "ended_match": 130,
+  "ended_match": 131,
   "matches": [
     {
       "status": "LIVE",
@@ -404,29 +404,6 @@
       ],
       "isHot": false,
       "id": "evt_6bb21fd13571"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Basketball",
-      "event_name": "Houston Cougars Vs Texas State Bobcats",
-      "eventInfo": {
-        "teamA": "Houston Cougars",
-        "teamB": "Texas State Bobcats",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/41223/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/86644/image",
-        "eventName": "NCAA Men's Division I",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/33651/image/dark",
-        "startTime": "06/12/2026 04:30:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
-          "referer": "https://gooz.aapmains.net"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_c16bcdc913fe"
     },
     {
       "status": "LIVE",
@@ -9514,6 +9491,29 @@
       ],
       "isHot": false,
       "id": "evt_99503dbd61c2"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Basketball",
+      "event_name": "Houston Cougars Vs Texas State Bobcats",
+      "eventInfo": {
+        "teamA": "Houston Cougars",
+        "teamB": "Texas State Bobcats",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/41223/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/86644/image",
+        "eventName": "NCAA Men's Division I",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/33651/image/dark",
+        "startTime": "06/12/2026 04:30:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
+          "referer": "https://gooz.aapmains.net"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_c16bcdc913fe"
     }
   ]
 }
