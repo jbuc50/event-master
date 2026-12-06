@@ -1,11 +1,11 @@
 {
   "name": "Live and Upcoming Sports Data",
   "telegram_channel": "https://t.me/LiveZoneTV",
-  "last_update_time": "10:00:25 AM 06-12-2026",
+  "last_update_time": "10:10:16 AM 06-12-2026",
   "total_matches": 424,
-  "live_match": 32,
+  "live_match": 30,
   "upcoming_match": 256,
-  "ended_match": 136,
+  "ended_match": 138,
   "matches": [
     {
       "status": "LIVE",
@@ -624,53 +624,6 @@
       ],
       "isHot": false,
       "id": "evt_96bb7d3ee39e"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Basketball",
-      "event_name": "Iowa State Cyclones Vs Purdue Boilermakers",
-      "eventInfo": {
-        "teamA": "Iowa State Cyclones",
-        "teamB": "Purdue Boilermakers",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/66362/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/34606/image",
-        "eventName": "NCAA Men's Division I",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/33651/image/dark",
-        "startTime": "06/12/2026 07:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "TSN5 SPORTS FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "drm_key": "385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_19f651cea0e5"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Basketball",
-      "event_name": "Northern Vermont Lyndon Hornets Vs Worcester State Lancers",
-      "eventInfo": {
-        "teamA": "Northern Vermont Lyndon Hornets",
-        "teamB": "Worcester State Lancers",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/237806/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/334674/image",
-        "eventName": "NCAA Men's Division III",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/33653/image/dark",
-        "startTime": "06/12/2026 07:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
-          "referer": "https://gooz.aapmains.net"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_e9068dd92d5d"
     },
     {
       "status": "LIVE",
@@ -9514,6 +9467,53 @@
       ],
       "isHot": false,
       "id": "evt_b4e70d392067"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Basketball",
+      "event_name": "Iowa State Cyclones Vs Purdue Boilermakers",
+      "eventInfo": {
+        "teamA": "Iowa State Cyclones",
+        "teamB": "Purdue Boilermakers",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/66362/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/34606/image",
+        "eventName": "NCAA Men's Division I",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/33651/image/dark",
+        "startTime": "06/12/2026 07:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "TSN5 SPORTS FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "drm_key": "385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_19f651cea0e5"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Basketball",
+      "event_name": "Northern Vermont Lyndon Hornets Vs Worcester State Lancers",
+      "eventInfo": {
+        "teamA": "Northern Vermont Lyndon Hornets",
+        "teamB": "Worcester State Lancers",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/237806/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/334674/image",
+        "eventName": "NCAA Men's Division III",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/33653/image/dark",
+        "startTime": "06/12/2026 07:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
+          "referer": "https://gooz.aapmains.net"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_e9068dd92d5d"
     }
   ]
 }
